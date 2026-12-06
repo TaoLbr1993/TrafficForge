@@ -1,0 +1,35 @@
+{
+  "id": "city-11-site-02",
+  "query": "White House, Washington, United States",
+  "city": "Washington",
+  "country": "United States",
+  "retrieved_utc": "2026-11-15T11:27:36.170404+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=White+House%2C+Washington%2C+United+States&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 347426922,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 19761182,
+      "lat": "38.8976387",
+      "lon": "-77.0365525",
+      "category": "office",
+      "type": "government",
+      "place_rank": 30,
+      "importance": 0.6958339719610435,
+      "addresstype": "office",
+      "name": "White House",
+      "display_name": "White House, 1600, Pennsylvania Avenue Northwest, Ward 2, Washington, District of Columbia, 20500, United States",
+      "boundingbox": [
+        "38.8974904",
+        "38.8977959",
+        "-77.0368541",
+        "-77.0362509"
+      ]
+    }
+  ],
+  "response_sha256": "16345cd909e391b7ddf3fe8f0926757f2bc6235cdd4d4e3df8f46593e148c11a",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

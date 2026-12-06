@@ -1,0 +1,7 @@
+{
+  "total": 60,
+  "candidate_queries": 59,
+  "not_found": 1,
+  "service_error": 0,
+  "note": "Returned candidates are not validated locations until identity and region checks are completed."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "city-16-site-01",
+  "query": "Victoria Park, Hong Kong, China",
+  "city": "Hong Kong",
+  "country": "China",
+  "retrieved_utc": "2026-11-15T11:28:05.874013+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Victoria+Park%2C+Hong+Kong%2C+China&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 237836963,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 4182605,
+      "lat": "22.2824022",
+      "lon": "114.1887806",
+      "category": "leisure",
+      "type": "park",
+      "place_rank": 24,
+      "importance": 0.4577956320282617,
+      "addresstype": "park",
+      "name": "Victoria Park",
+      "display_name": "Victoria Park, Wan Chai District, Hong Kong Island, Hong Kong, China",
+      "boundingbox": [
+        "22.2797477",
+        "22.2851023",
+        "114.1859403",
+        "114.1911584"
+      ]
+    },
+    {
+      "place_id": 237871928,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4933378775,
+      "lat": "22.2812263",
+      "lon": "114.1891144",
+      "category": "leisure",
+      "type": "park",
+      "place_rank": 24,
+      "importance": 0.08008643091477834,
+      "addresstype": "park",
+      "name": "Victoria Park",
+      "display_name": "Victoria Park, Causeway Bay, Wan Chai District, Hong Kong Island, Hong Kong, China",
+      "boundingbox": [
+        "22.2811763",
+        "22.2812763",
+        "114.1890644",
+        "114.1891644"
+      ]
+    }
+  ],
+  "response_sha256": "69d8e97fd7b5832b006dac534ff4a74d0c0b7582ca7e4f52ebf1028cfe63a89c",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

@@ -1,0 +1,1237 @@
+{"place": "1 Avenue & Houston St（地铁出入口）", "lat": 40.7232076, "lon": -73.9888736, "osm_node": "4388524487"}
+{"place": "14th Street Loop × Avenue A", "lat": 40.7304142, "lon": -73.9803596, "osm_node": "42439006"}
+{"place": "14th Street Loop × Avenue B", "lat": 40.7294404, "lon": -73.9780286, "osm_node": "42439001"}
+{"place": "14th Street × Park Lane South", "lat": 40.7311208, "lon": -74.0342143, "osm_node": "293348831"}
+{"place": "18th Street × Park Lane North", "lat": 40.7324132, "lon": -74.0339454, "osm_node": "4168386198"}
+{"place": "18th Street × Target Driveway", "lat": 40.7324252, "lon": -74.0341629, "osm_node": "4170064723"}
+{"place": "1st Avenue Service Road × East 14th Street Service Road", "lat": 40.7313991, "lon": -73.9822754, "osm_node": "4161568342"}
+{"place": "1st Avenue Service Road × East 20th Street Service Road", "lat": 40.7348009, "lon": -73.9798034, "osm_node": "3360772998"}
+{"place": "1st Avenue × East 10th Street", "lat": 40.728779, "lon": -73.9844432, "osm_node": "42430903"}
+{"place": "1st Avenue × East 11th Street", "lat": 40.729373, "lon": -73.9839987, "osm_node": "42454994"}
+{"place": "1st Avenue × East 12th Street", "lat": 40.7300191, "lon": -73.983536, "osm_node": "42446547"}
+{"place": "1st Avenue × East 13th Street", "lat": 40.7306534, "lon": -73.9830644, "osm_node": "42436943"}
+{"place": "1st Avenue × East 14th Street", "lat": 40.7313525, "lon": -73.9825607, "osm_node": "42440743"}
+{"place": "1st Avenue × East 15th Street", "lat": 40.7320287, "lon": -73.982061, "osm_node": "42431470"}
+{"place": "1st Avenue × East 16th Street", "lat": 40.732664, "lon": -73.9816006, "osm_node": "42439323"}
+{"place": "1st Avenue × East 17th Street", "lat": 40.7332587, "lon": -73.9811531, "osm_node": "42446889"}
+{"place": "1st Avenue × East 18th Street", "lat": 40.7338271, "lon": -73.9807369, "osm_node": "42437289"}
+{"place": "1st Avenue × East 19th Street", "lat": 40.7344252, "lon": -73.9803078, "osm_node": "42455887"}
+{"place": "1st Avenue × East 1st Street", "lat": 40.7232759, "lon": -73.9884461, "osm_node": "42443513"}
+{"place": "1st Avenue × East 20th Street", "lat": 40.7350119, "lon": -73.9798916, "osm_node": "42439181"}
+{"place": "1st Avenue × East 2nd Street", "lat": 40.72394, "lon": -73.9879681, "osm_node": "42453601"}
+{"place": "1st Avenue × East 3rd Street", "lat": 40.724584, "lon": -73.987502, "osm_node": "42437339"}
+{"place": "1st Avenue × East 4th Street", "lat": 40.725203, "lon": -73.987053, "osm_node": "42455867"}
+{"place": "1st Avenue × East 5th Street", "lat": 40.725796, "lon": -73.986623, "osm_node": "42453166"}
+{"place": "1st Avenue × East 6th Street", "lat": 40.726409, "lon": -73.986176, "osm_node": "42444827"}
+{"place": "1st Avenue × East 7th Street", "lat": 40.726988, "lon": -73.985753, "osm_node": "42434205"}
+{"place": "1st Avenue × East 9th Street", "lat": 40.7282048, "lon": -73.9848673, "osm_node": "42449021"}
+{"place": "1st Avenue × Saint Marks Place", "lat": 40.727599, "lon": -73.985307, "osm_node": "4012724171"}
+{"place": "1st Place × Little West Street", "lat": 40.7057934, "lon": -74.0169952, "osm_node": "42443666"}
+{"place": "2nd Avenue × Chrystie Street", "lat": 40.7237271, "lon": -73.9910315, "osm_node": "42443127"}
+{"place": "2nd Avenue × East 10th Street", "lat": 40.729779, "lon": -73.986812, "osm_node": "42430898"}
+{"place": "2nd Avenue × East 11th Street", "lat": 40.7303818, "lon": -73.9863742, "osm_node": "13205862066"}
+{"place": "2nd Avenue × East 12th Street", "lat": 40.731019, "lon": -73.985909, "osm_node": "13205862064"}
+{"place": "2nd Avenue × East 13th Street", "lat": 40.7316674, "lon": -73.9854374, "osm_node": "13205862062"}
+{"place": "2nd Avenue × East 14th Street", "lat": 40.732353, "lon": -73.9849374, "osm_node": "13205862060"}
+{"place": "2nd Avenue × East 15th Street", "lat": 40.733033, "lon": -73.984441, "osm_node": "13205862058"}
+{"place": "2nd Avenue × East 17th Street", "lat": 40.734263, "lon": -73.9835476, "osm_node": "13205862056"}
+{"place": "2nd Avenue × East 18th Street", "lat": 40.7348478, "lon": -73.9831211, "osm_node": "13205862054"}
+{"place": "2nd Avenue × East 1st Street", "lat": 40.7242862, "lon": -73.990829, "osm_node": "42442842"}
+{"place": "2nd Avenue × East 2nd Street", "lat": 40.7249299, "lon": -73.9903454, "osm_node": "42442843"}
+{"place": "2nd Avenue × East 3rd Street", "lat": 40.7255809, "lon": -73.9898675, "osm_node": "42437333"}
+{"place": "2nd Avenue × East 4th Street", "lat": 40.726188, "lon": -73.989429, "osm_node": "42442848"}
+{"place": "2nd Avenue × East 5th Street", "lat": 40.7267997, "lon": -73.9889783, "osm_node": "42442850"}
+{"place": "2nd Avenue × East 6th Street", "lat": 40.7274076, "lon": -73.9885349, "osm_node": "42442851"}
+{"place": "2nd Avenue × East 7th Street", "lat": 40.7279851, "lon": -73.9881196, "osm_node": "42434201"}
+{"place": "2nd Avenue × East 9th Street", "lat": 40.7292016, "lon": -73.9872326, "osm_node": "42442857"}
+{"place": "2nd Avenue × East Houston Street", "lat": 40.7237271, "lon": -73.9910315, "osm_node": "42443127"}
+{"place": "2nd Avenue × Saint Marks Place", "lat": 40.7286043, "lon": -73.9876651, "osm_node": "42434142"}
+{"place": "2nd Place × Battery Place", "lat": 40.7068458, "lon": -74.0175734, "osm_node": "42433715"}
+{"place": "2nd Place × Little West Street", "lat": 40.7064948, "lon": -74.0167254, "osm_node": "42429521"}
+{"place": "3rd Avenue × Astor Place", "lat": 40.7295679, "lon": -73.989905, "osm_node": "42434140"}
+{"place": "3rd Avenue × Cooper Square", "lat": 40.7295679, "lon": -73.989905, "osm_node": "42434140"}
+{"place": "3rd Avenue × East 10th Street", "lat": 40.7307259, "lon": -73.9890608, "osm_node": "42430886"}
+{"place": "3rd Avenue × East 11th Street", "lat": 40.7313284, "lon": -73.988621, "osm_node": "42449886"}
+{"place": "3rd Avenue × East 12th Street", "lat": 40.7319665, "lon": -73.9881565, "osm_node": "42446533"}
+{"place": "3rd Avenue × East 13th Street", "lat": 40.7326183, "lon": -73.9876834, "osm_node": "42436941"}
+{"place": "3rd Avenue × East 14th Street", "lat": 40.7332979, "lon": -73.9871866, "osm_node": "42440729"}
+{"place": "3rd Avenue × East 15th Street", "lat": 40.7339818, "lon": -73.9866911, "osm_node": "42431459"}
+{"place": "3rd Avenue × East 16th Street", "lat": 40.7346235, "lon": -73.9862217, "osm_node": "42449890"}
+{"place": "3rd Avenue × East 9th Street", "lat": 40.7301479, "lon": -73.989482, "osm_node": "42449017"}
+{"place": "3rd Avenue × Saint Marks Place", "lat": 40.7295679, "lon": -73.989905, "osm_node": "42434140"}
+{"place": "3rd Avenue × Stuyvesant Street", "lat": 40.7298613, "lon": -73.989692, "osm_node": "42443296"}
+{"place": "3rd Place × Battery Place", "lat": 40.7074717, "lon": -74.0171151, "osm_node": "42433718"}
+{"place": "3rd Place × Little West Street", "lat": 40.7072114, "lon": -74.0165152, "osm_node": "588593097"}
+{"place": "4th Avenue × Astor Place", "lat": 40.7298936, "lon": -73.9907402, "osm_node": "42439249"}
+{"place": "4th Avenue × Cooper Square", "lat": 40.7298936, "lon": -73.9907402, "osm_node": "42439249"}
+{"place": "4th Avenue × East 10th Street", "lat": 40.7312878, "lon": -73.990388, "osm_node": "42430872"}
+{"place": "4th Avenue × East 11th Street", "lat": 40.731968, "lon": -73.9902172, "osm_node": "42453104"}
+{"place": "4th Avenue × East 12th Street", "lat": 40.7327558, "lon": -73.9900262, "osm_node": "42446528"}
+{"place": "4th Avenue × East 13th Street", "lat": 40.7335235, "lon": -73.989847, "osm_node": "42436939"}
+{"place": "4th Avenue × East 14th Street", "lat": 40.7344282, "lon": -73.9898898, "osm_node": "42440721"}
+{"place": "4th Avenue × East 9th Street", "lat": 40.7305763, "lon": -73.9904913, "osm_node": "42445558"}
+{"place": "4th Avenue × Lafayette Street", "lat": 40.7310098, "lon": -73.9904506, "osm_node": "595407648"}
+{"place": "4th Avenue × Union Square East", "lat": 40.7344282, "lon": -73.9898898, "osm_node": "42440721"}
+{"place": "4th Avenue × Wanamaker Place", "lat": 40.7305763, "lon": -73.9904913, "osm_node": "42445558"}
+{"place": "5th Avenue × East 10th Street", "lat": 40.7334463, "lon": -73.9955159, "osm_node": "42430857"}
+{"place": "5th Avenue × East 11th Street", "lat": 40.7340457, "lon": -73.9950635, "osm_node": "42449067"}
+{"place": "5th Avenue × East 12th Street", "lat": 40.7346805, "lon": -73.9946012, "osm_node": "42439070"}
+{"place": "5th Avenue × East 8th Street", "lat": 40.7322611, "lon": -73.9963683, "osm_node": "42437949"}
+{"place": "5th Avenue × East 9th Street", "lat": 40.7328696, "lon": -73.9959296, "osm_node": "42421877"}
+{"place": "5th Avenue × Washington Mews", "lat": 40.7318643, "lon": -73.9966562, "osm_node": "42433354"}
+{"place": "5th Avenue × Washington Square North", "lat": 40.7314217, "lon": -73.996981, "osm_node": "3584752508"}
+{"place": "5th Avenue × West 10th Street", "lat": 40.7334463, "lon": -73.9955159, "osm_node": "42430857"}
+{"place": "5th Avenue × West 11th Street", "lat": 40.7340457, "lon": -73.9950635, "osm_node": "42449067"}
+{"place": "5th Avenue × West 12th Street", "lat": 40.7346805, "lon": -73.9946012, "osm_node": "42439070"}
+{"place": "5th Avenue × West 8th Street", "lat": 40.7322611, "lon": -73.9963683, "osm_node": "42437949"}
+{"place": "5th Avenue × West 9th Street", "lat": 40.7328696, "lon": -73.9959296, "osm_node": "42421877"}
+{"place": "6th Avenue × Bedford Street", "lat": 40.7284697, "lon": -74.0028017, "osm_node": "4321748237"}
+{"place": "6th Avenue × Bleecker Street", "lat": 40.7297532, "lon": -74.0021622, "osm_node": "42430187"}
+{"place": "6th Avenue × Broome Street", "lat": 40.7241732, "lon": -74.0045754, "osm_node": "42430147"}
+{"place": "6th Avenue × Canal Street", "lat": 40.7218819, "lon": -74.0053547, "osm_node": "3788379733"}
+{"place": "6th Avenue × Carmine Street", "lat": 40.7305503, "lon": -74.0017, "osm_node": "42430205"}
+{"place": "6th Avenue × Charlton Street", "lat": 40.726958, "lon": -74.003445, "osm_node": "42430164"}
+{"place": "6th Avenue × Christopher Street", "lat": 40.7341463, "lon": -73.9991816, "osm_node": "42421889"}
+{"place": "6th Avenue × Church Street", "lat": 40.7179475, "lon": -74.0055763, "osm_node": "4143851142"}
+{"place": "6th Avenue × Congress Street", "lat": 40.7278068, "lon": -74.0030955, "osm_node": "13082559909"}
+{"place": "6th Avenue × Downing Street", "lat": 40.7296952, "lon": -74.0021934, "osm_node": "5854302557"}
+{"place": "6th Avenue × Franklin Street", "lat": 40.7182917, "lon": -74.0053562, "osm_node": "42430115"}
+{"place": "6th Avenue × Grand Street", "lat": 40.7230023, "lon": -74.0050623, "osm_node": "5216470727"}
+{"place": "6th Avenue × Greenwich Avenue", "lat": 40.7336634, "lon": -73.9995234, "osm_node": "42430237"}
+{"place": "6th Avenue × King Street", "lat": 40.727664, "lon": -74.003155, "osm_node": "42430167"}
+{"place": "6th Avenue × Laight Street", "lat": 40.7217117, "lon": -74.0053067, "osm_node": "4143859865"}
+{"place": "6th Avenue × Lispenard Street", "lat": 40.7206562, "lon": -74.0052237, "osm_node": "42430126"}
+{"place": "6th Avenue × Minetta Lane", "lat": 40.7305503, "lon": -74.0017, "osm_node": "42430205"}
+{"place": "6th Avenue × Minetta Street", "lat": 40.7297532, "lon": -74.0021622, "osm_node": "42430187"}
+{"place": "6th Avenue × Prince Street", "lat": 40.726958, "lon": -74.003445, "osm_node": "42430164"}
+{"place": "6th Avenue × Spring Street", "lat": 40.725513, "lon": -74.004031, "osm_node": "42430154"}
+{"place": "6th Avenue × Thompson Street", "lat": 40.7222252, "lon": -74.0053623, "osm_node": "42430136"}
+{"place": "6th Avenue × Vandam Street", "lat": 40.72625, "lon": -74.00373, "osm_node": "42430160"}
+{"place": "6th Avenue × Walker Street", "lat": 40.7198425, "lon": -74.0051699, "osm_node": "42430122"}
+{"place": "6th Avenue × Watts Street", "lat": 40.7236306, "lon": -74.0047955, "osm_node": "42430143"}
+{"place": "6th Avenue × Waverly Place", "lat": 40.732929, "lon": -74.000066, "osm_node": "42430235"}
+{"place": "6th Avenue × West 10th Street", "lat": 40.7347874, "lon": -73.9987127, "osm_node": "42430241"}
+{"place": "6th Avenue × West 3rd Street", "lat": 40.7310625, "lon": -74.0014113, "osm_node": "42430217"}
+{"place": "6th Avenue × West 4th Street", "lat": 40.731706, "lon": -74.000954, "osm_node": "42430231"}
+{"place": "6th Avenue × West 8th Street", "lat": 40.7336634, "lon": -73.9995234, "osm_node": "42430237"}
+{"place": "6th Avenue × West 9th Street", "lat": 40.7341463, "lon": -73.9991816, "osm_node": "42421889"}
+{"place": "6th Avenue × West Broadway", "lat": 40.7206562, "lon": -74.0052237, "osm_node": "42430126"}
+{"place": "6th Avenue × West Washington Place", "lat": 40.732315, "lon": -74.000511, "osm_node": "42430233"}
+{"place": "6th Avenue × White Street", "lat": 40.7190003, "lon": -74.0051464, "osm_node": "42430118"}
+{"place": "6th Avenue × York Street", "lat": 40.7210318, "lon": -74.0052509, "osm_node": "42430131"}
+{"place": "7th Avenue South × Bedford Street", "lat": 40.730719, "lon": -74.00446, "osm_node": "42430782"}
+{"place": "7th Avenue South × Bleecker Street", "lat": 40.7322539, "lon": -74.0035825, "osm_node": "5837088105"}
+{"place": "7th Avenue South × Carmine Street", "lat": 40.7294638, "lon": -74.0051849, "osm_node": "42430761"}
+{"place": "7th Avenue South × Charles Street", "lat": 40.7350811, "lon": -74.0019681, "osm_node": "42430813"}
+{"place": "7th Avenue South × Christopher Street", "lat": 40.7336094, "lon": -74.0028114, "osm_node": "42430805"}
+{"place": "7th Avenue South × Clarkson Street", "lat": 40.7294638, "lon": -74.0051849, "osm_node": "42430761"}
+{"place": "7th Avenue South × Commerce Street", "lat": 40.7318924, "lon": -74.0037892, "osm_node": "42430796"}
+{"place": "7th Avenue South × Grove Street", "lat": 40.7332265, "lon": -74.0030292, "osm_node": "42430803"}
+{"place": "7th Avenue South × Leroy Street", "lat": 40.730321, "lon": -74.004688, "osm_node": "42430770"}
+{"place": "7th Avenue South × Morton Street", "lat": 40.7311289, "lon": -74.0042257, "osm_node": "42430791"}
+{"place": "7th Avenue South × Varick Street", "lat": 40.7294638, "lon": -74.0051849, "osm_node": "42430761"}
+{"place": "7th Avenue South × West 10th Street", "lat": 40.7343413, "lon": -74.002395, "osm_node": "42430811"}
+{"place": "Adams Street × Front Street", "lat": 40.7024813, "lon": -73.9885559, "osm_node": "42492401"}
+{"place": "Adams Street × John Street", "lat": 40.7044752, "lon": -73.9884388, "osm_node": "11669756841"}
+{"place": "Adams Street × Johnson Street", "lat": 40.6950251, "lon": -73.9889427, "osm_node": "42481888"}
+{"place": "Adams Street × Prospect Street", "lat": 40.7007079, "lon": -73.9886901, "osm_node": "42492409"}
+{"place": "Adams Street × Red Cross Place", "lat": 40.6993058, "lon": -73.9887968, "osm_node": "278634251"}
+{"place": "Adams Street × Tech Place", "lat": 40.6950187, "lon": -73.9886923, "osm_node": "278632502"}
+{"place": "Adams Street × Water Street", "lat": 40.7031724, "lon": -73.988762, "osm_node": "42469341"}
+{"place": "Adams Street × York Street", "lat": 40.7015974, "lon": -73.9886274, "osm_node": "42492404"}
+{"place": "Aitken Place × Clinton Street", "lat": 40.6921528, "lon": -73.9934332, "osm_node": "42502649"}
+{"place": "Aitken Place × Livingston Street", "lat": 40.6921528, "lon": -73.9934332, "osm_node": "42502649"}
+{"place": "Aitken Place × Sidney Place", "lat": 40.6924342, "lon": -73.9944602, "osm_node": "42524465"}
+{"place": "Albany Street × Greenwich Street", "lat": 40.7091384, "lon": -74.013089, "osm_node": "42436187"}
+{"place": "Albany Street × South End Avenue", "lat": 40.7100903, "lon": -74.0163736, "osm_node": "42437401"}
+{"place": "Albany Street × Washington Street", "lat": 40.7095053, "lon": -74.0138882, "osm_node": "3772840882"}
+{"place": "Albee Square × Gold Street", "lat": 40.6920899, "lon": -73.9833969, "osm_node": "42494924"}
+{"place": "Albee Square × Willoughby Street", "lat": 40.6920899, "lon": -73.9833969, "osm_node": "42494924"}
+{"place": "Allen St & Houston St（地铁出入口）", "lat": 40.7227887, "lon": -73.9889635, "osm_node": "4388524488"}
+{"place": "Ann Street × Broadway", "lat": 40.7113948, "lon": -74.0086548, "osm_node": "42428391"}
+{"place": "Ann Street × Gold Street", "lat": 40.7094179, "lon": -74.0051228, "osm_node": "42430848"}
+{"place": "Ann Street × Nassau Street", "lat": 40.710588, "lon": -74.0073814, "osm_node": "1538237434"}
+{"place": "Ann Street × Park Row", "lat": 40.7113948, "lon": -74.0086548, "osm_node": "42428391"}
+{"place": "Ann Street × Theatre Alley", "lat": 40.7108209, "lon": -74.0077638, "osm_node": "3658821413"}
+{"place": "Ann Street × Vesey Street", "lat": 40.7113948, "lon": -74.0086548, "osm_node": "42428391"}
+{"place": "Ann Street × William Street", "lat": 40.7099123, "lon": -74.0060881, "osm_node": "1538237248"}
+{"place": "Ashland Place × Myrtle Avenue", "lat": 40.6934915, "lon": -73.9791624, "osm_node": "42470434"}
+{"place": "Ashland Place × Navy Street", "lat": 40.6934915, "lon": -73.9791624, "osm_node": "42470434"}
+{"place": "Ashland Place × Willoughby Street", "lat": 40.691921, "lon": -73.978947, "osm_node": "42470437"}
+{"place": "Astor Place × Broadway", "lat": 40.73008, "lon": -73.992841, "osm_node": "42428471"}
+{"place": "Astor Place × East 8th Street", "lat": 40.7300458, "lon": -73.9911109, "osm_node": "42445543"}
+{"place": "Astor Place × Saint Marks Place", "lat": 40.7295679, "lon": -73.989905, "osm_node": "42434140"}
+{"place": "Atlantic Avenue × Bridge Park Drive", "lat": 40.6920467, "lon": -74.0006264, "osm_node": "42497758"}
+{"place": "Atlantic Avenue × Columbia Street", "lat": 40.6916676, "lon": -73.9994446, "osm_node": "3853864315"}
+{"place": "Atlantic Avenue × Furman Street", "lat": 40.6918907, "lon": -74.0001652, "osm_node": "42493411"}
+{"place": "Atlantic Avenue × Henry Street", "lat": 40.690758, "lon": -73.996233, "osm_node": "42497773"}
+{"place": "Atlantic Avenue × Hicks Street", "lat": 40.6911959, "lon": -73.9977854, "osm_node": "42483504"}
+{"place": "Attorney Street × Delancey Street", "lat": 40.7176795, "lon": -73.9848249, "osm_node": "5173594703"}
+{"place": "Attorney Street × Rivington Street", "lat": 40.7188259, "lon": -73.9842294, "osm_node": "42437071"}
+{"place": "Attorney Street × Stanton Street", "lat": 40.7199847, "lon": -73.9836452, "osm_node": "3670609093"}
+{"place": "Auburn Place × Saint Edwards Street", "lat": 40.6942541, "lon": -73.9780012, "osm_node": "42494844"}
+{"place": "Avenue A × East 10th Street", "lat": 40.7278454, "lon": -73.982238, "osm_node": "42430914"}
+{"place": "Avenue A × East 11th Street", "lat": 40.728446, "lon": -73.98179, "osm_node": "42454997"}
+{"place": "Avenue A × East 12th Street", "lat": 40.729086, "lon": -73.981325, "osm_node": "42446552"}
+{"place": "Avenue A × East 13th Street", "lat": 40.729725, "lon": -73.980858, "osm_node": "42436944"}
+{"place": "Avenue A × East 14th Street", "lat": 40.7304142, "lon": -73.9803596, "osm_node": "42439006"}
+{"place": "Avenue A × East 2nd Street", "lat": 40.7230074, "lon": -73.9857481, "osm_node": "42453604"}
+{"place": "Avenue A × East 3rd Street", "lat": 40.7236472, "lon": -73.9852818, "osm_node": "42437343"}
+{"place": "Avenue A × East 4th Street", "lat": 40.7242664, "lon": -73.9848308, "osm_node": "42455051"}
+{"place": "Avenue A × East 5th Street", "lat": 40.7248589, "lon": -73.9843993, "osm_node": "42453175"}
+{"place": "Avenue A × East 6th Street", "lat": 40.7254711, "lon": -73.9839534, "osm_node": "42444829"}
+{"place": "Avenue A × East 7th Street", "lat": 40.7260512, "lon": -73.9835308, "osm_node": "42434215"}
+{"place": "Avenue A × East 9th Street", "lat": 40.7272732, "lon": -73.9826536, "osm_node": "42449023"}
+{"place": "Avenue A × East Houston Street", "lat": 40.7222849, "lon": -73.9862671, "osm_node": "9166033062"}
+{"place": "Avenue A × Essex Street", "lat": 40.7222849, "lon": -73.9862671, "osm_node": "9166033062"}
+{"place": "Avenue A × Saint Marks Place", "lat": 40.726666, "lon": -73.98309, "osm_node": "42434148"}
+{"place": "Avenue B × Clinton Street", "lat": 40.7214151, "lon": -73.9838696, "osm_node": "1919595921"}
+{"place": "Avenue B × East 10th Street", "lat": 40.7268652, "lon": -73.9799131, "osm_node": "42430924"}
+{"place": "Avenue B × East 11th Street", "lat": 40.727468, "lon": -73.979469, "osm_node": "42455007"}
+{"place": "Avenue B × East 12th Street", "lat": 40.728106, "lon": -73.978998, "osm_node": "42446562"}
+{"place": "Avenue B × East 13th Street", "lat": 40.728746, "lon": -73.978536, "osm_node": "42436947"}
+{"place": "Avenue B × East 14th Street", "lat": 40.7294404, "lon": -73.9780286, "osm_node": "42439001"}
+{"place": "Avenue B × East 2nd Street", "lat": 40.722019, "lon": -73.983444, "osm_node": "42453607"}
+{"place": "Avenue B × East 3rd Street", "lat": 40.722671, "lon": -73.982964, "osm_node": "42437346"}
+{"place": "Avenue B × East 4th Street", "lat": 40.723278, "lon": -73.982524, "osm_node": "42455083"}
+{"place": "Avenue B × East 5th Street", "lat": 40.723882, "lon": -73.982083, "osm_node": "42453177"}
+{"place": "Avenue B × East 6th Street", "lat": 40.724494, "lon": -73.981637, "osm_node": "42444832"}
+{"place": "Avenue B × East 7th Street", "lat": 40.725073, "lon": -73.981211, "osm_node": "42434226"}
+{"place": "Avenue B × East 8th Street", "lat": 40.725685, "lon": -73.980768, "osm_node": "2324482224"}
+{"place": "Avenue B × East 9th Street", "lat": 40.726281, "lon": -73.980333, "osm_node": "42449027"}
+{"place": "Avenue C × East 10th Street", "lat": 40.7258818, "lon": -73.9775411, "osm_node": "42430938"}
+{"place": "Avenue C × East 11th Street", "lat": 40.726465, "lon": -73.9770845, "osm_node": "42455013"}
+{"place": "Avenue C × East 12th Street", "lat": 40.7270883, "lon": -73.9766448, "osm_node": "13205966915"}
+{"place": "Avenue C × East 2nd Street", "lat": 40.7210233, "lon": -73.9810829, "osm_node": "42453610"}
+{"place": "Avenue C × East 3rd Street", "lat": 40.721677, "lon": -73.9806046, "osm_node": "42437349"}
+{"place": "Avenue C × East 4th Street", "lat": 40.7222831, "lon": -73.9801612, "osm_node": "42455175"}
+{"place": "Avenue C × East 5th Street", "lat": 40.7228867, "lon": -73.9797217, "osm_node": "42453158"}
+{"place": "Avenue C × East 6th Street", "lat": 40.7235008, "lon": -73.9792747, "osm_node": "42444833"}
+{"place": "Avenue C × East 7th Street", "lat": 40.7240792, "lon": -73.9788537, "osm_node": "42434233"}
+{"place": "Avenue C × East 8th Street", "lat": 40.7246931, "lon": -73.9784069, "osm_node": "42455181"}
+{"place": "Avenue C × East 9th Street", "lat": 40.7252889, "lon": -73.9779731, "osm_node": "42449029"}
+{"place": "Avenue C × Pitt Street", "lat": 40.7206496, "lon": -73.9813453, "osm_node": "42427358"}
+{"place": "Avenue D × Columbia Street", "lat": 40.7198786, "lon": -73.978792, "osm_node": "42449874"}
+{"place": "Avenue D × East 3rd Street", "lat": 40.720674, "lon": -73.978231, "osm_node": "42437354"}
+{"place": "Avenue D × East 4th Street", "lat": 40.721277, "lon": -73.977788, "osm_node": "42455396"}
+{"place": "Avenue D × East 5th Street", "lat": 40.721885, "lon": -73.977346, "osm_node": "42453160"}
+{"place": "Avenue D × East 6th Street", "lat": 40.722498, "lon": -73.976893, "osm_node": "42444835"}
+{"place": "Avenue D × East 7th Street", "lat": 40.723078, "lon": -73.976477, "osm_node": "42434237"}
+{"place": "Avenue of the Finest × Pearl Street", "lat": 40.7101928, "lon": -74.0011123, "osm_node": "3884569931"}
+{"place": "Avenue of the Finest × Robert F. Wagner Sr. Place", "lat": 40.7101928, "lon": -74.0011123, "osm_node": "3884569931"}
+{"place": "Barclay Street × Broadway", "lat": 40.7119884, "lon": -74.0081342, "osm_node": "272195270"}
+{"place": "Barclay Street × Church Street", "lat": 40.712713, "lon": -74.009634, "osm_node": "42453952"}
+{"place": "Barclay Street × Greenwich Street", "lat": 40.7136173, "lon": -74.011617, "osm_node": "272194254"}
+{"place": "Barclay Street × Park Row", "lat": 40.7119884, "lon": -74.0081342, "osm_node": "272195270"}
+{"place": "Barclay Street × West Broadway", "lat": 40.7133376, "lon": -74.0110084, "osm_node": "42454401"}
+{"place": "Barclay Street × West Street", "lat": 40.714427, "lon": -74.0134218, "osm_node": "42453398"}
+{"place": "Barrow Street × Bedford Street", "lat": 40.7318361, "lon": -74.0051065, "osm_node": "42431531"}
+{"place": "Barrow Street × Bleecker Street", "lat": 40.7322539, "lon": -74.0035825, "osm_node": "5837088105"}
+{"place": "Barrow Street × Commerce Street", "lat": 40.7316248, "lon": -74.0060166, "osm_node": "42431275"}
+{"place": "Barrow Street × Greenwich Street", "lat": 40.7317892, "lon": -74.0078047, "osm_node": "42436126"}
+{"place": "Barrow Street × Hudson Street", "lat": 40.73167, "lon": -74.0066039, "osm_node": "42436384"}
+{"place": "Barrow Street × Sheridan Square", "lat": 40.7329507, "lon": -74.0018089, "osm_node": "42433821"}
+{"place": "Barrow Street × Washington Street", "lat": 40.7318782, "lon": -74.008796, "osm_node": "42452006"}
+{"place": "Barrow Street × West 4th Street", "lat": 40.732841, "lon": -74.002124, "osm_node": "42451987"}
+{"place": "Barrow Street × West Street", "lat": 40.7320194, "lon": -74.010277, "osm_node": "42452008"}
+{"place": "Barrow Street × West Washington Place", "lat": 40.7329507, "lon": -74.0018089, "osm_node": "42433821"}
+{"place": "Baruch Drive × East Houston Street", "lat": 40.7192576, "lon": -73.9772402, "osm_node": "42453365"}
+{"place": "Baruch Place × Stanton Street", "lat": 40.718115, "lon": -73.976879, "osm_node": "42442791"}
+{"place": "Battery Maritime Building（轮渡码头）", "lat": 40.7008035, "lon": -74.0116105, "osm_node": "701654537"}
+{"place": "Battery Park（轮渡码头）", "lat": 40.702856, "lon": -74.0172629, "osm_node": "2044048263"}
+{"place": "Battery Place × Broadway", "lat": 40.7045416, "lon": -74.0142564, "osm_node": "588546891"}
+{"place": "Battery Place × Little West Street", "lat": 40.7049134, "lon": -74.0173422, "osm_node": "246901366"}
+{"place": "Battery Place × State Street", "lat": 40.7045416, "lon": -74.0142564, "osm_node": "588546891"}
+{"place": "Baxter Street × Bayard Street", "lat": 40.716211, "lon": -74.0001342, "osm_node": "7132405547"}
+{"place": "Baxter Street × Canal Street", "lat": 40.7175538, "lon": -73.9993088, "osm_node": "42440810"}
+{"place": "Baxter Street × Centre Market Place", "lat": 40.7195928, "lon": -73.998086, "osm_node": "42439207"}
+{"place": "Baxter Street × Grand Street", "lat": 40.7195928, "lon": -73.998086, "osm_node": "42439207"}
+{"place": "Baxter Street × Hester Street", "lat": 40.7184469, "lon": -73.9987523, "osm_node": "42445612"}
+{"place": "Baxter Street × Walker Street", "lat": 40.7173295, "lon": -73.9994477, "osm_node": "42447255"}
+{"place": "Baxter Street × Worth Street", "lat": 40.7143955, "lon": -74.0005026, "osm_node": "42425955"}
+{"place": "Bay Street × Greene Street", "lat": 40.7201004, "lon": -74.035071, "osm_node": "103863431"}
+{"place": "Bay Street × Hudson Street", "lat": 40.7199699, "lon": -74.0340332, "osm_node": "2652169022"}
+{"place": "Bayard Street × Elizabeth Street", "lat": 40.7153613, "lon": -73.9977158, "osm_node": "42438034"}
+{"place": "Bayard Street × Mott Street", "lat": 40.7156303, "lon": -73.9984926, "osm_node": "42432244"}
+{"place": "Bayard Street × Mulberry Street", "lat": 40.7159216, "lon": -73.9993221, "osm_node": "7132405535"}
+{"place": "Beach Street × Collister Street", "lat": 40.7206968, "lon": -74.0092987, "osm_node": "42434863"}
+{"place": "Beach Street × Greenwich Street", "lat": 40.720765, "lon": -74.010008, "osm_node": "42434871"}
+{"place": "Beach Street × Hudson Street", "lat": 40.7206149, "lon": -74.0084726, "osm_node": "42424610"}
+{"place": "Beach Street × Saint John's Lane", "lat": 40.7203849, "lon": -74.0060136, "osm_node": "42434839"}
+{"place": "Beach Street × Varick Street", "lat": 40.720453, "lon": -74.0066917, "osm_node": "42434845"}
+{"place": "Beach Street × Walker Street", "lat": 40.720428, "lon": -74.0064614, "osm_node": "42434842"}
+{"place": "Beach Street × West Broadway", "lat": 40.7203422, "lon": -74.0054889, "osm_node": "42434837"}
+{"place": "Beaver Street × Broad Street", "lat": 40.7049939, "lon": -74.0115415, "osm_node": "42431868"}
+{"place": "Beaver Street × Broadway", "lat": 40.7050087, "lon": -74.0133273, "osm_node": "42428529"}
+{"place": "Beaver Street × Hanover Street", "lat": 40.7053168, "lon": -74.0090373, "osm_node": "42429504"}
+{"place": "Beaver Street × Marketfield Street", "lat": 40.7050096, "lon": -74.0126119, "osm_node": "42442088"}
+{"place": "Beaver Street × Pearl Street", "lat": 40.7054413, "lon": -74.0080313, "osm_node": "42442107"}
+{"place": "Beaver Street × South William Street", "lat": 40.7051688, "lon": -74.0099816, "osm_node": "42437536"}
+{"place": "Beaver Street × William Street", "lat": 40.7051688, "lon": -74.0099816, "osm_node": "42437536"}
+{"place": "Bedford Street × Carmine Street", "lat": 40.7298634, "lon": -74.0039573, "osm_node": "42431519"}
+{"place": "Bedford Street × Christopher Street", "lat": 40.7331509, "lon": -74.0058626, "osm_node": "339044224"}
+{"place": "Bedford Street × Commerce Street", "lat": 40.7315444, "lon": -74.0049377, "osm_node": "42431273"}
+{"place": "Bedford Street × Downing Street", "lat": 40.729344, "lon": -74.003657, "osm_node": "42431517"}
+{"place": "Bedford Street × Grove Street", "lat": 40.7324485, "lon": -74.005461, "osm_node": "42431536"}
+{"place": "Bedford Street × Leroy Street", "lat": 40.730447, "lon": -74.004303, "osm_node": "42431524"}
+{"place": "Bedford Street × Morton Street", "lat": 40.7310034, "lon": -74.0046246, "osm_node": "42431528"}
+{"place": "Beekman Street × Front Street", "lat": 40.7072195, "lon": -74.0027472, "osm_node": "42452620"}
+{"place": "Beekman Street × Gold Street", "lat": 40.7096642, "lon": -74.004822, "osm_node": "42457311"}
+{"place": "Beekman Street × Nassau Street", "lat": 40.711231, "lon": -74.006478, "osm_node": "42456492"}
+{"place": "Beekman Street × Pearl Street", "lat": 40.7080602, "lon": -74.0034478, "osm_node": "42444271"}
+{"place": "Beekman Street × South Street", "lat": 40.706712, "lon": -74.0023233, "osm_node": "3350498747"}
+{"place": "Beekman Street × Theatre Alley", "lat": 40.7115115, "lon": -74.0067715, "osm_node": "3658821414"}
+{"place": "Beekman Street × Water Street", "lat": 40.7076706, "lon": -74.0031101, "osm_node": "42457292"}
+{"place": "Beekman Street × William Street", "lat": 40.7104144, "lon": -74.0056176, "osm_node": "42448593"}
+{"place": "Benson Street × Franklin Street", "lat": 40.7170954, "lon": -74.0028129, "osm_node": "591567288"}
+{"place": "Benson Street × Leonard Street", "lat": 40.7165204, "lon": -74.003302, "osm_node": "42437933"}
+{"place": "Bleecker Street × Broadway", "lat": 40.7265283, "lon": -73.9958473, "osm_node": "1692433919"}
+{"place": "Bleecker Street × Carmine Street", "lat": 40.7303374, "lon": -74.0024762, "osm_node": "42431773"}
+{"place": "Bleecker Street × Charles Street", "lat": 40.7346517, "lon": -74.0047458, "osm_node": "42431805"}
+{"place": "Bleecker Street × Cornelia Street", "lat": 40.7311376, "lon": -74.0029381, "osm_node": "42429701"}
+{"place": "Bleecker Street × Crosby Street", "lat": 40.7261371, "lon": -73.9950679, "osm_node": "1692433918"}
+{"place": "Bleecker Street × Elizabeth Street", "lat": 40.7254617, "lon": -73.9930426, "osm_node": "42431822"}
+{"place": "Bleecker Street × Grove Street", "lat": 40.732925, "lon": -74.0039756, "osm_node": "42431797"}
+{"place": "Bleecker Street × Jones Alley", "lat": 40.725719, "lon": -73.9940029, "osm_node": "5824300192"}
+{"place": "Bleecker Street × Jones Street", "lat": 40.7317466, "lon": -74.0032895, "osm_node": "42431789"}
+{"place": "Bleecker Street × LaGuardia Place", "lat": 40.7280695, "lon": -73.9989542, "osm_node": "1692433928"}
+{"place": "Bleecker Street × Lafayette Street", "lat": 40.7259268, "lon": -73.9946467, "osm_node": "1692433916"}
+{"place": "Bleecker Street × Leroy Street", "lat": 40.730922, "lon": -74.0028182, "osm_node": "42431777"}
+{"place": "Bleecker Street × MacDougal Street", "lat": 40.7291698, "lon": -74.001188, "osm_node": "1692433938"}
+{"place": "Bleecker Street × Mercer Street", "lat": 40.7269315, "lon": -73.9966626, "osm_node": "1692433920"}
+{"place": "Bleecker Street × Minetta Street", "lat": 40.7297532, "lon": -74.0021622, "osm_node": "42430187"}
+{"place": "Bleecker Street × Morton Street", "lat": 40.7314683, "lon": -74.0031289, "osm_node": "42431785"}
+{"place": "Bleecker Street × Mott Street", "lat": 40.7256521, "lon": -73.993755, "osm_node": "1692433911"}
+{"place": "Bleecker Street × Mulberry Street", "lat": 40.7258473, "lon": -73.9944754, "osm_node": "1692433914"}
+{"place": "Bleecker Street × Sullivan Street", "lat": 40.7288005, "lon": -74.0004308, "osm_node": "1692433935"}
+{"place": "Bleecker Street × Thompson Street", "lat": 40.7284251, "lon": -73.9996723, "osm_node": "1692433932"}
+{"place": "Bleecker Street × West 10th Street", "lat": 40.73401, "lon": -74.004561, "osm_node": "42431804"}
+{"place": "Bleecker Street × Wooster Street", "lat": 40.7276837, "lon": -73.9981746, "osm_node": "1692433924"}
+{"place": "Boerum Place × Red Hook Lane", "lat": 40.6910987, "lon": -73.9891992, "osm_node": "6933321234"}
+{"place": "Bond Street × Bowery", "lat": 40.7256649, "lon": -73.9921182, "osm_node": "42437618"}
+{"place": "Bond Street × Broadway", "lat": 40.727212, "lon": -73.99527, "osm_node": "42428454"}
+{"place": "Bond Street × East 2nd Street", "lat": 40.7256649, "lon": -73.9921182, "osm_node": "42437618"}
+{"place": "Bond Street × Great Jones Alley", "lat": 40.7269435, "lon": -73.9947269, "osm_node": "42429672"}
+{"place": "Bond Street × Lafayette Street", "lat": 40.7266425, "lon": -73.9941184, "osm_node": "42445520"}
+{"place": "Bowery × Broome Street", "lat": 40.7194667, "lon": -73.9943946, "osm_node": "42432184"}
+{"place": "Bowery × Cooper Square", "lat": 40.7270874, "lon": -73.9915502, "osm_node": "1773084402"}
+{"place": "Bowery × Delancey Street", "lat": 40.7203018, "lon": -73.9939937, "osm_node": "1773076511"}
+{"place": "Bowery × East 4th Street", "lat": 40.7270874, "lon": -73.9915502, "osm_node": "1773084402"}
+{"place": "Bowery × Grand Street", "lat": 40.7184777, "lon": -73.994808, "osm_node": "42437589"}
+{"place": "Bowery × Great Jones Street", "lat": 40.7264229, "lon": -73.9918457, "osm_node": "42431168"}
+{"place": "Bowery × Hester Street", "lat": 40.7172902, "lon": -73.9954393, "osm_node": "42437580"}
+{"place": "Bowery × Pell Street", "lat": 40.7146392, "lon": -73.9971724, "osm_node": "1773063787"}
+{"place": "Bridge Park Drive × Joralemon Street", "lat": 40.6943008, "lon": -74.000609, "osm_node": "12179421508"}
+{"place": "Bridge Plaza Court × Concord Street", "lat": 40.6976575, "lon": -73.9860146, "osm_node": "42482553"}
+{"place": "Bridge Plaza Court × Nassau Street", "lat": 40.698472, "lon": -73.986146, "osm_node": "42530490"}
+{"place": "Bridge Street × Broad Street", "lat": 40.7035808, "lon": -74.0115938, "osm_node": "11002109566"}
+{"place": "Bridge Street × Concord Street", "lat": 40.6976167, "lon": -73.9849718, "osm_node": "42482561"}
+{"place": "Bridge Street × Flatbush Avenue Extension", "lat": 40.6972149, "lon": -73.9850084, "osm_node": "42491540"}
+{"place": "Bridge Street × Front Street", "lat": 40.7023515, "lon": -73.9847051, "osm_node": "7707712197"}
+{"place": "Bridge Street × Fulton Mall", "lat": 40.690663, "lon": -73.9853532, "osm_node": "42464832"}
+{"place": "Bridge Street × John Street", "lat": 40.704345, "lon": -73.984583, "osm_node": "42479465"}
+{"place": "Bridge Street × Metrotech Center", "lat": 40.6930502, "lon": -73.9852301, "osm_node": "42480569"}
+{"place": "Bridge Street × Nassau Street", "lat": 40.6984423, "lon": -73.9849127, "osm_node": "42532184"}
+{"place": "Bridge Street × Plymouth Street", "lat": 40.7036962, "lon": -73.9846227, "osm_node": "7707712196"}
+{"place": "Bridge Street × Prospect Street", "lat": 40.7005726, "lon": -73.9848032, "osm_node": "42519833"}
+{"place": "Bridge Street × State Street", "lat": 40.7036181, "lon": -74.0144028, "osm_node": "42444479"}
+{"place": "Bridge Street × Water Street", "lat": 40.7030379, "lon": -73.9846631, "osm_node": "7707712195"}
+{"place": "Bridge Street × Whitehall Street", "lat": 40.7035982, "lon": -74.0131307, "osm_node": "42444480"}
+{"place": "Bridge Street × Willoughby Street", "lat": 40.6921587, "lon": -73.9852776, "osm_node": "42494920"}
+{"place": "Bridge Street × York Street", "lat": 40.7014478, "lon": -73.9847598, "osm_node": "42503949"}
+{"place": "Broad Street × Marketfield Street", "lat": 40.7047613, "lon": -74.0115534, "osm_node": "42431871"}
+{"place": "Broad Street × Pearl Street", "lat": 40.7034746, "lon": -74.0115948, "osm_node": "42431889"}
+{"place": "Broad Street × South Street", "lat": 40.7017865, "lon": -74.0111627, "osm_node": "42431902"}
+{"place": "Broad Street × South William Street", "lat": 40.7042465, "lon": -74.0115763, "osm_node": "42431875"}
+{"place": "Broad Street × Stone Street", "lat": 40.7040261, "lon": -74.0115861, "osm_node": "42431877"}
+{"place": "Broad Street × Water Street", "lat": 40.7029659, "lon": -74.0115133, "osm_node": "42431898"}
+{"place": "Broadway × Broome Street", "lat": 40.7217942, "lon": -73.9998623, "osm_node": "42428438"}
+{"place": "Broadway × Canal Street", "lat": 40.7194015, "lon": -74.0018814, "osm_node": "42428433"}
+{"place": "Broadway × Catherine Lane", "lat": 40.7166598, "lon": -74.0042041, "osm_node": "42428414"}
+{"place": "Broadway × Cedar Street", "lat": 40.7088206, "lon": -74.0108604, "osm_node": "42428374"}
+{"place": "Broadway × Chambers Street", "lat": 40.7141733, "lon": -74.0063041, "osm_node": "272195271"}
+{"place": "Broadway × Cortlandt Street", "lat": 40.7098263, "lon": -74.0100172, "osm_node": "42428376"}
+{"place": "Broadway × Dey Street", "lat": 40.7104309, "lon": -74.0094861, "osm_node": "42428379"}
+{"place": "Broadway × Duane Street", "lat": 40.715236, "lon": -74.00542, "osm_node": "42428405"}
+{"place": "Broadway × East 10th Street", "lat": 40.7317437, "lon": -73.9914641, "osm_node": "42428480"}
+{"place": "Broadway × East 11th Street", "lat": 40.732449, "lon": -73.991289, "osm_node": "42428483"}
+{"place": "Broadway × East 12th Street", "lat": 40.733214, "lon": -73.991114, "osm_node": "42428489"}
+{"place": "Broadway × East 13th Street", "lat": 40.7339814, "lon": -73.990953, "osm_node": "42428491"}
+{"place": "Broadway × East 14th Street", "lat": 40.7347875, "lon": -73.9907407, "osm_node": "42428493"}
+{"place": "Broadway × East 4th Street", "lat": 40.728413, "lon": -73.994252, "osm_node": "42428460"}
+{"place": "Broadway × East 8th Street", "lat": 40.7306005, "lon": -73.9924142, "osm_node": "42428473"}
+{"place": "Broadway × East 9th Street", "lat": 40.7311834, "lon": -73.9919247, "osm_node": "42428476"}
+{"place": "Broadway × Franklin Street", "lat": 40.717449, "lon": -74.003533, "osm_node": "42428420"}
+{"place": "Broadway × Fulton Street", "lat": 40.710913, "lon": -74.0090985, "osm_node": "42428385"}
+{"place": "Broadway × Grand Street", "lat": 40.7208456, "lon": -74.0006622, "osm_node": "42428436"}
+{"place": "Broadway × Great Jones Street", "lat": 40.7278276, "lon": -73.9947496, "osm_node": "42428458"}
+{"place": "Broadway × Howard Street", "lat": 40.7199362, "lon": -74.0014266, "osm_node": "42428434"}
+{"place": "Broadway × John Street", "lat": 40.7103389, "lon": -74.0095729, "osm_node": "42428377"}
+{"place": "Broadway × Leonard Street", "lat": 40.716871, "lon": -74.004026, "osm_node": "5706569905"}
+{"place": "Broadway × Liberty Street", "lat": 40.7091731, "lon": -74.0105706, "osm_node": "42422042"}
+{"place": "Broadway × Lispenard Street", "lat": 40.719153, "lon": -74.002091, "osm_node": "42428431"}
+{"place": "Broadway × Maiden Lane", "lat": 40.7098263, "lon": -74.0100172, "osm_node": "42428376"}
+{"place": "Broadway × Morris Street", "lat": 40.705888, "lon": -74.0132806, "osm_node": "42428365"}
+{"place": "Broadway × Murray Street", "lat": 40.7130447, "lon": -74.0072254, "osm_node": "2821304137"}
+{"place": "Broadway × Park Place", "lat": 40.712544, "lon": -74.0076683, "osm_node": "2821304138"}
+{"place": "Broadway × Pine Street", "lat": 40.7083242, "lon": -74.0112699, "osm_node": "42428371"}
+{"place": "Broadway × Prince Street", "lat": 40.724235, "lon": -73.997785, "osm_node": "42428444"}
+{"place": "Broadway × Reade Street", "lat": 40.7146811, "lon": -74.0058866, "osm_node": "42428402"}
+{"place": "Broadway × Spring Street", "lat": 40.723021, "lon": -73.998812, "osm_node": "42428441"}
+{"place": "Broadway × State Street", "lat": 40.7045416, "lon": -74.0142564, "osm_node": "588546891"}
+{"place": "Broadway × Stone Street", "lat": 40.7040707, "lon": -74.0132054, "osm_node": "42428524"}
+{"place": "Broadway × Thames Street", "lat": 40.7085915, "lon": -74.0110462, "osm_node": "42428373"}
+{"place": "Broadway × Thomas Street", "lat": 40.7157586, "lon": -74.0049777, "osm_node": "42428408"}
+{"place": "Broadway × Union Square East", "lat": 40.7347875, "lon": -73.9907407, "osm_node": "42428493"}
+{"place": "Broadway × Vesey Street", "lat": 40.7113948, "lon": -74.0086548, "osm_node": "42428391"}
+{"place": "Broadway × Walker Street", "lat": 40.7186389, "lon": -74.0025285, "osm_node": "42428428"}
+{"place": "Broadway × Wanamaker Place", "lat": 40.7311834, "lon": -73.9919247, "osm_node": "42428476"}
+{"place": "Broadway × Warren Street", "lat": 40.713618, "lon": -74.006753, "osm_node": "2821304136"}
+{"place": "Broadway × Washington Place", "lat": 40.729009, "lon": -73.993747, "osm_node": "42428464"}
+{"place": "Broadway × Waverly Place", "lat": 40.729581, "lon": -73.993262, "osm_node": "42428468"}
+{"place": "Broadway × West 3rd Street", "lat": 40.7278276, "lon": -73.9947496, "osm_node": "42428458"}
+{"place": "Broadway × West 4th Street", "lat": 40.728413, "lon": -73.994252, "osm_node": "42428460"}
+{"place": "Broadway × White Street", "lat": 40.7180338, "lon": -74.003043, "osm_node": "42428425"}
+{"place": "Broadway × Whitehall Street", "lat": 40.7040707, "lon": -74.0132054, "osm_node": "42428524"}
+{"place": "Broadway × Worth Street", "lat": 40.7162939, "lon": -74.0045248, "osm_node": "42428411"}
+{"place": "Brookfield Place / Battery Park City（轮渡码头）", "lat": 40.7151567, "lon": -74.0180709, "osm_node": "6746710797"}
+{"place": "Brooklyn Bridge Park Pier 6/Atlantic Avenue（轮渡码头）", "lat": 40.6924305, "lon": -74.0020061, "osm_node": "5538389631"}
+{"place": "Broome Street × Centre Market Place", "lat": 40.7207124, "lon": -73.9973444, "osm_node": "42432171"}
+{"place": "Broome Street × Centre Street", "lat": 40.7208346, "lon": -73.9976388, "osm_node": "42427327"}
+{"place": "Broome Street × Chrystie Street", "lat": 40.7190796, "lon": -73.9933726, "osm_node": "42432085"}
+{"place": "Broome Street × Cleveland Place", "lat": 40.7208346, "lon": -73.9976388, "osm_node": "42427327"}
+{"place": "Broome Street × Clinton Street", "lat": 40.7168982, "lon": -73.986194, "osm_node": "42432094"}
+{"place": "Broome Street × Crosby Street", "lat": 40.7214242, "lon": -73.9990287, "osm_node": "42432161"}
+{"place": "Broome Street × Eldridge Street", "lat": 40.7185836, "lon": -73.9917491, "osm_node": "42429644"}
+{"place": "Broome Street × Elizabeth Street", "lat": 40.7198711, "lon": -73.9952571, "osm_node": "42432181"}
+{"place": "Broome Street × Essex Street", "lat": 40.71765, "lon": -73.988671, "osm_node": "42432099"}
+{"place": "Broome Street × Forsyth Street", "lat": 40.7188452, "lon": -73.9926039, "osm_node": "42432111"}
+{"place": "Broome Street × Greene Street", "lat": 40.7225657, "lon": -74.0014195, "osm_node": "42432152"}
+{"place": "Broome Street × Hudson Street", "lat": 40.7245758, "lon": -74.0077594, "osm_node": "42432116"}
+{"place": "Broome Street × Lafayette Street", "lat": 40.7210819, "lon": -73.9982238, "osm_node": "42432165"}
+{"place": "Broome Street × Little 6th Avenue", "lat": 40.7242643, "lon": -74.0047442, "osm_node": "42430108"}
+{"place": "Broome Street × Ludlow Street", "lat": 40.7178944, "lon": -73.9894779, "osm_node": "42432102"}
+{"place": "Broome Street × Mercer Street", "lat": 40.7221954, "lon": -74.0006646, "osm_node": "42432156"}
+{"place": "Broome Street × Mott Street", "lat": 40.7201804, "lon": -73.9960274, "osm_node": "42432178"}
+{"place": "Broome Street × Mulberry Street", "lat": 40.7205066, "lon": -73.9968358, "osm_node": "42432174"}
+{"place": "Broome Street × Norfolk Street", "lat": 40.71741, "lon": -73.9878823, "osm_node": "42432097"}
+{"place": "Broome Street × Orchard Street", "lat": 40.7181237, "lon": -73.9902319, "osm_node": "42432103"}
+{"place": "Broome Street × Pitt Street", "lat": 40.7161377, "lon": -73.9836386, "osm_node": "42427337"}
+{"place": "Broome Street × Ridge Street", "lat": 40.7163967, "lon": -73.9845346, "osm_node": "42432091"}
+{"place": "Broome Street × Suffolk Street", "lat": 40.7171547, "lon": -73.9870412, "osm_node": "42432095"}
+{"place": "Broome Street × Sullivan Street", "lat": 40.724055, "lon": -74.00438, "osm_node": "42432127"}
+{"place": "Broome Street × Thompson Street", "lat": 40.7236874, "lon": -74.0036454, "osm_node": "42432135"}
+{"place": "Broome Street × Watts Street", "lat": 40.7233168, "lon": -74.0029951, "osm_node": "42432142"}
+{"place": "Broome Street × West Broadway", "lat": 40.7233168, "lon": -74.0029951, "osm_node": "42432142"}
+{"place": "Broome Street × Wooster Street", "lat": 40.7229396, "lon": -74.0021789, "osm_node": "42432148"}
+{"place": "Cadman Plaza East × Johnson Street", "lat": 40.695061, "lon": -73.9901161, "osm_node": "42530379"}
+{"place": "Cadman Plaza East × Prospect Street", "lat": 40.7007409, "lon": -73.9897318, "osm_node": "42519812"}
+{"place": "Cadman Plaza East × Red Cross Place", "lat": 40.6995233, "lon": -73.989806, "osm_node": "42525712"}
+{"place": "Cadman Plaza East × Washington Street", "lat": 40.7007409, "lon": -73.9897318, "osm_node": "42519812"}
+{"place": "Cadman Plaza West × Clinton Street", "lat": 40.6961976, "lon": -73.991219, "osm_node": "9907586242"}
+{"place": "Cadman Plaza West × Court Street", "lat": 40.6937557, "lon": -73.9904251, "osm_node": "42485646"}
+{"place": "Cadman Plaza West × Middagh Street", "lat": 40.6998644, "lon": -73.9910914, "osm_node": "2842884234"}
+{"place": "Cadman Plaza West × Montague Street", "lat": 40.6937557, "lon": -73.9904251, "osm_node": "42485646"}
+{"place": "Canal Street × Centre Street", "lat": 40.7180188, "lon": -73.9999527, "osm_node": "42427316"}
+{"place": "Canal Street × Church Street", "lat": 40.7205482, "lon": -74.0034713, "osm_node": "42440825"}
+{"place": "Canal Street × Cortlandt Alley", "lat": 40.7189641, "lon": -74.0012676, "osm_node": "591995273"}
+{"place": "Canal Street × Eldridge Street", "lat": 40.7153571, "lon": -73.9933988, "osm_node": "7480410410"}
+{"place": "Canal Street × Elizabeth Street", "lat": 40.7165497, "lon": -73.9969875, "osm_node": "42440804"}
+{"place": "Canal Street × Essex Street", "lat": 40.7144207, "lon": -73.9902277, "osm_node": "42440785"}
+{"place": "Canal Street × Forsyth Street", "lat": 40.7156185, "lon": -73.99425, "osm_node": "42440798"}
+{"place": "Canal Street × Greene Street", "lat": 40.7204261, "lon": -74.0032974, "osm_node": "8996353563"}
+{"place": "Canal Street × Lafayette Street", "lat": 40.7184492, "lon": -74.0005519, "osm_node": "5706569898"}
+{"place": "Canal Street × Laight Street", "lat": 40.7216847, "lon": -74.0050747, "osm_node": "4143859873"}
+{"place": "Canal Street × Ludlow Street", "lat": 40.7146759, "lon": -73.9911284, "osm_node": "42440679"}
+{"place": "Canal Street × Mercer Street", "lat": 40.7199234, "lon": -74.002596, "osm_node": "42440820"}
+{"place": "Canal Street × Mott Street", "lat": 40.7168306, "lon": -73.9977656, "osm_node": "42432246"}
+{"place": "Canal Street × Mulberry Street", "lat": 40.7171177, "lon": -73.9985901, "osm_node": "42435451"}
+{"place": "Canal Street × Orchard Street", "lat": 40.7149028, "lon": -73.9918872, "osm_node": "42440792"}
+{"place": "Canal Street × Renwick Street", "lat": 40.7243158, "lon": -74.0086711, "osm_node": "42440847"}
+{"place": "Canal Street × Rutgers Street", "lat": 40.7144207, "lon": -73.9902277, "osm_node": "42440785"}
+{"place": "Canal Street × Varick Street", "lat": 40.7225692, "lon": -74.006317, "osm_node": "42440838"}
+{"place": "Canal Street × Walker Street", "lat": 40.7172605, "lon": -73.9989003, "osm_node": "2572245396"}
+{"place": "Canal Street × Watts Street", "lat": 40.7240259, "lon": -74.008445, "osm_node": "4142105811"}
+{"place": "Canal Street × West Broadway", "lat": 40.7213666, "lon": -74.0046193, "osm_node": "42440829"}
+{"place": "Canal Street × Wooster Street", "lat": 40.7208746, "lon": -74.0039266, "osm_node": "42433573"}
+{"place": "Cannon Street × Delancey Street", "lat": 40.7156668, "lon": -73.9800361, "osm_node": "42435548"}
+{"place": "Carlisle Street × Greenwich Street", "lat": 40.7087788, "lon": -74.0132433, "osm_node": "42436184"}
+{"place": "Carlisle Street × Washington Street", "lat": 40.7090829, "lon": -74.0140498, "osm_node": "42452310"}
+{"place": "Carlisle Street × West Street", "lat": 40.7094404, "lon": -74.0148836, "osm_node": "42452314"}
+{"place": "Carmine Street × Clarkson Street", "lat": 40.7294638, "lon": -74.0051849, "osm_node": "42430761"}
+{"place": "Carmine Street × Minetta Lane", "lat": 40.7305503, "lon": -74.0017, "osm_node": "42430205"}
+{"place": "Carmine Street × Varick Street", "lat": 40.7294638, "lon": -74.0051849, "osm_node": "42430761"}
+{"place": "Cathedral Place × Flatbush Avenue Extension", "lat": 40.6967568, "lon": -73.9849763, "osm_node": "4205224101"}
+{"place": "Cathedral Place × Jay Street", "lat": 40.6968438, "lon": -73.987064, "osm_node": "42492524"}
+{"place": "Catherine Lane × Lafayette Street", "lat": 40.7158979, "lon": -74.002827, "osm_node": "42445469"}
+{"place": "Catherine Slip × Cherry Street", "lat": 40.7102075, "lon": -73.9965045, "osm_node": "4121409402"}
+{"place": "Catherine Slip × Monroe Street", "lat": 40.7113738, "lon": -73.9967842, "osm_node": "42433302"}
+{"place": "Catherine Street × Cherry Street", "lat": 40.7102075, "lon": -73.9965045, "osm_node": "4121409402"}
+{"place": "Catherine Street × Division Street", "lat": 40.7140701, "lon": -73.9975839, "osm_node": "12374690314"}
+{"place": "Catherine Street × East Broadway", "lat": 40.7134688, "lon": -73.9972984, "osm_node": "42433537"}
+{"place": "Catherine Street × Henry Street", "lat": 40.7128003, "lon": -73.9971151, "osm_node": "42435910"}
+{"place": "Catherine Street × Madison Street", "lat": 40.7120847, "lon": -73.9969466, "osm_node": "42437124"}
+{"place": "Catherine Street × Monroe Street", "lat": 40.7113738, "lon": -73.9967842, "osm_node": "42433302"}
+{"place": "Cedar Street × Greenwich Street", "lat": 40.7096833, "lon": -74.0128433, "osm_node": "42434413"}
+{"place": "Cedar Street × Nassau Street", "lat": 40.7081076, "lon": -74.009838, "osm_node": "42434410"}
+{"place": "Cedar Street × Pearl Street", "lat": 40.7063877, "lon": -74.007136, "osm_node": "42434418"}
+{"place": "Cedar Street × Trinity Place", "lat": 40.7093107, "lon": -74.011935, "osm_node": "42434412"}
+{"place": "Cedar Street × Washington Street", "lat": 40.7100289, "lon": -74.0136883, "osm_node": "6417761630"}
+{"place": "Cedar Street × West Street", "lat": 40.71046, "lon": -74.0145533, "osm_node": "6417761624"}
+{"place": "Cedar Street × William Street", "lat": 40.7073785, "lon": -74.008622, "osm_node": "42434420"}
+{"place": "Centre Market Place × Grand Street", "lat": 40.7195928, "lon": -73.998086, "osm_node": "42439207"}
+{"place": "Centre Street × Cleveland Place", "lat": 40.7208346, "lon": -73.9976388, "osm_node": "42427327"}
+{"place": "Centre Street × Duane Street", "lat": 40.7139579, "lon": -74.0030498, "osm_node": "4561384853"}
+{"place": "Centre Street × Grand Street", "lat": 40.7197918, "lon": -73.9985146, "osm_node": "42427324"}
+{"place": "Centre Street × Hester Street", "lat": 40.718687, "lon": -73.9994121, "osm_node": "42427319"}
+{"place": "Centre Street × Hogan Place", "lat": 40.7157492, "lon": -74.0016779, "osm_node": "42427305"}
+{"place": "Centre Street × Howard Street", "lat": 40.7189132, "lon": -73.9992327, "osm_node": "42427322"}
+{"place": "Centre Street × Lafayette Street", "lat": 40.7136604, "lon": -74.003649, "osm_node": "9121386338"}
+{"place": "Centre Street × Leonard Street", "lat": 40.7157492, "lon": -74.0016779, "osm_node": "42427305"}
+{"place": "Centre Street × Walker Street", "lat": 40.7176217, "lon": -74.0002647, "osm_node": "42427311"}
+{"place": "Centre Street × White Street", "lat": 40.7169298, "lon": -74.0008126, "osm_node": "42427307"}
+{"place": "Centre Street × Worth Street", "lat": 40.7151561, "lon": -74.0021038, "osm_node": "42427300"}
+{"place": "Chambers Street × Church Street", "lat": 40.7149277, "lon": -74.007932, "osm_node": "42431611"}
+{"place": "Chambers Street × Elk Street", "lat": 40.7134819, "lon": -74.0048174, "osm_node": "42431602"}
+{"place": "Chambers Street × Greenwich Street", "lat": 40.7163041, "lon": -74.0109232, "osm_node": "42431617"}
+{"place": "Chambers Street × River Terrace", "lat": 40.7181289, "lon": -74.0149597, "osm_node": "42431635"}
+{"place": "Chambers Street × West Broadway", "lat": 40.7155294, "lon": -74.0092468, "osm_node": "42431614"}
+{"place": "Chapel Street × Flatbush Avenue Extension", "lat": 40.6972117, "lon": -73.985194, "osm_node": "2406325294"}
+{"place": "Chapel Street × Jay Street", "lat": 40.69728, "lon": -73.98704, "osm_node": "42497734"}
+{"place": "Charles Lane × Washington Street", "lat": 40.7344793, "lon": -74.0084753, "osm_node": "42442078"}
+{"place": "Charles Lane × West Street", "lat": 40.7342172, "lon": -74.0100767, "osm_node": "42442081"}
+{"place": "Charles Street × Greenwich Street", "lat": 40.7343066, "lon": -74.0071547, "osm_node": "42436135"}
+{"place": "Charles Street × Hudson Street", "lat": 40.734439, "lon": -74.0061609, "osm_node": "42436400"}
+{"place": "Charles Street × Washington Street", "lat": 40.7341015, "lon": -74.008507, "osm_node": "42452610"}
+{"place": "Charles Street × Waverly Place", "lat": 40.7351323, "lon": -74.00158, "osm_node": "42433269"}
+{"place": "Charles Street × West 4th Street", "lat": 40.7348912, "lon": -74.0031527, "osm_node": "42452598"}
+{"place": "Charles Street × West Street", "lat": 40.7338609, "lon": -74.0101038, "osm_node": "42452613"}
+{"place": "Charlton Street × Greenwich Street", "lat": 40.7274691, "lon": -74.008842, "osm_node": "42436097"}
+{"place": "Charlton Street × Hudson Street", "lat": 40.7273286, "lon": -74.0073112, "osm_node": "42436364"}
+{"place": "Charlton Street × Prince Street", "lat": 40.726958, "lon": -74.003445, "osm_node": "42430164"}
+{"place": "Charlton Street × Varick Street", "lat": 40.727157, "lon": -74.005545, "osm_node": "42439345"}
+{"place": "Chatham Square × Division Street", "lat": 40.7140701, "lon": -73.9975839, "osm_node": "12374690314"}
+{"place": "Chatham Square × Mott Street", "lat": 40.7135233, "lon": -73.9986438, "osm_node": "1773055865"}
+{"place": "Chatham Square × Park Row", "lat": 40.713449, "lon": -73.9984987, "osm_node": "588455743"}
+{"place": "Chatham Square × Worth Street", "lat": 40.7135233, "lon": -73.9986438, "osm_node": "1773055865"}
+{"place": "Cherry Street × Clinton Street", "lat": 40.7115328, "lon": -73.9867498, "osm_node": "42437503"}
+{"place": "Cherry Street × FDR Drive", "lat": 40.7124114, "lon": -73.9780068, "osm_node": "42437519"}
+{"place": "Cherry Street × Jackson Street", "lat": 40.7122115, "lon": -73.9807115, "osm_node": "7476469426"}
+{"place": "Cherry Street × Jefferson Street", "lat": 40.7113815, "lon": -73.9883106, "osm_node": "42437500"}
+{"place": "Cherry Street × Market Slip", "lat": 40.7105597, "lon": -73.9941336, "osm_node": "5799766717"}
+{"place": "Cherry Street × Market Street", "lat": 40.7105597, "lon": -73.9941336, "osm_node": "5799766717"}
+{"place": "Cherry Street × Rutgers Slip", "lat": 40.7112188, "lon": -73.9899392, "osm_node": "42436563"}
+{"place": "Christopher Columbus Drive × Greene Street", "lat": 40.7173222, "lon": -74.0356181, "osm_node": "103870392"}
+{"place": "Christopher Street × Gay Street", "lat": 40.7339795, "lon": -74.0003725, "osm_node": "42436856"}
+{"place": "Christopher Street × Greenwich Avenue", "lat": 40.7340784, "lon": -73.9996733, "osm_node": "42432191"}
+{"place": "Christopher Street × Greenwich Street", "lat": 40.7328774, "lon": -74.0075136, "osm_node": "42436129"}
+{"place": "Christopher Street × Grove Street", "lat": 40.733847, "lon": -74.0012059, "osm_node": "42433261"}
+{"place": "Christopher Street × Hudson Street", "lat": 40.7330707, "lon": -74.0063829, "osm_node": "42436393"}
+{"place": "Christopher Street × Washington Street", "lat": 40.7326608, "lon": -74.0086473, "osm_node": "42436894"}
+{"place": "Christopher Street × Waverly Place", "lat": 40.733847, "lon": -74.0012059, "osm_node": "42433261"}
+{"place": "Christopher Street × Weehawken Street", "lat": 40.7324688, "lon": -74.0098677, "osm_node": "42436899"}
+{"place": "Christopher Street × West 9th Street", "lat": 40.7341463, "lon": -73.9991816, "osm_node": "42421889"}
+{"place": "Christopher Street × West Street", "lat": 40.7324206, "lon": -74.0102359, "osm_node": "42436903"}
+{"place": "Chrystie Street × Grand Street", "lat": 40.7181637, "lon": -73.993839, "osm_node": "42452067"}
+{"place": "Chrystie Street × Hester Street", "lat": 40.7169812, "lon": -73.9944635, "osm_node": "42445603"}
+{"place": "Chrystie Street × Manhattan Bridge", "lat": 40.7158245, "lon": -73.9948751, "osm_node": "4477147269"}
+{"place": "Chrystie Street × Rivington Street", "lat": 40.7212541, "lon": -73.9922542, "osm_node": "42437113"}
+{"place": "Chrystie Street × Stanton Street", "lat": 40.7224213, "lon": -73.9916699, "osm_node": "42432083"}
+{"place": "Church Street × Cortlandt Street", "lat": 40.7103692, "lon": -74.0112079, "osm_node": "42438155"}
+{"place": "Church Street × Dey Street", "lat": 40.7110135, "lon": -74.0107773, "osm_node": "42453934"}
+{"place": "Church Street × Duane Street", "lat": 40.7160045, "lon": -74.0070792, "osm_node": "42430550"}
+{"place": "Church Street × Franklin Street", "lat": 40.7182549, "lon": -74.0052698, "osm_node": "4143851144"}
+{"place": "Church Street × Fulton Street", "lat": 40.7115277, "lon": -74.0104404, "osm_node": "8840333846"}
+{"place": "Church Street × Leonard Street", "lat": 40.717674, "lon": -74.0057722, "osm_node": "42448171"}
+{"place": "Church Street × Liberty Street", "lat": 40.7096669, "lon": -74.0116583, "osm_node": "42422038"}
+{"place": "Church Street × Lispenard Street", "lat": 40.7200394, "lon": -74.0039146, "osm_node": "42447246"}
+{"place": "Church Street × Murray Street", "lat": 40.7137935, "lon": -74.0088231, "osm_node": "42429562"}
+{"place": "Church Street × Park Place", "lat": 40.7132501, "lon": -74.0092488, "osm_node": "42430004"}
+{"place": "Church Street × Reade Street", "lat": 40.7154325, "lon": -74.007533, "osm_node": "42445356"}
+{"place": "Church Street × Thomas Street", "lat": 40.7165336, "lon": -74.006667, "osm_node": "42429830"}
+{"place": "Church Street × Trinity Place", "lat": 40.7096669, "lon": -74.0116583, "osm_node": "42422038"}
+{"place": "Church Street × Vesey Street", "lat": 40.7120585, "lon": -74.0101209, "osm_node": "8840333851"}
+{"place": "Church Street × Walker Street", "lat": 40.7194761, "lon": -74.0043754, "osm_node": "42447249"}
+{"place": "Church Street × Warren Street", "lat": 40.7143576, "lon": -74.008378, "osm_node": "42449597"}
+{"place": "Church Street × White Street", "lat": 40.7188572, "lon": -74.0048363, "osm_node": "42453777"}
+{"place": "Church Street × Worth Street", "lat": 40.7170784, "lon": -74.0062368, "osm_node": "42452817"}
+{"place": "Clark Street × Columbia Heights", "lat": 40.6983645, "lon": -73.9963273, "osm_node": "42517594"}
+{"place": "Clark Street × Henry Street", "lat": 40.6974594, "lon": -73.9930178, "osm_node": "42517597"}
+{"place": "Clark Street × Hicks Street", "lat": 40.6978919, "lon": -73.9945992, "osm_node": "42483468"}
+{"place": "Clark Street × Monroe Place", "lat": 40.6972185, "lon": -73.9921266, "osm_node": "42517600"}
+{"place": "Clark Street × Willow Street", "lat": 40.6981282, "lon": -73.9954632, "osm_node": "42513270"}
+{"place": "Clarkson Street × Greenwich Street", "lat": 40.7296386, "lon": -74.0083973, "osm_node": "42436115"}
+{"place": "Clarkson Street × Hudson Street", "lat": 40.7294987, "lon": -74.0069519, "osm_node": "42436374"}
+{"place": "Clarkson Street × Varick Street", "lat": 40.7294638, "lon": -74.0051849, "osm_node": "42430761"}
+{"place": "Clarkson Street × Washington Street", "lat": 40.7297123, "lon": -74.0092108, "osm_node": "42440527"}
+{"place": "Cleveland Place × Kenmare Street", "lat": 40.7214592, "lon": -73.9973963, "osm_node": "42430041"}
+{"place": "Cleveland Place × Lafayette Street", "lat": 40.7222994, "lon": -73.9971193, "osm_node": "42442247"}
+{"place": "Cleveland Place × Spring Street", "lat": 40.7222994, "lon": -73.9971193, "osm_node": "42442247"}
+{"place": "Cliff Street × Fulton Street", "lat": 40.7084065, "lon": -74.0047821, "osm_node": "673008453"}
+{"place": "Cliff Street × John Street", "lat": 40.7079259, "lon": -74.0060233, "osm_node": "42433330"}
+{"place": "Clinton Street × East Broadway", "lat": 40.714317, "lon": -73.9871695, "osm_node": "42433551"}
+{"place": "Clinton Street × East Houston Street", "lat": 40.7214151, "lon": -73.9838696, "osm_node": "1919595921"}
+{"place": "Clinton Street × Henry Street", "lat": 40.7136336, "lon": -73.9870806, "osm_node": "42435928"}
+{"place": "Clinton Street × Joralemon Street", "lat": 40.6928482, "lon": -73.9930918, "osm_node": "42502648"}
+{"place": "Clinton Street × Livingston Street", "lat": 40.6921528, "lon": -73.9934332, "osm_node": "42502649"}
+{"place": "Clinton Street × Madison Street", "lat": 40.7129093, "lon": -73.9869665, "osm_node": "42437770"}
+{"place": "Clinton Street × Montague Street", "lat": 40.6942756, "lon": -73.9924126, "osm_node": "42485643"}
+{"place": "Clinton Street × Pierrepont Street", "lat": 40.6949448, "lon": -73.9920972, "osm_node": "42476728"}
+{"place": "Clinton Street × Remsen Street", "lat": 40.6936042, "lon": -73.9927358, "osm_node": "42502645"}
+{"place": "Clinton Street × Rivington Street", "lat": 40.7190825, "lon": -73.9850756, "osm_node": "42437074"}
+{"place": "Clinton Street × Schermerhorn Street", "lat": 40.6915191, "lon": -73.9937273, "osm_node": "42502651"}
+{"place": "Clinton Street × South Street", "lat": 40.7104945, "lon": -73.9865861, "osm_node": "42440449"}
+{"place": "Clinton Street × Stanton Street", "lat": 40.7202373, "lon": -73.9844697, "osm_node": "42432075"}
+{"place": "Clinton Street × State Street", "lat": 40.6908952, "lon": -73.9940379, "osm_node": "42502653"}
+{"place": "Clinton Street × Tillary Street", "lat": 40.6961976, "lon": -73.991219, "osm_node": "9907586242"}
+{"place": "Clinton Street × Williamsburg Bridge", "lat": 40.7176161, "lon": -73.9858243, "osm_node": "3630249566"}
+{"place": "College Place × Love Lane", "lat": 40.6961232, "lon": -73.994553, "osm_node": "42534052"}
+{"place": "Collister Street × Hubert Street", "lat": 40.72141, "lon": -74.009178, "osm_node": "42436309"}
+{"place": "Collister Street × Laight Street", "lat": 40.722068, "lon": -74.0090561, "osm_node": "42440913"}
+{"place": "Columbia Heights × Cranberry Street", "lat": 40.7003172, "lon": -73.9953825, "osm_node": "42535270"}
+{"place": "Columbia Heights × Doughty Street", "lat": 40.7022859, "lon": -73.9944573, "osm_node": "42499339"}
+{"place": "Columbia Heights × Everit Street", "lat": 40.7022859, "lon": -73.9944573, "osm_node": "42499339"}
+{"place": "Columbia Heights × Orange Street", "lat": 40.6996601, "lon": -73.9956954, "osm_node": "42517908"}
+{"place": "Columbia Heights × Pierrepont Street", "lat": 40.6964134, "lon": -73.9972328, "osm_node": "42476706"}
+{"place": "Columbia Heights × Pineapple Street", "lat": 40.6990102, "lon": -73.9960124, "osm_node": "42528611"}
+{"place": "Columbia Heights × Vine Street", "lat": 40.7019516, "lon": -73.9946073, "osm_node": "42486077"}
+{"place": "Columbia Place × Joralemon Street", "lat": 40.693734, "lon": -73.9983129, "osm_node": "42500778"}
+{"place": "Columbia Place × State Street", "lat": 40.6923206, "lon": -73.998991, "osm_node": "10735993845"}
+{"place": "Columbia Street × East Houston Street", "lat": 40.7198786, "lon": -73.978792, "osm_node": "42449874"}
+{"place": "Columbia Street × Grand Street", "lat": 40.7144648, "lon": -73.9816369, "osm_node": "42445630"}
+{"place": "Columbia Street × Rivington Street", "lat": 40.7175542, "lon": -73.9799952, "osm_node": "42437118"}
+{"place": "Concord Street × Duffield Street", "lat": 40.6975813, "lon": -73.9840472, "osm_node": "42482564"}
+{"place": "Concord Street × Gold Street", "lat": 40.6975374, "lon": -73.9830969, "osm_node": "42482569"}
+{"place": "Concord Street × Jay Street", "lat": 40.6976814, "lon": -73.9870206, "osm_node": "42482552"}
+{"place": "Concord Street × Navy Street", "lat": 40.6974407, "lon": -73.9805168, "osm_node": "42481037"}
+{"place": "Concord Street × Prince Street", "lat": 40.6975063, "lon": -73.9822671, "osm_node": "559865298"}
+{"place": "Congress Street × West Houston Street", "lat": 40.7283967, "lon": -74.0030772, "osm_node": "42430468"}
+{"place": "Cooper Square × East 4th Street", "lat": 40.7270874, "lon": -73.9915502, "osm_node": "1773084402"}
+{"place": "Cooper Square × East 5th Street", "lat": 40.7277529, "lon": -73.9912289, "osm_node": "1773121034"}
+{"place": "Cooper Square × East 7th Street", "lat": 40.7289384, "lon": -73.9903653, "osm_node": "42434196"}
+{"place": "Cooper Square × Saint Marks Place", "lat": 40.7295679, "lon": -73.989905, "osm_node": "42434140"}
+{"place": "Cornelia Street × West 4th Street", "lat": 40.7317982, "lon": -74.0011515, "osm_node": "42429700"}
+{"place": "Cortlandt Alley × Franklin Street", "lat": 40.7171454, "lon": -74.0029151, "osm_node": "42432623"}
+{"place": "Cortlandt Alley × Walker Street", "lat": 40.7183162, "lon": -74.0018252, "osm_node": "42432635"}
+{"place": "Cortlandt Street × Maiden Lane", "lat": 40.7098263, "lon": -74.0100172, "osm_node": "42428376"}
+{"place": "Court Street × Joralemon Street", "lat": 40.6925332, "lon": -73.991, "osm_node": "42497588"}
+{"place": "Court Street × Livingston Street", "lat": 40.6915966, "lon": -73.9914484, "osm_node": "42497591"}
+{"place": "Court Street × Montague Street", "lat": 40.6937557, "lon": -73.9904251, "osm_node": "42485646"}
+{"place": "Court Street × Remsen Street", "lat": 40.6930569, "lon": -73.9907109, "osm_node": "597844758"}
+{"place": "Court Street × Schermerhorn Street", "lat": 40.6909891, "lon": -73.9917431, "osm_node": "42497593"}
+{"place": "Court Street × State Street", "lat": 40.690345, "lon": -73.992053, "osm_node": "42497596"}
+{"place": "Cranberry Street × Henry Street", "lat": 40.699392, "lon": -73.992075, "osm_node": "4400225690"}
+{"place": "Cranberry Street × Hicks Street", "lat": 40.6998347, "lon": -73.9936701, "osm_node": "42483455"}
+{"place": "Cranberry Street × Willow Street", "lat": 40.7000754, "lon": -73.9945372, "osm_node": "42513257"}
+{"place": "Crosby Street × Grand Street", "lat": 40.7204371, "lon": -73.9998645, "osm_node": "42452048"}
+{"place": "Crosby Street × Howard Street", "lat": 40.7195526, "lon": -74.0006214, "osm_node": "42439581"}
+{"place": "Crosby Street × Jersey Street", "lat": 40.724662, "lon": -73.996301, "osm_node": "42453327"}
+{"place": "Crosby Street × Prince Street", "lat": 40.7238889, "lon": -73.9969461, "osm_node": "42458267"}
+{"place": "Crosby Street × Spring Street", "lat": 40.7226691, "lon": -73.9979746, "osm_node": "42442255"}
+{"place": "DUMBO/Fulton Ferry（轮渡码头）", "lat": 40.7037337, "lon": -73.9958364, "osm_node": "1437051166"}
+{"place": "Delancey Street × Kenmare Street", "lat": 40.7203018, "lon": -73.9939937, "osm_node": "1773076511"}
+{"place": "Desbrosses Street × Greenwich Street", "lat": 40.7234406, "lon": -74.0095377, "osm_node": "42436017"}
+{"place": "Desbrosses Street × Hudson Street", "lat": 40.7232866, "lon": -74.0080506, "osm_node": "11659009136"}
+{"place": "Desbrosses Street × Washington Street", "lat": 40.7235227, "lon": -74.0103393, "osm_node": "42436021"}
+{"place": "Desbrosses Street × West Street", "lat": 40.7236301, "lon": -74.0113755, "osm_node": "42436024"}
+{"place": "Division Street × Eldridge Street", "lat": 40.7142862, "lon": -73.9939355, "osm_node": "42429636"}
+{"place": "Division Street × Forsyth Street", "lat": 40.7142715, "lon": -73.9941371, "osm_node": "42451650"}
+{"place": "Division Street × Ludlow Street", "lat": 40.7144911, "lon": -73.991227, "osm_node": "42440677"}
+{"place": "Division Street × Market Street", "lat": 40.7142285, "lon": -73.9948397, "osm_node": "42453691"}
+{"place": "Division Street × Orchard Street", "lat": 40.7144213, "lon": -73.9921353, "osm_node": "42453700"}
+{"place": "Dock Street × Front Street", "lat": 40.7026062, "lon": -73.9925633, "osm_node": "42472268"}
+{"place": "Dock Street × Water Street", "lat": 40.7033198, "lon": -73.9925604, "osm_node": "42469329"}
+{"place": "Dominick Street × Hudson Street", "lat": 40.7251935, "lon": -74.0076538, "osm_node": "42436353"}
+{"place": "Dominick Street × Little 6th Avenue", "lat": 40.7249031, "lon": -74.0046576, "osm_node": "592484776"}
+{"place": "Doughty Street × Elizabeth Place", "lat": 40.7021716, "lon": -73.9940696, "osm_node": "42499341"}
+{"place": "Doughty Street × Everit Street", "lat": 40.7022859, "lon": -73.9944573, "osm_node": "42499339"}
+{"place": "Doughty Street × Furman Street", "lat": 40.702491, "lon": -73.9950177, "osm_node": "42493380"}
+{"place": "Doughty Street × Hicks Street", "lat": 40.7017593, "lon": -73.9927692, "osm_node": "42483440"}
+{"place": "Doughty Street × McKenny Street", "lat": 40.7018653, "lon": -73.9931642, "osm_node": "42469596"}
+{"place": "Dover Street × Frankfort Street", "lat": 40.7094916, "lon": -74.001657, "osm_node": "42422283"}
+{"place": "Dover Street × Front Street", "lat": 40.7083786, "lon": -74.0004937, "osm_node": "42438471"}
+{"place": "Dover Street × Pearl Street", "lat": 40.7094916, "lon": -74.001657, "osm_node": "42422283"}
+{"place": "Dover Street × Water Street", "lat": 40.7087864, "lon": -74.0008364, "osm_node": "5378284711"}
+{"place": "Downing Street × Varick Street", "lat": 40.7288513, "lon": -74.0052872, "osm_node": "42436968"}
+{"place": "Duane Street × Greenwich Street", "lat": 40.7174659, "lon": -74.0106308, "osm_node": "42430519"}
+{"place": "Duane Street × Lafayette Street", "lat": 40.7141387, "lon": -74.0034162, "osm_node": "42430535"}
+{"place": "Duane Street × Staple Street", "lat": 40.7173438, "lon": -74.009633, "osm_node": "42430526"}
+{"place": "Duane Street × Trimble Place", "lat": 40.7157929, "lon": -74.0066159, "osm_node": "4754091366"}
+{"place": "Duane Street × West Broadway", "lat": 40.7166109, "lon": -74.0083863, "osm_node": "42430557"}
+{"place": "Duffield Street × Fulton Mall", "lat": 40.690292, "lon": -73.984433, "osm_node": "42464836"}
+{"place": "Duffield Street × Metrotech Center", "lat": 40.693036, "lon": -73.984292, "osm_node": "42480566"}
+{"place": "Duffield Street × Myrtle Avenue", "lat": 40.6936085, "lon": -73.9842856, "osm_node": "6993160951"}
+{"place": "Duffield Street × Nassau Street", "lat": 40.6984063, "lon": -73.9839916, "osm_node": "42528600"}
+{"place": "Duffield Street × Tillary Street", "lat": 40.6961071, "lon": -73.9840826, "osm_node": "598043789"}
+{"place": "Duffield Street × Willoughby Street", "lat": 40.6921272, "lon": -73.9843423, "osm_node": "42494921"}
+{"place": "Dutch Street × Fulton Street", "lat": 40.7098706, "lon": -74.0070413, "osm_node": "42440284"}
+{"place": "Dutch Street × John Street", "lat": 40.7090976, "lon": -74.0078157, "osm_node": "42440340"}
+{"place": "East 10th Street × Stuyvesant Street", "lat": 40.7300742, "lon": -73.9875244, "osm_node": "3892037906"}
+{"place": "East 10th Street × University Place", "lat": 40.7327322, "lon": -73.9938168, "osm_node": "42430861"}
+{"place": "East 10th Street × West 10th Street", "lat": 40.7334463, "lon": -73.9955159, "osm_node": "42430857"}
+{"place": "East 11th Street × University Place", "lat": 40.733304, "lon": -73.993322, "osm_node": "42455026"}
+{"place": "East 11th Street × West 11th Street", "lat": 40.7340457, "lon": -73.9950635, "osm_node": "42449067"}
+{"place": "East 12th Street × University Place", "lat": 40.733922, "lon": -73.992792, "osm_node": "42446521"}
+{"place": "East 12th Street × West 12th Street", "lat": 40.7346805, "lon": -73.9946012, "osm_node": "42439070"}
+{"place": "East 13th Street × University Place", "lat": 40.7345291, "lon": -73.9922554, "osm_node": "42436935"}
+{"place": "East 14th Street × Irving Place", "lat": 40.7339696, "lon": -73.9887887, "osm_node": "42434352"}
+{"place": "East 15th Street × Irving Place", "lat": 40.7346528, "lon": -73.9882945, "osm_node": "42431453"}
+{"place": "East 15th Street × Nathan D. Perlman Place", "lat": 40.732699, "lon": -73.983646, "osm_node": "42431467"}
+{"place": "East 15th Street × Rutherford Place", "lat": 40.733372, "lon": -73.985242, "osm_node": "42431461"}
+{"place": "East 16th Street × First Avenue Loop", "lat": 40.732664, "lon": -73.9816006, "osm_node": "42439323"}
+{"place": "East 16th Street × Nathan D. Perlman Place", "lat": 40.73334, "lon": -73.983176, "osm_node": "42455452"}
+{"place": "East 16th Street × Rutherford Place", "lat": 40.734012, "lon": -73.984773, "osm_node": "42455465"}
+{"place": "East 17th Street × Nathan D. Perlman Place", "lat": 40.7339281, "lon": -73.9827492, "osm_node": "42446885"}
+{"place": "East 17th Street × Rutherford Place", "lat": 40.7345982, "lon": -73.9843469, "osm_node": "42446879"}
+{"place": "East 18th Street × First Avenue Loop", "lat": 40.7338271, "lon": -73.9807369, "osm_node": "42437289"}
+{"place": "East 1st Street × East Houston Street", "lat": 40.7225365, "lon": -73.987092, "osm_node": "4478001045"}
+{"place": "East 1st Street × Ludlow Street", "lat": 40.7225365, "lon": -73.987092, "osm_node": "4478001045"}
+{"place": "East 2nd Street × East Houston Street", "lat": 40.7203948, "lon": -73.980052, "osm_node": "592509222"}
+{"place": "East 3rd Street × Great Jones Street", "lat": 40.7264229, "lon": -73.9918457, "osm_node": "42431168"}
+{"place": "East 4th Street × Lafayette Street", "lat": 40.7278531, "lon": -73.9931425, "osm_node": "42445534"}
+{"place": "East 4th Street × West 4th Street", "lat": 40.728413, "lon": -73.994252, "osm_node": "42428460"}
+{"place": "East 6th Street × Taras Shevchenko Place", "lat": 40.7281239, "lon": -73.9902269, "osm_node": "42443799"}
+{"place": "East 7th Street × Taras Shevchenko Place", "lat": 40.7287, "lon": -73.9898044, "osm_node": "42434197"}
+{"place": "East 8th Street × Greene Street", "lat": 40.7312848, "lon": -73.9940524, "osm_node": "42456211"}
+{"place": "East 8th Street × Lafayette Street", "lat": 40.7300458, "lon": -73.9911109, "osm_node": "42445543"}
+{"place": "East 8th Street × Mercer Street", "lat": 40.7309483, "lon": -73.9932574, "osm_node": "42449589"}
+{"place": "East 8th Street × University Place", "lat": 40.7316016, "lon": -73.994804, "osm_node": "42456303"}
+{"place": "East 8th Street × West 8th Street", "lat": 40.7322611, "lon": -73.9963683, "osm_node": "42437949"}
+{"place": "East 9th Street × University Place", "lat": 40.7321835, "lon": -73.9943085, "osm_node": "42449045"}
+{"place": "East 9th Street × West 9th Street", "lat": 40.7328696, "lon": -73.9959296, "osm_node": "42421877"}
+{"place": "East Broadway (F)（地铁出入口）", "lat": 40.7143975, "lon": -73.9898947, "osm_node": "5183782128"}
+{"place": "East Broadway × Eldridge Street", "lat": 40.7137475, "lon": -73.9939452, "osm_node": "42433542"}
+{"place": "East Broadway × Forsyth Street", "lat": 40.7137475, "lon": -73.9939452, "osm_node": "42433542"}
+{"place": "East Broadway × Grand Street", "lat": 40.7147078, "lon": -73.9824653, "osm_node": "4375208206"}
+{"place": "East Broadway × Jefferson Street", "lat": 40.7141849, "lon": -73.9886961, "osm_node": "42433550"}
+{"place": "East Broadway × Market Street", "lat": 40.713696, "lon": -73.9945699, "osm_node": "42433539"}
+{"place": "East Broadway × Montgomery Street", "lat": 40.7144708, "lon": -73.9853265, "osm_node": "42433553"}
+{"place": "East Broadway × Rutgers Street", "lat": 40.7140532, "lon": -73.990218, "osm_node": "7480301986"}
+{"place": "East Broadway × Samuel Dickstein Plaza", "lat": 40.7145093, "lon": -73.9847081, "osm_node": "42433554"}
+{"place": "East Houston Street × Eldridge Street", "lat": 40.7231118, "lon": -73.989434, "osm_node": "1918039876"}
+{"place": "East Houston Street × Pitt Street", "lat": 40.7206496, "lon": -73.9813453, "osm_node": "42427358"}
+{"place": "Edens Alley × Gold Street", "lat": 40.708668, "lon": -74.006012, "osm_node": "42456583"}
+{"place": "Edens Alley × Ryders Alley", "lat": 40.708531, "lon": -74.0058072, "osm_node": "42454708"}
+{"place": "Edgar Street × Trinity Place", "lat": 40.7069507, "lon": -74.0135153, "osm_node": "4149936235"}
+{"place": "Eldridge Street × Forsyth Street", "lat": 40.7137475, "lon": -73.9939452, "osm_node": "42433542"}
+{"place": "Eldridge Street × Grand Street", "lat": 40.717668, "lon": -73.9922172, "osm_node": "42429643"}
+{"place": "Eldridge Street × Hester Street", "lat": 40.7164855, "lon": -73.9928237, "osm_node": "42429641"}
+{"place": "Eldridge Street × Rivington Street", "lat": 40.72077, "lon": -73.9906316, "osm_node": "42429646"}
+{"place": "Eldridge Street × Stanton Street", "lat": 40.7219217, "lon": -73.990042, "osm_node": "42429647"}
+{"place": "Elizabeth Street × Grand Street", "lat": 40.7187939, "lon": -73.9956895, "osm_node": "42452056"}
+{"place": "Elizabeth Street × Hester Street", "lat": 40.7176001, "lon": -73.9963251, "osm_node": "42445606"}
+{"place": "Elizabeth Street × Kenmare Street", "lat": 40.7206316, "lon": -73.9949663, "osm_node": "42430030"}
+{"place": "Elizabeth Street × Prince Street", "lat": 40.722723, "lon": -73.994153, "osm_node": "42458313"}
+{"place": "Elizabeth Street × Spring Street", "lat": 40.7213148, "lon": -73.9947014, "osm_node": "42442230"}
+{"place": "Elk Street × Reade Street", "lat": 40.7140166, "lon": -74.0044302, "osm_node": "42443588"}
+{"place": "Ellis Island（轮渡码头）", "lat": 40.6989545, "lon": -74.0404631, "osm_node": "605033077"}
+{"place": "Ericsson Place × Hudson Street", "lat": 40.7206149, "lon": -74.0084726, "osm_node": "42424610"}
+{"place": "Essex Street × Grand Street", "lat": 40.7167118, "lon": -73.9891494, "osm_node": "42452084"}
+{"place": "Essex Street × Hester Street", "lat": 40.7155607, "lon": -73.9897482, "osm_node": "42445617"}
+{"place": "Essex Street × Rivington Street", "lat": 40.7198312, "lon": -73.9875441, "osm_node": "42437084"}
+{"place": "Essex Street × Rutgers Street", "lat": 40.7144207, "lon": -73.9902277, "osm_node": "42440785"}
+{"place": "Essex Street × Stanton Street", "lat": 40.7209878, "lon": -73.986948, "osm_node": "42432068"}
+{"place": "Evans Street × Hudson Avenue", "lat": 40.7030712, "lon": -73.9811125, "osm_node": "42500302"}
+{"place": "Evans Street × Little Street", "lat": 40.7030528, "lon": -73.9802502, "osm_node": "42500309"}
+{"place": "Everit Street × Old Fulton Street", "lat": 40.7027404, "lon": -73.994185, "osm_node": "3174844139"}
+{"place": "Exchange Place × Hanover Street", "lat": 40.7055699, "lon": -74.0090526, "osm_node": "42429507"}
+{"place": "Exchange Place × William Street", "lat": 40.7058008, "lon": -74.0098642, "osm_node": "42432679"}
+{"place": "FDR Drive × Grand Street", "lat": 40.7132542, "lon": -73.9775923, "osm_node": "42423295"}
+{"place": "FDR Drive × Morris Street", "lat": 40.7066739, "lon": -74.0159381, "osm_node": "42451370"}
+{"place": "Fair Street × Fleet Place", "lat": 40.6929558, "lon": -73.9817614, "osm_node": "13700954231"}
+{"place": "Fair Street × Prince Street", "lat": 40.6929764, "lon": -73.9825105, "osm_node": "3550741801"}
+{"place": "Flatbush Avenue Extension × Gold Street", "lat": 40.6939602, "lon": -73.98338, "osm_node": "1258875524"}
+{"place": "Flatbush Avenue Extension × Johnson Street", "lat": 40.6948332, "lon": -73.9838003, "osm_node": "1258875532"}
+{"place": "Fleet Place × Fleet Street", "lat": 40.6916461, "lon": -73.9818093, "osm_node": "42501776"}
+{"place": "Fleet Place × Myrtle Avenue", "lat": 40.6935888, "lon": -73.9817381, "osm_node": "42501773"}
+{"place": "Fleet Place × Willoughby Street", "lat": 40.6920362, "lon": -73.981793, "osm_node": "42494926"}
+{"place": "Fletcher Street × Front Street", "lat": 40.7060012, "lon": -74.0052076, "osm_node": "42427254"}
+{"place": "Fletcher Street × Pearl Street", "lat": 40.7070101, "lon": -74.0064417, "osm_node": "42427249"}
+{"place": "Fletcher Street × Water Street", "lat": 40.7063813, "lon": -74.0056937, "osm_node": "42427251"}
+{"place": "Flushing Avenue × Nassau Street", "lat": 40.6982532, "lon": -73.9805619, "osm_node": "42481025"}
+{"place": "Flushing Avenue × Navy Street", "lat": 40.6982532, "lon": -73.9805619, "osm_node": "42481025"}
+{"place": "Flushing Avenue × North Elliott Place", "lat": 40.6981311, "lon": -73.9775345, "osm_node": "42472987"}
+{"place": "Flushing Avenue × North Portland Avenue", "lat": 40.6981006, "lon": -73.9767937, "osm_node": "42504024"}
+{"place": "Forsyth Street × Grand Street", "lat": 40.7179269, "lon": -73.9930731, "osm_node": "42451660"}
+{"place": "Forsyth Street × Henry Street", "lat": 40.7130924, "lon": -73.9936348, "osm_node": "42435920"}
+{"place": "Forsyth Street × Hester Street", "lat": 40.7167392, "lon": -73.9936732, "osm_node": "42445627"}
+{"place": "Forsyth Street × Rivington Street", "lat": 40.7210315, "lon": -73.991485, "osm_node": "42437111"}
+{"place": "Forsyth Street × Stanton Street", "lat": 40.7221822, "lon": -73.9908923, "osm_node": "42432054"}
+{"place": "Frankfort Street × Park Row", "lat": 40.7117274, "lon": -74.0047759, "osm_node": "6793645469"}
+{"place": "Frankfort Street × Pearl Street", "lat": 40.7094916, "lon": -74.001657, "osm_node": "42422283"}
+{"place": "Franklin Place × Franklin Street", "lat": 40.71774, "lon": -74.004154, "osm_node": "42448146"}
+{"place": "Franklin Place × White Street", "lat": 40.7183233, "lon": -74.0036727, "osm_node": "42448147"}
+{"place": "Franklin Street × Greenwich Street", "lat": 40.7194445, "lon": -74.0102398, "osm_node": "42436055"}
+{"place": "Franklin Street × Hudson Street", "lat": 40.719296, "lon": -74.008699, "osm_node": "42436335"}
+{"place": "Franklin Street × Lafayette Street", "lat": 40.7167378, "lon": -74.0020928, "osm_node": "42445479"}
+{"place": "Franklin Street × Varick Street", "lat": 40.7190677, "lon": -74.0069661, "osm_node": "42453038"}
+{"place": "Franklin Street × West Broadway", "lat": 40.71887, "lon": -74.0066144, "osm_node": "42453059"}
+{"place": "Front Street × Gold Street", "lat": 40.7022873, "lon": -73.9828076, "osm_node": "42500009"}
+{"place": "Front Street × Gouverneur Lane", "lat": 40.7042989, "lon": -74.0076468, "osm_node": "42452630"}
+{"place": "Front Street × Hudson Avenue", "lat": 40.702232, "lon": -73.981175, "osm_node": "42500011"}
+{"place": "Front Street × Jay Street", "lat": 40.7024238, "lon": -73.9866885, "osm_node": "42497720"}
+{"place": "Front Street × John Street", "lat": 40.7064117, "lon": -74.0045692, "osm_node": "42440353"}
+{"place": "Front Street × Maiden Lane", "lat": 40.7057998, "lon": -74.0055192, "osm_node": "42452708"}
+{"place": "Front Street × Main Street", "lat": 40.7025594, "lon": -73.9907042, "osm_node": "42499999"}
+{"place": "Front Street × Old Slip", "lat": 40.7038253, "lon": -74.0083431, "osm_node": "42421946"}
+{"place": "Front Street × Pearl Street", "lat": 40.7024529, "lon": -73.9876313, "osm_node": "42469193"}
+{"place": "Front Street × Wall Street", "lat": 40.704799, "lon": -74.0069515, "osm_node": "42452700"}
+{"place": "Front Street × Washington Street", "lat": 40.702523, "lon": -73.9896268, "osm_node": "42500003"}
+{"place": "Front Street × York Street", "lat": 40.7025773, "lon": -73.9916125, "osm_node": "42499996"}
+{"place": "Fulton Mall × Hoyt Street", "lat": 40.690561, "lon": -73.985105, "osm_node": "42464834"}
+{"place": "Fulton Street × Gold Street", "lat": 40.7090956, "lon": -74.0054945, "osm_node": "42440280"}
+{"place": "Fulton Street × Nassau Street", "lat": 40.7102231, "lon": -74.0077439, "osm_node": "42440287"}
+{"place": "Fulton Street × Ryders Alley", "lat": 40.708943, "lon": -74.0052457, "osm_node": "42440278"}
+{"place": "Fulton Street × Water Street", "lat": 40.7074428, "lon": -74.0040737, "osm_node": "42440270"}
+{"place": "Fulton Street × William Street", "lat": 40.7095739, "lon": -74.0064412, "osm_node": "42440282"}
+{"place": "Furman Street × Joralemon Street", "lat": 40.6939034, "lon": -73.9992103, "osm_node": "42493403"}
+{"place": "Gallatin Place × Lawrence Street", "lat": 40.6910889, "lon": -73.986427, "osm_node": "588036470"}
+{"place": "Garden Place × Joralemon Street", "lat": 40.6933027, "lon": -73.9959246, "osm_node": "42512477"}
+{"place": "Garden Place × State Street", "lat": 40.691639, "lon": -73.996727, "osm_node": "42512479"}
+{"place": "Gay Street × Waverly Place", "lat": 40.7332427, "lon": -74.0007095, "osm_node": "42433282"}
+{"place": "Gold Street × Johnson Street", "lat": 40.6948142, "lon": -73.983264, "osm_node": "42481908"}
+{"place": "Gold Street × Liberty Street", "lat": 40.7072416, "lon": -74.007454, "osm_node": "6262915548"}
+{"place": "Gold Street × Maiden Lane", "lat": 40.7072416, "lon": -74.007454, "osm_node": "6262915548"}
+{"place": "Gold Street × Myrtle Avenue", "lat": 40.6936062, "lon": -73.9835754, "osm_node": "597844772"}
+{"place": "Gold Street × Nassau Street", "lat": 40.6983763, "lon": -73.9830389, "osm_node": "559865278"}
+{"place": "Gold Street × Platt Street", "lat": 40.7078606, "lon": -74.0068365, "osm_node": "42429354"}
+{"place": "Gold Street × Plymouth Street", "lat": 40.7036277, "lon": -73.9826479, "osm_node": "598050834"}
+{"place": "Gold Street × Spruce Street", "lat": 40.7101781, "lon": -74.0042431, "osm_node": "42427242"}
+{"place": "Gold Street × Water Street", "lat": 40.7029715, "lon": -73.9827376, "osm_node": "42469362"}
+{"place": "Gold Street × Willoughby Street", "lat": 40.6920899, "lon": -73.9833969, "osm_node": "42494924"}
+{"place": "Gold Street × York Street", "lat": 40.7013624, "lon": -73.9828426, "osm_node": "42503956"}
+{"place": "Gouverneur Lane × South Street", "lat": 40.7037626, "lon": -74.0070517, "osm_node": "42444223"}
+{"place": "Gouverneur Slip East × South Street", "lat": 40.7108145, "lon": -73.9833045, "osm_node": "42434832"}
+{"place": "Gouverneur Slip East × Water Street", "lat": 40.7113383, "lon": -73.9833096, "osm_node": "42434833"}
+{"place": "Gouverneur Slip West × South Street", "lat": 40.7107814, "lon": -73.9837964, "osm_node": "42436971"}
+{"place": "Gouverneur Slip West × Water Street", "lat": 40.7112964, "lon": -73.9839123, "osm_node": "42436974"}
+{"place": "Gouverneur Street × Madison Street", "lat": 40.7131988, "lon": -73.9838874, "osm_node": "42432000"}
+{"place": "Gouverneur Street × Monroe Street", "lat": 40.7124989, "lon": -73.9837744, "osm_node": "42432001"}
+{"place": "Gouverneur Street × Water Street", "lat": 40.711317, "lon": -73.983616, "osm_node": "42432002"}
+{"place": "Governors Island（轮渡码头）〔同名点1〕", "lat": 40.6932682, "lon": -74.0152945, "osm_node": "2405699093"}
+{"place": "Governors Island（轮渡码头）〔同名点2〕", "lat": 40.6932017, "lon": -74.0150361, "osm_node": "9287986219"}
+{"place": "Grace Court Alley × Hicks Street", "lat": 40.6940467, "lon": -73.9964121, "osm_node": "42483476"}
+{"place": "Grace Court × Hicks Street", "lat": 40.6939665, "lon": -73.9964491, "osm_node": "42475745"}
+{"place": "Grand Street × Henry Street", "lat": 40.7143755, "lon": -73.981322, "osm_node": "7499263656"}
+{"place": "Grand Street × Hudson Street", "lat": 40.7149323, "lon": -74.0344459, "osm_node": "103867019"}
+{"place": "Grand Street × Jackson Street", "lat": 40.714251, "lon": -73.9808938, "osm_node": "42427742"}
+{"place": "Grand Street × Lafayette Street", "lat": 40.7200616, "lon": -73.999079, "osm_node": "42445489"}
+{"place": "Grand Street × Lewis Street", "lat": 40.7139728, "lon": -73.9799617, "osm_node": "42452117"}
+{"place": "Grand Street × Ludlow Street", "lat": 40.7169795, "lon": -73.9899465, "osm_node": "42440686"}
+{"place": "Grand Street × Madison Street", "lat": 40.7138456, "lon": -73.979532, "osm_node": "42437786"}
+{"place": "Grand Street × Mercer Street", "lat": 40.721252, "lon": -74.001447, "osm_node": "42449570"}
+{"place": "Grand Street × Mott Street", "lat": 40.7190617, "lon": -73.9964718, "osm_node": "42432282"}
+{"place": "Grand Street × Mulberry Street", "lat": 40.7193317, "lon": -73.9973015, "osm_node": "42435470"}
+{"place": "Grand Street × Norfolk Street", "lat": 40.7164549, "lon": -73.9883771, "osm_node": "42451593"}
+{"place": "Grand Street × Orchard Street", "lat": 40.7172086, "lon": -73.9907021, "osm_node": "42452076"}
+{"place": "Grand Street × Pitt Street", "lat": 40.7152425, "lon": -73.9842337, "osm_node": "42427335"}
+{"place": "Grand Street × Suffolk Street", "lat": 40.7162003, "lon": -73.9875301, "osm_node": "42447428"}
+{"place": "Grand Street × Thompson Street", "lat": 40.7227332, "lon": -74.0044383, "osm_node": "42436763"}
+{"place": "Grand Street × Varick Street", "lat": 40.7231321, "lon": -74.0062154, "osm_node": "42452015"}
+{"place": "Grand Street × West Broadway", "lat": 40.722384, "lon": -74.003768, "osm_node": "42452026"}
+{"place": "Grand Street × Wooster Street", "lat": 40.721995, "lon": -74.002971, "osm_node": "42433574"}
+{"place": "Great Jones Alley × Great Jones Street", "lat": 40.7275705, "lon": -73.9941899, "osm_node": "42429676"}
+{"place": "Great Jones Street × Lafayette Street", "lat": 40.7272894, "lon": -73.9936231, "osm_node": "42431165"}
+{"place": "Great Jones Street × West 3rd Street", "lat": 40.7278276, "lon": -73.9947496, "osm_node": "42428458"}
+{"place": "Greene Street × Morgan Street", "lat": 40.7193938, "lon": -74.0352104, "osm_node": "103882697"}
+{"place": "Greene Street × Pearl Street", "lat": 40.7180831, "lon": -74.035482, "osm_node": "103874465"}
+{"place": "Greene Street × Prince Street", "lat": 40.725008, "lon": -73.999345, "osm_node": "42456197"}
+{"place": "Greene Street × Spring Street", "lat": 40.723795, "lon": -74.000367, "osm_node": "42442273"}
+{"place": "Greene Street × Washington Place", "lat": 40.7297856, "lon": -73.9953096, "osm_node": "42456206"}
+{"place": "Greene Street × Waverly Place", "lat": 40.7303546, "lon": -73.9948305, "osm_node": "42433295"}
+{"place": "Greene Street × West 4th Street", "lat": 40.7291865, "lon": -73.99582, "osm_node": "42456205"}
+{"place": "Greenwich Avenue × West 10th Street", "lat": 40.7346949, "lon": -73.9999737, "osm_node": "42432194"}
+{"place": "Greenwich Avenue × West 8th Street", "lat": 40.7336634, "lon": -73.9995234, "osm_node": "42430237"}
+{"place": "Greenwich St & Vesey St（地铁出入口）〔同名点1〕", "lat": 40.7126429, "lon": -74.011972, "osm_node": "11301572367"}
+{"place": "Greenwich St & Vesey St（地铁出入口）〔同名点2〕", "lat": 40.7127203, "lon": -74.0119444, "osm_node": "11301575769"}
+{"place": "Greenwich St & Vesey St（地铁出入口）〔同名点3〕", "lat": 40.7125398, "lon": -74.0119972, "osm_node": "11301575771"}
+{"place": "Greenwich Street × Harrison Street", "lat": 40.7188059, "lon": -74.0103517, "osm_node": "5812723035"}
+{"place": "Greenwich Street × Hubert Street", "lat": 40.721468, "lon": -74.0098818, "osm_node": "42436060"}
+{"place": "Greenwich Street × Jay Street", "lat": 40.7181146, "lon": -74.0104803, "osm_node": "42436050"}
+{"place": "Greenwich Street × King Street", "lat": 40.7281978, "lon": -74.0087206, "osm_node": "42436100"}
+{"place": "Greenwich Street × Laight Street", "lat": 40.7221396, "lon": -74.0097659, "osm_node": "42436064"}
+{"place": "Greenwich Street × Leroy Street", "lat": 40.7303583, "lon": -74.0081983, "osm_node": "42436119"}
+{"place": "Greenwich Street × Morris Street", "lat": 40.7062776, "lon": -74.0142958, "osm_node": "42436202"}
+{"place": "Greenwich Street × Morton Street", "lat": 40.7310785, "lon": -74.0080005, "osm_node": "42436122"}
+{"place": "Greenwich Street × Murray Street", "lat": 40.714913, "lon": -74.0113363, "osm_node": "42429565"}
+{"place": "Greenwich Street × North Moore Street", "lat": 40.7201244, "lon": -74.0101194, "osm_node": "42436056"}
+{"place": "Greenwich Street × Park Place", "lat": 40.7143259, "lon": -74.0115197, "osm_node": "42430009"}
+{"place": "Greenwich Street × Perry Street", "lat": 40.7350121, "lon": -74.0069712, "osm_node": "42436139"}
+{"place": "Greenwich Street × Reade Street", "lat": 40.7169068, "lon": -74.010766, "osm_node": "5812723036"}
+{"place": "Greenwich Street × Rector Street", "lat": 40.7079832, "lon": -74.0135999, "osm_node": "42436181"}
+{"place": "Greenwich Street × Spring Street", "lat": 40.7260025, "lon": -74.0090892, "osm_node": "42436088"}
+{"place": "Greenwich Street × Thames Street", "lat": 40.7093852, "lon": -74.0129792, "osm_node": "42436192"}
+{"place": "Greenwich Street × Trinity Place", "lat": 40.7062776, "lon": -74.0142958, "osm_node": "42436202"}
+{"place": "Greenwich Street × Vandam Street", "lat": 40.7267539, "lon": -74.00896, "osm_node": "42436093"}
+{"place": "Greenwich Street × Vestry Street", "lat": 40.7227945, "lon": -74.009651, "osm_node": "42436069"}
+{"place": "Greenwich Street × Warren Street", "lat": 40.7156024, "lon": -74.0111062, "osm_node": "5812723033"}
+{"place": "Greenwich Street × Watts Street", "lat": 40.7241026, "lon": -74.0094239, "osm_node": "42436073"}
+{"place": "Greenwich Street × West 10th Street", "lat": 40.733577, "lon": -74.0073392, "osm_node": "42436134"}
+{"place": "Greenwich Street × West Houston Street", "lat": 40.7289193, "lon": -74.0085913, "osm_node": "42436109"}
+{"place": "Grove Street × Hudson Street", "lat": 40.732425, "lon": -74.0064889, "osm_node": "42436390"}
+{"place": "Grove Street × Sheridan Square", "lat": 40.7333766, "lon": -74.0025813, "osm_node": "42433822"}
+{"place": "Grove Street × West 4th Street", "lat": 40.7333766, "lon": -74.0025813, "osm_node": "42433822"}
+{"place": "Grove Street（地铁出入口）", "lat": 40.71921, "lon": -74.0410691, "osm_node": "297886478"}
+{"place": "Hanover Square × Old Slip", "lat": 40.7041084, "lon": -74.0089696, "osm_node": "42421960"}
+{"place": "Hanover Square × Pearl Street", "lat": 40.7045596, "lon": -74.0094849, "osm_node": "42427956"}
+{"place": "Hanover Square × Water Street", "lat": 40.7041084, "lon": -74.0089696, "osm_node": "42421960"}
+{"place": "Hanover Square × William Street", "lat": 40.7047851, "lon": -74.0097419, "osm_node": "42427951"}
+{"place": "Hanover Street × Pearl Street", "lat": 40.7048531, "lon": -74.0089272, "osm_node": "1251958257"}
+{"place": "Hanover Street × Wall Street", "lat": 40.7059917, "lon": -74.0087767, "osm_node": "2824895141"}
+{"place": "Harborside Place × Hudson Street", "lat": 40.7202612, "lon": -74.0337237, "osm_node": "1112485591"}
+{"place": "Harrison Street × Hudson Street", "lat": 40.718642, "lon": -74.008819, "osm_node": "42436330"}
+{"place": "Harrison Street × Staple Street", "lat": 40.7186964, "lon": -74.0093292, "osm_node": "42437463"}
+{"place": "Harrison Street × West Street", "lat": 40.7190475, "lon": -74.0123246, "osm_node": "42453417"}
+{"place": "Henry Street × Hunts Lane", "lat": 40.693673, "lon": -73.994829, "osm_node": "42519230"}
+{"place": "Henry Street × Jefferson Street", "lat": 40.7135073, "lon": -73.9885984, "osm_node": "42435925"}
+{"place": "Henry Street × Joralemon Street", "lat": 40.6931511, "lon": -73.995076, "osm_node": "42519232"}
+{"place": "Henry Street × Love Lane", "lat": 40.69587, "lon": -73.993785, "osm_node": "42519216"}
+{"place": "Henry Street × Market Street", "lat": 40.7130272, "lon": -73.9944601, "osm_node": "42435916"}
+{"place": "Henry Street × Mechanics Alley", "lat": 40.7130535, "lon": -73.9941106, "osm_node": "496707000"}
+{"place": "Henry Street × Middagh Street", "lat": 40.7000513, "lon": -73.9917601, "osm_node": "42502401"}
+{"place": "Henry Street × Montague Street", "lat": 40.6948001, "lon": -73.994301, "osm_node": "42485640"}
+{"place": "Henry Street × Old Fulton Street", "lat": 40.7009921, "lon": -73.9913099, "osm_node": "42519202"}
+{"place": "Henry Street × Oliver Street", "lat": 40.7127254, "lon": -73.9979907, "osm_node": "42431990"}
+{"place": "Henry Street × Orange Street", "lat": 40.698745, "lon": -73.992392, "osm_node": "42517910"}
+{"place": "Henry Street × Pierrepont Street", "lat": 40.6954648, "lon": -73.9939772, "osm_node": "42476721"}
+{"place": "Henry Street × Pineapple Street", "lat": 40.698097, "lon": -73.99271, "osm_node": "42483640"}
+{"place": "Henry Street × Poplar Street", "lat": 40.700691, "lon": -73.991454, "osm_node": "42498552"}
+{"place": "Henry Street × Remsen Street", "lat": 40.6941219, "lon": -73.9946181, "osm_node": "42519223"}
+{"place": "Henry Street × Rutgers Street", "lat": 40.7133803, "lon": -73.9901247, "osm_node": "42435923"}
+{"place": "Henry Street × Samuel Dickstein Plaza", "lat": 40.7138032, "lon": -73.9850499, "osm_node": "42435931"}
+{"place": "Henry Street × State Street", "lat": 40.691416, "lon": -73.995914, "osm_node": "42517465"}
+{"place": "Hester Street × Ludlow Street", "lat": 40.715805, "lon": -73.9905591, "osm_node": "42440682"}
+{"place": "Hester Street × Mott Street", "lat": 40.7178782, "lon": -73.9971031, "osm_node": "42432250"}
+{"place": "Hester Street × Mulberry Street", "lat": 40.7181633, "lon": -73.9979382, "osm_node": "42435456"}
+{"place": "Hester Street × Orchard Street", "lat": 40.7160318, "lon": -73.9913119, "osm_node": "42445620"}
+{"place": "Hicks Street × Joralemon Street", "lat": 40.6934439, "lon": -73.9967132, "osm_node": "42483487"}
+{"place": "Hicks Street × Love Lane", "lat": 40.6963744, "lon": -73.9953127, "osm_node": "42483469"}
+{"place": "Hicks Street × McKenny Street", "lat": 40.7016075, "lon": -73.9932731, "osm_node": "42463965"}
+{"place": "Hicks Street × Middagh Street", "lat": 40.7004856, "lon": -73.9933589, "osm_node": "42483453"}
+{"place": "Hicks Street × Montague Street", "lat": 40.6952262, "lon": -73.9958526, "osm_node": "42483473"}
+{"place": "Hicks Street × Old Fulton Street", "lat": 40.7015534, "lon": -73.9920109, "osm_node": "465132522"}
+{"place": "Hicks Street × Orange Street", "lat": 40.6991851, "lon": -73.9939808, "osm_node": "42483461"}
+{"place": "Hicks Street × Pierrepont Street", "lat": 40.6958921, "lon": -73.9955395, "osm_node": "42476720"}
+{"place": "Hicks Street × Pineapple Street", "lat": 40.6985344, "lon": -73.9942919, "osm_node": "42483466"}
+{"place": "Hicks Street × Poplar Street", "lat": 40.7011345, "lon": -73.9930486, "osm_node": "42483450"}
+{"place": "Hicks Street × Remsen Street", "lat": 40.6945587, "lon": -73.9961651, "osm_node": "42483475"}
+{"place": "Hicks Street × State Street", "lat": 40.6918504, "lon": -73.997488, "osm_node": "42483496"}
+{"place": "Hicks Street × Vine Street", "lat": 40.7015862, "lon": -73.993345, "osm_node": "6720148786"}
+{"place": "High Street × Jay Street", "lat": 40.6992284, "lon": -73.9868604, "osm_node": "42497729"}
+{"place": "High Street × Pearl Street", "lat": 40.6992659, "lon": -73.9878213, "osm_node": "42469218"}
+{"place": "Hoboken NJ Transit Terminal（轮渡码头）", "lat": 40.7350368, "lon": -74.0265592, "osm_node": "1262585259"}
+{"place": "Hogan Place × Leonard Street", "lat": 40.7157492, "lon": -74.0016779, "osm_node": "42427305"}
+{"place": "Holland Tunnel × Holland Tunnel Rotary", "lat": 40.7233722, "lon": -74.0077737, "osm_node": "246885877"}
+{"place": "Houston Street & Lafayette Street at Northeast Corner（地铁出入口）", "lat": 40.7251862, "lon": -73.9948948, "osm_node": "7142969904"}
+{"place": "Houston Street & Lafayette Street at Southeast Corner（地铁出入口）", "lat": 40.7249061, "lon": -73.9952805, "osm_node": "7142969896"}
+{"place": "Howard Street × Lafayette Street", "lat": 40.7192031, "lon": -73.9998623, "osm_node": "42439580"}
+{"place": "Howard Street × Mercer Street", "lat": 40.720341, "lon": -74.002221, "osm_node": "42439583"}
+{"place": "Hubert Street × Hudson Street", "lat": 40.7213306, "lon": -74.0083435, "osm_node": "42436308"}
+{"place": "Hubert Street × Washington Street", "lat": 40.7215294, "lon": -74.0106823, "osm_node": "12416643515"}
+{"place": "Hubert Street × West Street", "lat": 40.7216368, "lon": -74.0117761, "osm_node": "42436316"}
+{"place": "Hudson Avenue × John Street", "lat": 40.704229, "lon": -73.98102, "osm_node": "42479472"}
+{"place": "Hudson Avenue × Navy Street", "lat": 40.7012341, "lon": -73.9808629, "osm_node": "598050845"}
+{"place": "Hudson Avenue × Plymouth Street", "lat": 40.7035762, "lon": -73.9810717, "osm_node": "42472734"}
+{"place": "Hudson Avenue × Water Street", "lat": 40.702909, "lon": -73.981124, "osm_node": "42469364"}
+{"place": "Hudson Avenue × York Street", "lat": 40.7012341, "lon": -73.9808629, "osm_node": "598050845"}
+{"place": "Hudson Street × Jay Street", "lat": 40.7179347, "lon": -74.0089396, "osm_node": "42436326"}
+{"place": "Hudson Street × King Street", "lat": 40.728049, "lon": -74.0071926, "osm_node": "42436369"}
+{"place": "Hudson Street × Leonard Street", "lat": 40.719029, "lon": -74.008747, "osm_node": "42436333"}
+{"place": "Hudson Street × Leroy Street", "lat": 40.7302239, "lon": -74.0068382, "osm_node": "42436377"}
+{"place": "Hudson Street × Morris Street", "lat": 40.7134755, "lon": -74.0347527, "osm_node": "103861405"}
+{"place": "Hudson Street × Morton Street", "lat": 40.7309445, "lon": -74.006721, "osm_node": "42436381"}
+{"place": "Hudson Street × North Moore Street", "lat": 40.7199664, "lon": -74.0085815, "osm_node": "42436336"}
+{"place": "Hudson Street × Pearl Street", "lat": 40.7179676, "lon": -74.0344489, "osm_node": "293790113"}
+{"place": "Hudson Street × Perry Street", "lat": 40.735133, "lon": -74.0060475, "osm_node": "42436404"}
+{"place": "Hudson Street × Reade Street", "lat": 40.7161881, "lon": -74.0091888, "osm_node": "42436322"}
+{"place": "Hudson Street × Saint Lukes Place", "lat": 40.7302239, "lon": -74.0068382, "osm_node": "42436377"}
+{"place": "Hudson Street × Spring Street", "lat": 40.7258538, "lon": -74.0075543, "osm_node": "42436355"}
+{"place": "Hudson Street × Sussex Street", "lat": 40.7142038, "lon": -74.0345999, "osm_node": "752178858"}
+{"place": "Hudson Street × Thomas Street", "lat": 40.717598, "lon": -74.009, "osm_node": "42429833"}
+{"place": "Hudson Street × Vandam Street", "lat": 40.7266017, "lon": -74.0074309, "osm_node": "42436359"}
+{"place": "Hudson Street × West 10th Street", "lat": 40.7337434, "lon": -74.0062788, "osm_node": "42436396"}
+{"place": "Hudson Street × West Houston Street", "lat": 40.7287662, "lon": -74.0070745, "osm_node": "42436371"}
+{"place": "Hudson Street × Worth Street", "lat": 40.7182739, "lon": -74.0088803, "osm_node": "42436327"}
+{"place": "Hudson Street × York Street", "lat": 40.7156577, "lon": -74.0342984, "osm_node": "103875777"}
+{"place": "Jackson Street × Madison Street", "lat": 40.7135531, "lon": -73.9808346, "osm_node": "42427744"}
+{"place": "Jackson Street × South Street", "lat": 40.7110613, "lon": -73.9805703, "osm_node": "42423303"}
+{"place": "Jackson Street × Water Street", "lat": 40.7115248, "lon": -73.980623, "osm_node": "42427750"}
+{"place": "James Street × Madison Street", "lat": 40.711879, "lon": -73.9986817, "osm_node": "42437753"}
+{"place": "James Street × Saint James Place", "lat": 40.7125535, "lon": -73.9989343, "osm_node": "42439813"}
+{"place": "Jay Street × John Street", "lat": 40.7044194, "lon": -73.9865676, "osm_node": "250451189"}
+{"place": "Jay Street × Metrotech Center", "lat": 40.6931259, "lon": -73.9872481, "osm_node": "1693893347"}
+{"place": "Jay Street × Nassau Street", "lat": 40.6985081, "lon": -73.9869717, "osm_node": "6324352259"}
+{"place": "Jay Street × Plymouth Street", "lat": 40.7037568, "lon": -73.9866077, "osm_node": "42472725"}
+{"place": "Jay Street × Smith Street", "lat": 40.6914546, "lon": -73.9873387, "osm_node": "42464827"}
+{"place": "Jay Street × Staple Street", "lat": 40.7179989, "lon": -74.0094928, "osm_node": "42437461"}
+{"place": "Jay Street × Tech Place", "lat": 40.6949665, "lon": -73.987162, "osm_node": "42481889"}
+{"place": "Jay Street × Water Street", "lat": 40.7031065, "lon": -73.9866471, "osm_node": "42469358"}
+{"place": "Jay Street × Willoughby Street", "lat": 40.6922318, "lon": -73.9872962, "osm_node": "4735727610"}
+{"place": "Jay Street × York Street", "lat": 40.7015288, "lon": -73.9867445, "osm_node": "42497721"}
+{"place": "Jefferson Street × Madison Street", "lat": 40.7127817, "lon": -73.9884924, "osm_node": "42437768"}
+{"place": "Jersey Street × Lafayette Street", "lat": 40.724401, "lon": -73.995877, "osm_node": "42445505"}
+{"place": "Jersey Street × Mulberry Street", "lat": 40.7240884, "lon": -73.9953435, "osm_node": "42435485"}
+{"place": "John Street × Nassau Street", "lat": 40.7095371, "lon": -74.0084241, "osm_node": "42440335"}
+{"place": "John Street × South Street", "lat": 40.7057898, "lon": -74.0038751, "osm_node": "42440356"}
+{"place": "John Street × Water Street", "lat": 40.7068521, "lon": -74.0050152, "osm_node": "42440350"}
+{"place": "John Street × William Street", "lat": 40.7087131, "lon": -74.0072873, "osm_node": "42440343"}
+{"place": "Johnson Street × Prince Street", "lat": 40.6947896, "lon": -73.9824541, "osm_node": "42464610"}
+{"place": "Jones Alley × Lafayette Street", "lat": 40.7262619, "lon": -73.9943951, "osm_node": "42421927"}
+{"place": "Jones Street × West 4th Street", "lat": 40.732318, "lon": -74.001663, "osm_node": "42446902"}
+{"place": "Joralemon Street × Sidney Place", "lat": 40.6930089, "lon": -73.9941954, "osm_node": "42528916"}
+{"place": "Joralemon Street × Willow Place", "lat": 40.6936032, "lon": -73.9976084, "osm_node": "42464551"}
+{"place": "Joseph P. Ward Street × Washington Street", "lat": 40.707428, "lon": -74.0146924, "osm_node": "42438030"}
+{"place": "Joseph P. Ward Street × West Street", "lat": 40.7076904, "lon": -74.0155198, "osm_node": "9181525951"}
+{"place": "Kenmare Street × Lafayette Street", "lat": 40.7215953, "lon": -73.9977932, "osm_node": "42430044"}
+{"place": "Kenmare Street × Mott Street", "lat": 40.7208958, "lon": -73.9957503, "osm_node": "42430034"}
+{"place": "Kenmare Street × Mulberry Street", "lat": 40.7211736, "lon": -73.9965747, "osm_node": "42430038"}
+{"place": "King Street × MacDougal Street", "lat": 40.727601, "lon": -74.002513, "osm_node": "42450325"}
+{"place": "King Street × Varick Street", "lat": 40.7278806, "lon": -74.0054267, "osm_node": "42455200"}
+{"place": "LaGuardia Place × Washington Square South", "lat": 40.7299438, "lon": -73.9973576, "osm_node": "42452396"}
+{"place": "LaGuardia Place × West 3rd Street", "lat": 40.7293265, "lon": -73.9978721, "osm_node": "42440553"}
+{"place": "LaGuardia Place × West Broadway", "lat": 40.7270026, "lon": -73.9998695, "osm_node": "42448558"}
+{"place": "LaGuardia Place × West Houston Street", "lat": 40.7270026, "lon": -73.9998695, "osm_node": "42448558"}
+{"place": "Lafayette Street × Leonard Street", "lat": 40.7161862, "lon": -74.0025774, "osm_node": "42445474"}
+{"place": "Lafayette Street × Prince Street", "lat": 40.7236896, "lon": -73.9964625, "osm_node": "42445498"}
+{"place": "Lafayette Street × Reade Street", "lat": 40.7136604, "lon": -74.003649, "osm_node": "9121386338"}
+{"place": "Lafayette Street × Spring Street", "lat": 40.7222994, "lon": -73.9971193, "osm_node": "42442247"}
+{"place": "Lafayette Street × Walker Street", "lat": 40.717948, "lon": -74.001008, "osm_node": "42445484"}
+{"place": "Lafayette Street × Wanamaker Place", "lat": 40.7306356, "lon": -73.9906308, "osm_node": "42445548"}
+{"place": "Lafayette Street × White Street", "lat": 40.7173175, "lon": -74.0015833, "osm_node": "42445481"}
+{"place": "Lafayette Street × Worth Street", "lat": 40.7155918, "lon": -74.0030354, "osm_node": "42445466"}
+{"place": "Laight Street × Saint John's Lane", "lat": 40.7217618, "lon": -74.0057305, "osm_node": "42438781"}
+{"place": "Laight Street × Washington Street", "lat": 40.7222159, "lon": -74.0105584, "osm_node": "42440916"}
+{"place": "Lawrence Street × Metrotech Center", "lat": 40.693088, "lon": -73.986226, "osm_node": "42480571"}
+{"place": "Lawrence Street × Willoughby Street", "lat": 40.6922042, "lon": -73.9862727, "osm_node": "42494919"}
+{"place": "Leonard Street × Varick Street", "lat": 40.718278, "lon": -74.0070866, "osm_node": "42448162"}
+{"place": "Leonard Street × West Broadway", "lat": 40.718278, "lon": -74.0070866, "osm_node": "42448162"}
+{"place": "Leroy Street × Washington Street", "lat": 40.7304414, "lon": -74.0090905, "osm_node": "42456986"}
+{"place": "Leroy Street × West Street", "lat": 40.7305673, "lon": -74.0104166, "osm_node": "42453442"}
+{"place": "Liberty Harbor（轮渡码头）", "lat": 40.7096231, "lon": -74.0399336, "osm_node": "1262585257"}
+{"place": "Liberty Place × Liberty Street", "lat": 40.7087461, "lon": -74.0096155, "osm_node": "42422046"}
+{"place": "Liberty Place × Maiden Lane", "lat": 40.7092589, "lon": -74.0090858, "osm_node": "42454792"}
+{"place": "Liberty State Park（轮渡码头）", "lat": 40.7075327, "lon": -74.0344078, "osm_node": "914032237"}
+{"place": "Liberty Street × Maiden Lane", "lat": 40.7072416, "lon": -74.007454, "osm_node": "6262915548"}
+{"place": "Liberty Street × Nassau Street", "lat": 40.7086249, "lon": -74.0093797, "osm_node": "42422050"}
+{"place": "Liberty Street × South End Avenue", "lat": 40.7115841, "lon": -74.0157844, "osm_node": "42422026"}
+{"place": "Liberty Street × Trinity Place", "lat": 40.7096669, "lon": -74.0116583, "osm_node": "42422038"}
+{"place": "Liberty Street × William Street", "lat": 40.7077288, "lon": -74.0082757, "osm_node": "42422053"}
+{"place": "Lispenard Street × West Broadway", "lat": 40.7206562, "lon": -74.0052237, "osm_node": "42430126"}
+{"place": "Little Street × Plymouth Street", "lat": 40.7035493, "lon": -73.9799867, "osm_node": "42472736"}
+{"place": "Livingston Street × Smith Street", "lat": 40.6904673, "lon": -73.9878775, "osm_node": "42492210"}
+{"place": "Long Slip × Park Lane North", "lat": 40.7327941, "lon": -74.0315284, "osm_node": "11365624207"}
+{"place": "Ludlow Street × Rivington Street", "lat": 40.7200786, "lon": -73.9883599, "osm_node": "42437096"}
+{"place": "Ludlow Street × Stanton Street", "lat": 40.7212346, "lon": -73.9877644, "osm_node": "42432066"}
+{"place": "MacDougal Street × Minetta Lane", "lat": 40.7299869, "lon": -74.0004979, "osm_node": "1692433939"}
+{"place": "MacDougal Street × Prince Street", "lat": 40.7268704, "lon": -74.0031066, "osm_node": "42439335"}
+{"place": "MacDougal Street × Washington Square North", "lat": 40.732218, "lon": -73.998616, "osm_node": "42433281"}
+{"place": "MacDougal Street × Washington Square South", "lat": 40.7310432, "lon": -73.9996039, "osm_node": "1692433941"}
+{"place": "MacDougal Street × Waverly Place", "lat": 40.732218, "lon": -73.998616, "osm_node": "42433281"}
+{"place": "MacDougal Street × West 3rd Street", "lat": 40.7304314, "lon": -74.0001225, "osm_node": "1692433940"}
+{"place": "MacDougal Street × West 4th Street", "lat": 40.7310432, "lon": -73.9996039, "osm_node": "1692433941"}
+{"place": "MacDougal Street × West 8th Street", "lat": 40.7329485, "lon": -73.9980019, "osm_node": "42437951"}
+{"place": "Madison Street × Market Street", "lat": 40.7123181, "lon": -73.9943532, "osm_node": "42437755"}
+{"place": "Madison Street × Mechanics Alley", "lat": 40.7123696, "lon": -73.9937507, "osm_node": "496707003"}
+{"place": "Madison Street × Montgomery Street", "lat": 40.7130809, "lon": -73.9850618, "osm_node": "42437773"}
+{"place": "Madison Street × Oliver Street", "lat": 40.7119737, "lon": -73.9977759, "osm_node": "42431992"}
+{"place": "Madison Street × Saint James Place", "lat": 40.7117851, "lon": -73.9997076, "osm_node": "42437749"}
+{"place": "Maiden Lane × Nassau Street", "lat": 40.7090594, "lon": -74.0088957, "osm_node": "42454795"}
+{"place": "Maiden Lane × Pearl Street", "lat": 40.706735, "lon": -74.0067819, "osm_node": "42444424"}
+{"place": "Maiden Lane × South Street", "lat": 40.7052329, "lon": -74.0047485, "osm_node": "42444242"}
+{"place": "Maiden Lane × Water Street", "lat": 40.7061497, "lon": -74.0060206, "osm_node": "42454798"}
+{"place": "Maiden Lane × William Street", "lat": 40.7079949, "lon": -74.0080097, "osm_node": "42448583"}
+{"place": "Main Street × Plymouth Street", "lat": 40.7038777, "lon": -73.9906133, "osm_node": "1258945452"}
+{"place": "Main Street × Water Street", "lat": 40.7032468, "lon": -73.9906658, "osm_node": "2687331105"}
+{"place": "Market Slip × Market Street", "lat": 40.7105597, "lon": -73.9941336, "osm_node": "5799766717"}
+{"place": "Market Slip × South Street", "lat": 40.7095135, "lon": -73.9940239, "osm_node": "42444116"}
+{"place": "Market Slip × Water Street", "lat": 40.7100934, "lon": -73.9940953, "osm_node": "42452556"}
+{"place": "Market Street × Monroe Street", "lat": 40.7116012, "lon": -73.9942643, "osm_node": "42448430"}
+{"place": "Mercer Street × Prince Street", "lat": 40.724632, "lon": -73.998585, "osm_node": "42449576"}
+{"place": "Mercer Street × Spring Street", "lat": 40.723423, "lon": -73.999609, "osm_node": "42442269"}
+{"place": "Mercer Street × Washington Place", "lat": 40.729406, "lon": -73.994547, "osm_node": "42449582"}
+{"place": "Mercer Street × Waverly Place", "lat": 40.729978, "lon": -73.994064, "osm_node": "42433292"}
+{"place": "Mercer Street × West 3rd Street", "lat": 40.7282036, "lon": -73.995585, "osm_node": "42440545"}
+{"place": "Mercer Street × West 4th Street", "lat": 40.72881, "lon": -73.995061, "osm_node": "42449580"}
+{"place": "Middagh Street × Willow Street", "lat": 40.7007295, "lon": -73.994225, "osm_node": "42502400"}
+{"place": "Minetta Lane × Minetta Street", "lat": 40.730246, "lon": -74.00102, "osm_node": "42436848"}
+{"place": "Monroe Place × Pierrepont Street", "lat": 40.6952191, "lon": -73.993079, "osm_node": "42476725"}
+{"place": "Monroe Street × Montgomery Street", "lat": 40.7123674, "lon": -73.9849081, "osm_node": "42438523"}
+{"place": "Monroe Street × Pike Street", "lat": 40.7117454, "lon": -73.9924507, "osm_node": "42448440"}
+{"place": "Montague Street × Montague Terrace", "lat": 40.6956485, "lon": -73.997391, "osm_node": "42476036"}
+{"place": "Montague Street × Pierrepont Place", "lat": 40.6956485, "lon": -73.997391, "osm_node": "42476036"}
+{"place": "Montague Terrace × Pierrepont Place", "lat": 40.6956485, "lon": -73.997391, "osm_node": "42476036"}
+{"place": "Montague Terrace × Remsen Street", "lat": 40.6949744, "lon": -73.9977089, "osm_node": "42476037"}
+{"place": "Montgomery Street × Samuel Dickstein Plaza", "lat": 40.7138032, "lon": -73.9850499, "osm_node": "42435931"}
+{"place": "Moore Street × Pearl Street", "lat": 40.7032112, "lon": -74.0126385, "osm_node": "42444360"}
+{"place": "Moore Street × Water Street", "lat": 40.7027177, "lon": -74.0122358, "osm_node": "42433834"}
+{"place": "Morris Street × Trinity Place", "lat": 40.7062776, "lon": -74.0142958, "osm_node": "42436202"}
+{"place": "Morris Street × West Street", "lat": 40.7066739, "lon": -74.0159381, "osm_node": "42451370"}
+{"place": "Morton Street × Washington Street", "lat": 40.7311635, "lon": -74.008943, "osm_node": "42454642"}
+{"place": "Morton Street × West Street", "lat": 40.7312977, "lon": -74.0103462, "osm_node": "591454081"}
+{"place": "Mosco Street × Mott Street", "lat": 40.7145118, "lon": -73.9987971, "osm_node": "42432238"}
+{"place": "Mosco Street × Mulberry Street", "lat": 40.7144791, "lon": -73.9995913, "osm_node": "42435435"}
+{"place": "Mott Street × Oliver Street", "lat": 40.7135233, "lon": -73.9986438, "osm_node": "1773055865"}
+{"place": "Mott Street × Pell Street", "lat": 40.714995, "lon": -73.998866, "osm_node": "42432241"}
+{"place": "Mott Street × Prince Street", "lat": 40.723036, "lon": -73.994909, "osm_node": "42432305"}
+{"place": "Mott Street × Spring Street", "lat": 40.7216242, "lon": -73.9954604, "osm_node": "42432302"}
+{"place": "Mott Street × Worth Street", "lat": 40.7135233, "lon": -73.9986438, "osm_node": "1773055865"}
+{"place": "Mulberry Street × Prince Street", "lat": 40.7233679, "lon": -73.9957075, "osm_node": "42435477"}
+{"place": "Mulberry Street × Spring Street", "lat": 40.7219524, "lon": -73.9962656, "osm_node": "5159433792"}
+{"place": "Mulberry Street × Worth Street", "lat": 40.7139391, "lon": -73.9995713, "osm_node": "7132405548"}
+{"place": "Murray Street × River Terrace", "lat": 40.7162867, "lon": -74.0164449, "osm_node": "42429633"}
+{"place": "Murray Street × West Broadway", "lat": 40.7143998, "lon": -74.010163, "osm_node": "42429563"}
+{"place": "Myrtle Avenue × Navy Street", "lat": 40.6934915, "lon": -73.9791624, "osm_node": "42470434"}
+{"place": "Myrtle Avenue × Saint Edwards Street", "lat": 40.6934385, "lon": -73.9778249, "osm_node": "42494845"}
+{"place": "Nassau Street & Frankfort Street at Southeast Corner（地铁出入口）", "lat": 40.7118325, "lon": -74.0050726, "osm_node": "7144875808"}
+{"place": "Nassau Street × Navy Street", "lat": 40.6982532, "lon": -73.9805619, "osm_node": "42481025"}
+{"place": "Nassau Street × Pine Street", "lat": 40.7077053, "lon": -74.0102034, "osm_node": "42429838"}
+{"place": "Nassau Street × Spruce Street", "lat": 40.7116883, "lon": -74.0058474, "osm_node": "42427236"}
+{"place": "Navy Street × Navy Yard Drive", "lat": 40.6997133, "lon": -73.9804642, "osm_node": "42481022"}
+{"place": "Navy Street × Sands Street", "lat": 40.6997133, "lon": -73.9804642, "osm_node": "42481022"}
+{"place": "Navy Street × York Street", "lat": 40.7012341, "lon": -73.9808629, "osm_node": "598050845"}
+{"place": "Navy Yard Drive × Sands Street", "lat": 40.6997133, "lon": -73.9804642, "osm_node": "42481022"}
+{"place": "Newport Parkway × River Drive", "lat": 40.7289228, "lon": -74.0318384, "osm_node": "301546017"}
+{"place": "Newport（轮渡码头）", "lat": 40.7257339, "lon": -74.0344828, "osm_node": "1262585261"}
+{"place": "Norfolk Street × Rivington Street", "lat": 40.7195914, "lon": -73.9867535, "osm_node": "42437082"}
+{"place": "Norfolk Street × Stanton Street", "lat": 40.7207483, "lon": -73.986157, "osm_node": "42432071"}
+{"place": "North Boulevard × Park Lane South", "lat": 40.7312825, "lon": -74.0326991, "osm_node": "293348942"}
+{"place": "North Boulevard × Shore Lane", "lat": 40.7306709, "lon": -74.032821, "osm_node": "3547738745"}
+{"place": "North Elliott Place × Park Avenue", "lat": 40.6963824, "lon": -73.9773691, "osm_node": "42471707"}
+{"place": "North End Avenue × Vesey Place", "lat": 40.715117, "lon": -74.0159482, "osm_node": "42446849"}
+{"place": "North End Avenue × Vesey Street", "lat": 40.714789, "lon": -74.0161825, "osm_node": "42446854"}
+{"place": "North Moore Street × Varick Street", "lat": 40.7197847, "lon": -74.0068153, "osm_node": "42445702"}
+{"place": "North Moore Street × West Broadway", "lat": 40.7196981, "lon": -74.0059645, "osm_node": "42445700"}
+{"place": "Oliver Street × Park Row", "lat": 40.713449, "lon": -73.9984987, "osm_node": "588455743"}
+{"place": "Oliver Street × Saint James Place", "lat": 40.7132575, "lon": -73.9982206, "osm_node": "4158807592"}
+{"place": "Oliver Street × Worth Street", "lat": 40.7135233, "lon": -73.9986438, "osm_node": "1773055865"}
+{"place": "Orange Street × Willow Street", "lat": 40.6994249, "lon": -73.9948465, "osm_node": "42513259"}
+{"place": "Orchard Street × Rivington Street", "lat": 40.7203066, "lon": -73.9891119, "osm_node": "42437106"}
+{"place": "Orchard Street × Stanton Street", "lat": 40.7214626, "lon": -73.9885157, "osm_node": "42432063"}
+{"place": "PATH Elevator（地铁出入口）", "lat": 40.7355589, "lon": -74.0279855, "osm_node": "4471428151"}
+{"place": "Park Avenue × Saint Edwards Street", "lat": 40.6961356, "lon": -73.9783272, "osm_node": "42461974"}
+{"place": "Park Lane North × Washington Boulevard", "lat": 40.7324132, "lon": -74.0339454, "osm_node": "4168386198"}
+{"place": "Park Lane South × River Drive", "lat": 40.7312593, "lon": -74.0317218, "osm_node": "5556751372"}
+{"place": "Park Lane South × Washington Boulevard", "lat": 40.7311208, "lon": -74.0342143, "osm_node": "293348831"}
+{"place": "Park Place × West Broadway", "lat": 40.7138581, "lon": -74.0105746, "osm_node": "42430007"}
+{"place": "Park Row × Vesey Street", "lat": 40.7113948, "lon": -74.0086548, "osm_node": "42428391"}
+{"place": "Paulus Hook Ferry Terminal（轮渡码头）", "lat": 40.713823, "lon": -74.0321239, "osm_node": "2892409681"}
+{"place": "Pearl Street × Peck Slip", "lat": 40.708846, "lon": -74.002503, "osm_node": "42433229"}
+{"place": "Pearl Street × Pine Street", "lat": 40.7060628, "lon": -74.0074544, "osm_node": "42429842"}
+{"place": "Pearl Street × Platt Street", "lat": 40.7072083, "lon": -74.0059779, "osm_node": "42429353"}
+{"place": "Pearl Street × Plymouth Street", "lat": 40.7037882, "lon": -73.9875523, "osm_node": "42469184"}
+{"place": "Pearl Street × Prospect Street", "lat": 40.7006764, "lon": -73.9877408, "osm_node": "42469212"}
+{"place": "Pearl Street × Red Hook Lane", "lat": 40.6918024, "lon": -73.9882134, "osm_node": "42464824"}
+{"place": "Pearl Street × Saint James Place", "lat": 40.7109994, "lon": -74.0004898, "osm_node": "42444277"}
+{"place": "Pearl Street × State Street", "lat": 40.7031643, "lon": -74.0144385, "osm_node": "42444353"}
+{"place": "Pearl Street × Wall Street", "lat": 40.7055443, "lon": -74.0079409, "osm_node": "42444414"}
+{"place": "Pearl Street × Whitehall Street", "lat": 40.7031234, "lon": -74.0130194, "osm_node": "42444355"}
+{"place": "Pearl Street × Willoughby Street", "lat": 40.6922794, "lon": -73.9881997, "osm_node": "42469228"}
+{"place": "Pearl Street × York Street", "lat": 40.7015605, "lon": -73.9876747, "osm_node": "42469205"}
+{"place": "Perry Street × Washington Street", "lat": 40.7347984, "lon": -74.0084507, "osm_node": "42457426"}
+{"place": "Perry Street × West Street", "lat": 40.7345724, "lon": -74.0100438, "osm_node": "42453468"}
+{"place": "Peter Minuit Plaza × State Street", "lat": 40.7024066, "lon": -74.0137834, "osm_node": "279151954"}
+{"place": "Pier 11 / Wall St. Terminal（轮渡码头）", "lat": 40.7024496, "lon": -74.0055028, "osm_node": "166878947"}
+{"place": "Pierrepont Place × Pierrepont Street", "lat": 40.696311, "lon": -73.997078, "osm_node": "42476712"}
+{"place": "Pierrepont Street × Willow Street", "lat": 40.696131, "lon": -73.996413, "osm_node": "42476718"}
+{"place": "Pine Street × Water Street", "lat": 40.705634, "lon": -74.0067527, "osm_node": "42429844"}
+{"place": "Pine Street × William Street", "lat": 40.7069579, "lon": -74.0090037, "osm_node": "42429840"}
+{"place": "Pineapple Street × Willow Street", "lat": 40.6987735, "lon": -73.9951564, "osm_node": "42513265"}
+{"place": "Pitt Street × Rivington Street", "lat": 40.7183141, "lon": -73.9825206, "osm_node": "42427346"}
+{"place": "Pitt Street × Samuel Dickstein Plaza", "lat": 40.7152425, "lon": -73.9842337, "osm_node": "42427335"}
+{"place": "Pitt Street × Stanton Street", "lat": 40.7194618, "lon": -73.9819415, "osm_node": "42427352"}
+{"place": "Platt Street × William Street", "lat": 40.7083391, "lon": -74.0076543, "osm_node": "6262915547"}
+{"place": "Plymouth Street × Washington Street", "lat": 40.7038599, "lon": -73.9895376, "osm_node": "42472714"}
+{"place": "Poplar Street × Willow Street", "lat": 40.7012349, "lon": -73.9934673, "osm_node": "451023550"}
+{"place": "Prince Street × Sullivan Street", "lat": 40.7264953, "lon": -74.0023512, "osm_node": "42439530"}
+{"place": "Prince Street × Thompson Street", "lat": 40.7261202, "lon": -74.0015958, "osm_node": "42436784"}
+{"place": "Prince Street × Tillary Street", "lat": 40.695891, "lon": -73.9824056, "osm_node": "598043811"}
+{"place": "Prince Street × West Broadway", "lat": 40.7257774, "lon": -74.0009057, "osm_node": "42454423"}
+{"place": "Prince Street × Wooster Street", "lat": 40.725382, "lon": -74.000101, "osm_node": "42433578"}
+{"place": "Prospect Street × Washington Street", "lat": 40.7007409, "lon": -73.9897318, "osm_node": "42519812"}
+{"place": "Reade Street × West Broadway", "lat": 40.716029, "lon": -74.0088423, "osm_node": "42445357"}
+{"place": "Rector Street × Trinity Place", "lat": 40.7077766, "lon": -74.0129583, "osm_node": "42446622"}
+{"place": "Rector Street × Washington Street", "lat": 40.7082321, "lon": -74.0143778, "osm_node": "42446632"}
+{"place": "Rector Street × West Street", "lat": 40.7084917, "lon": -74.0152017, "osm_node": "42446640"}
+{"place": "Renwick Street × Spring Street", "lat": 40.7259304, "lon": -74.0083464, "osm_node": "42442288"}
+{"place": "Ridge Street × Rivington Street", "lat": 40.7185765, "lon": -73.9833967, "osm_node": "42437067"}
+{"place": "Ridge Street × Stanton Street", "lat": 40.7197245, "lon": -73.9827973, "osm_node": "42432078"}
+{"place": "River Drive South × Town Square Place", "lat": 40.7265612, "lon": -74.0329145, "osm_node": "103859189"}
+{"place": "River Drive × River Drive South", "lat": 40.7289228, "lon": -74.0318384, "osm_node": "301546017"}
+{"place": "River Drive × Shore Lane", "lat": 40.7305564, "lon": -74.0318643, "osm_node": "3547738744"}
+{"place": "River Terrace × Vesey Place", "lat": 40.7155474, "lon": -74.0166469, "osm_node": "42445286"}
+{"place": "River Terrace × Warren Street", "lat": 40.7176755, "lon": -74.0157766, "osm_node": "42445291"}
+{"place": "Rivington Street × Suffolk Street", "lat": 40.7193368, "lon": -73.9859139, "osm_node": "42437078"}
+{"place": "Rutgers Slip × Rutgers Street", "lat": 40.7112188, "lon": -73.9899392, "osm_node": "42436563"}
+{"place": "Rutgers Slip × South Street", "lat": 40.7101204, "lon": -73.9897857, "osm_node": "42443928"}
+{"place": "Saint Edwards Street × Willoughby Street", "lat": 40.6918829, "lon": -73.9775376, "osm_node": "42494847"}
+{"place": "Saint John's Lane × York Street", "lat": 40.7210691, "lon": -74.0058479, "osm_node": "42438779"}
+{"place": "Second Ave (F,V)（地铁出入口）〔同名点1〕", "lat": 40.7239476, "lon": -73.991277, "osm_node": "494509181"}
+{"place": "Second Ave (F,V)（地铁出入口）〔同名点2〕", "lat": 40.7236744, "lon": -73.9916589, "osm_node": "494509182"}
+{"place": "Sheridan Square × West 4th Street", "lat": 40.7333766, "lon": -74.0025813, "osm_node": "42433822"}
+{"place": "Sheridan Square × West Washington Place", "lat": 40.7329507, "lon": -74.0018089, "osm_node": "42433821"}
+{"place": "Sidney Place × State Street", "lat": 40.6911799, "lon": -73.995064, "osm_node": "42517467"}
+{"place": "South End Avenue × West Thames Street", "lat": 40.708457, "lon": -74.017398, "osm_node": "42427412"}
+{"place": "South Street × Wall Street", "lat": 40.7042528, "lon": -74.0062946, "osm_node": "42444230"}
+{"place": "South Street × Whitehall Street", "lat": 40.7015254, "lon": -74.0124277, "osm_node": "42444200"}
+{"place": "South William Street × William Street", "lat": 40.7051688, "lon": -74.0099816, "osm_node": "42437536"}
+{"place": "Spring Street × Sullivan Street", "lat": 40.725252, "lon": -74.003376, "osm_node": "42439527"}
+{"place": "Spring Street × Thompson Street", "lat": 40.72488, "lon": -74.002619, "osm_node": "42436779"}
+{"place": "Spring Street × Washington Street", "lat": 40.7260802, "lon": -74.0099122, "osm_node": "42442291"}
+{"place": "Spring Street × West Broadway", "lat": 40.7245552, "lon": -74.0019395, "osm_node": "42442276"}
+{"place": "Spring Street × West Street", "lat": 40.7261761, "lon": -74.0108723, "osm_node": "42442294"}
+{"place": "Spring Street × Wooster Street", "lat": 40.724166, "lon": -74.001127, "osm_node": "42433577"}
+{"place": "Stanton Street × Suffolk Street", "lat": 40.7204937, "lon": -73.9853164, "osm_node": "42432073"}
+{"place": "State Street × Water Street", "lat": 40.7024415, "lon": -74.0128371, "osm_node": "42426747"}
+{"place": "State Street × Whitehall Street", "lat": 40.7024415, "lon": -74.0128371, "osm_node": "42426747"}
+{"place": "State Street × Willow Place", "lat": 40.692087, "lon": -73.998339, "osm_node": "42464553"}
+{"place": "Stone Street × Whitehall Street", "lat": 40.7040707, "lon": -74.0132054, "osm_node": "42428524"}
+{"place": "Sullivan Street × Washington Square South", "lat": 40.7306557, "lon": -73.9988148, "osm_node": "42439542"}
+{"place": "Sullivan Street × West 3rd Street", "lat": 40.7300598, "lon": -73.9993655, "osm_node": "42439537"}
+{"place": "Target Driveway × Washington Boulevard", "lat": 40.7324252, "lon": -74.0341629, "osm_node": "4170064723"}
+{"place": "Thames Street × Trinity Place", "lat": 40.7090349, "lon": -74.0121098, "osm_node": "42456888"}
+{"place": "Thomas Street × Trimble Place", "lat": 40.7163185, "lon": -74.0061911, "osm_node": "42429829"}
+{"place": "Thomas Street × West Broadway", "lat": 40.7171326, "lon": -74.0079807, "osm_node": "42429832"}
+{"place": "Thompson Street × Washington Square South", "lat": 40.7302937, "lon": -73.9980762, "osm_node": "42436796"}
+{"place": "Thompson Street × Watts Street", "lat": 40.7234576, "lon": -74.0038418, "osm_node": "42436770"}
+{"place": "Thompson Street × West 3rd Street", "lat": 40.729686, "lon": -73.9986042, "osm_node": "42436793"}
+{"place": "Town Square Place × Washington Boulevard", "lat": 40.7267223, "lon": -74.0346862, "osm_node": "2881922068"}
+{"place": "University Place × Washington Mews", "lat": 40.7312141, "lon": -73.9951339, "osm_node": "42433356"}
+{"place": "University Place × Washington Square East", "lat": 40.730721, "lon": -73.9955665, "osm_node": "42433298"}
+{"place": "University Place × Washington Square North", "lat": 40.730721, "lon": -73.9955665, "osm_node": "42433298"}
+{"place": "University Place × Waverly Place", "lat": 40.730721, "lon": -73.9955665, "osm_node": "42433298"}
+{"place": "Vandam Street × Varick Street", "lat": 40.726435, "lon": -74.005658, "osm_node": "42445574"}
+{"place": "Varick Street × Vestry Street", "lat": 40.7224747, "lon": -74.0067245, "osm_node": "246885162"}
+{"place": "Varick Street × West Broadway", "lat": 40.718278, "lon": -74.0070866, "osm_node": "42448162"}
+{"place": "Varick Street × West Houston Street", "lat": 40.7286179, "lon": -74.0053218, "osm_node": "42448563"}
+{"place": "Vestry Street × Washington Street", "lat": 40.7228729, "lon": -74.0104496, "osm_node": "42438060"}
+{"place": "Walker Street × West Broadway", "lat": 40.7200757, "lon": -74.0056628, "osm_node": "42434855"}
+{"place": "Wall Street × Water Street", "lat": 40.7051798, "lon": -74.0074068, "osm_node": "42453902"}
+{"place": "Wall Street × William Street", "lat": 40.706378, "lon": -74.0094998, "osm_node": "42448578"}
+{"place": "Warren Street × West Broadway", "lat": 40.7149648, "lon": -74.0097093, "osm_node": "42449600"}
+{"place": "Warren Street（轮渡码头）", "lat": 40.710974, "lon": -74.0402573, "osm_node": "2056308822"}
+{"place": "Washington Place × Washington Square East", "lat": 40.7301561, "lon": -73.9960614, "osm_node": "42449817"}
+{"place": "Washington Square East × Washington Square North", "lat": 40.730721, "lon": -73.9955665, "osm_node": "42433298"}
+{"place": "Washington Square East × Washington Square South", "lat": 40.7295644, "lon": -73.9965723, "osm_node": "42433587"}
+{"place": "Washington Square East × Waverly Place", "lat": 40.730721, "lon": -73.9955665, "osm_node": "42433298"}
+{"place": "Washington Square East × West 4th Street", "lat": 40.7295644, "lon": -73.9965723, "osm_node": "42433587"}
+{"place": "Washington Square North × Washington Square West", "lat": 40.732218, "lon": -73.998616, "osm_node": "42433281"}
+{"place": "Washington Square South × Washington Square West", "lat": 40.7310432, "lon": -73.9996039, "osm_node": "1692433941"}
+{"place": "Washington Square West × Waverly Place", "lat": 40.732218, "lon": -73.998616, "osm_node": "42433281"}
+{"place": "Washington Square West × West 4th Street", "lat": 40.7310432, "lon": -73.9996039, "osm_node": "1692433941"}
+{"place": "Washington Square West × West Washington Place", "lat": 40.731625, "lon": -73.9991088, "osm_node": "1692433942"}
+{"place": "Washington Street × Water Street", "lat": 40.7032012, "lon": -73.98958, "osm_node": "42469336"}
+{"place": "Washington Street × Watts Street", "lat": 40.7241745, "lon": -74.0102257, "osm_node": "42445171"}
+{"place": "Washington Street × West 10th Street", "lat": 40.7333916, "lon": -74.0085749, "osm_node": "42457735"}
+{"place": "Washington Street × West Houston Street", "lat": 40.7289826, "lon": -74.0093445, "osm_node": "42448568"}
+{"place": "Water Street × Whitehall Street", "lat": 40.7024415, "lon": -74.0128371, "osm_node": "42426747"}
+{"place": "Watts Street × West Broadway", "lat": 40.7233168, "lon": -74.0029951, "osm_node": "42432142"}
+{"place": "Watts Street × West Street", "lat": 40.7242749, "lon": -74.0112354, "osm_node": "42445174"}
+{"place": "Waverly Place × West 10th Street", "lat": 40.7344915, "lon": -74.0013916, "osm_node": "42433264"}
+{"place": "Weehawken Street × West 10th Street", "lat": 40.7331956, "lon": -74.0098002, "osm_node": "42444267"}
+{"place": "West 10th Street × West 4th Street", "lat": 40.7342533, "lon": -74.0029703, "osm_node": "42457728"}
+{"place": "West 10th Street × West Street", "lat": 40.733143, "lon": -74.0101693, "osm_node": "42453457"}
+{"place": "West Broadway × White Street", "lat": 40.7194648, "lon": -74.0061502, "osm_node": "42453773"}
+{"place": "West Broadway × Worth Street", "lat": 40.7176762, "lon": -74.0075505, "osm_node": "42452816"}
+{"place": "West Street × West Thames Street", "lat": 40.7077457, "lon": -74.0157786, "osm_node": "588593611"}
+{"place": "Whitehall（轮渡码头）", "lat": 40.7005491, "lon": -74.013026, "osm_node": "701654214"}
+{"place": "Yankee Pier（轮渡码头）", "lat": 40.6867676, "lon": -74.0165035, "osm_node": "3351139473"}

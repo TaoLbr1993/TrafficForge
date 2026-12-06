@@ -1,0 +1,119 @@
+{
+  "id": "city-15-site-01",
+  "query": "Gwanghwamun, Seoul, South Korea",
+  "city": "Seoul",
+  "country": "South Korea",
+  "retrieved_utc": "2026-11-15T11:27:59.798458+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Gwanghwamun%2C+Seoul%2C+South+Korea&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 223510068,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6039313647,
+      "lat": "37.5716162",
+      "lon": "126.9769026",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.41264182722604775,
+      "addresstype": "railway",
+      "name": "Gwanghwamun",
+      "display_name": "Gwanghwamun, 지하172, Sejong-daero, Jongno 1-ga, Junghak-dong, Jongno 1·2·3·4(ilisamsa)-ga-dong, Jongno-gu, Seoul, 03154, South Korea",
+      "boundingbox": [
+        "37.5666162",
+        "37.5766162",
+        "126.9719026",
+        "126.9819026"
+      ]
+    },
+    {
+      "place_id": 223535197,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1217118619,
+      "lat": "37.5752098",
+      "lon": "126.9770531",
+      "category": "junction",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "junction",
+      "name": "Gwanghwamun",
+      "display_name": "Gwanghwamun, Sajik-ro, Junghak-dong, Jongno 1·2·3·4(ilisamsa)-ga-dong, Jongno-gu, Seoul, 03141, South Korea",
+      "boundingbox": [
+        "37.5749998",
+        "37.5753552",
+        "126.9768620",
+        "126.9772989"
+      ]
+    },
+    {
+      "place_id": 223820428,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6039313648,
+      "lat": "37.5715921",
+      "lon": "126.9769127",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "railway",
+      "name": "Gwanghwamun",
+      "display_name": "Gwanghwamun, Gwanghwamun Square, Downtown Seoul, Sajik-dong, Jongno-gu, Seoul, 03172, South Korea",
+      "boundingbox": [
+        "37.5715421",
+        "37.5716421",
+        "126.9768627",
+        "126.9769627"
+      ]
+    },
+    {
+      "place_id": 223664809,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 357956574,
+      "lat": "37.5703108",
+      "lon": "126.9755473",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "highway",
+      "name": "Gwanghwamun",
+      "display_name": "Gwanghwamun, Saemunan-ro, Sinmunno 1-ga, Sajik-dong, Jongno-gu, Seoul, 03185, South Korea",
+      "boundingbox": [
+        "37.5702608",
+        "37.5703608",
+        "126.9754973",
+        "126.9755973"
+      ]
+    },
+    {
+      "place_id": 223115162,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 357965458,
+      "lat": "37.5689082",
+      "lon": "126.9769657",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "highway",
+      "name": "Gwanghwamun",
+      "display_name": "Gwanghwamun, Sejong-daero, Taepyeongno 1-ga, Myeong-dong, Jung-gu, Seoul, 04520, South Korea",
+      "boundingbox": [
+        "37.5688582",
+        "37.5689582",
+        "126.9769157",
+        "126.9770157"
+      ]
+    }
+  ],
+  "response_sha256": "f9903dbb93973f7c192f8188e2a126c865a020663c96a141a94a1e04f588d6b0",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

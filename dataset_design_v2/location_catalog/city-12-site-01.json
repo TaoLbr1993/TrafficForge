@@ -1,0 +1,98 @@
+{
+  "id": "city-12-site-01",
+  "query": "Toronto Union Station, Toronto, Canada",
+  "city": "Toronto",
+  "country": "Canada",
+  "retrieved_utc": "2026-11-15T11:27:40.820388+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Toronto+Union+Station%2C+Toronto%2C+Canada&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 352144546,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6997477908,
+      "lat": "43.6445345",
+      "lon": "-79.3803810",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.4747549662227703,
+      "addresstype": "railway",
+      "name": "Toronto Union Station",
+      "display_name": "Toronto Union Station, VIA Concourse, South Core, Downtown, St Lawrence-East Bayfront-The Islands, Spadina—Fort York, Toronto, Ontario, M5J 2L5, Canada",
+      "boundingbox": [
+        "43.6395345",
+        "43.6495345",
+        "-79.3853810",
+        "-79.3753810"
+      ]
+    },
+    {
+      "place_id": 348228465,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7034874494,
+      "lat": "43.6445907",
+      "lon": "-79.3803463",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 8.130235751883753e-05,
+      "addresstype": "railway",
+      "name": "Toronto Union Station",
+      "display_name": "Toronto Union Station, VIA Concourse, South Core, Downtown, St Lawrence-East Bayfront-The Islands, Spadina—Fort York, Toronto, Ontario, M5J 2L5, Canada",
+      "boundingbox": [
+        "43.6445407",
+        "43.6446407",
+        "-79.3803963",
+        "-79.3802963"
+      ]
+    },
+    {
+      "place_id": 347990716,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7034874498,
+      "lat": "43.6442444",
+      "lon": "-79.3802103",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 8.130235751883753e-05,
+      "addresstype": "railway",
+      "name": "Toronto Union Station",
+      "display_name": "Toronto Union Station, PATH, South Core, Downtown, St Lawrence-East Bayfront-The Islands, Spadina—Fort York, Toronto, Ontario, M5J 2L5, Canada",
+      "boundingbox": [
+        "43.6441944",
+        "43.6442944",
+        "-79.3802603",
+        "-79.3801603"
+      ]
+    },
+    {
+      "place_id": 348519921,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7034874502,
+      "lat": "43.6448997",
+      "lon": "-79.3804677",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 8.130235751883753e-05,
+      "addresstype": "railway",
+      "name": "Toronto Union Station",
+      "display_name": "Toronto Union Station, 140, Bay Street, South Core, Downtown, St Lawrence-East Bayfront-The Islands, Spadina—Fort York, Toronto, Ontario, M5J 2L5, Canada",
+      "boundingbox": [
+        "43.6448497",
+        "43.6449497",
+        "-79.3805177",
+        "-79.3804177"
+      ]
+    }
+  ],
+  "response_sha256": "df4fccfc89287ca3b6d35ea5d6868f10cd95ae596a46e3bcc8ae0ee53e918c30",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

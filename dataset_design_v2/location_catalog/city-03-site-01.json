@@ -1,0 +1,56 @@
+{
+  "id": "city-03-site-01",
+  "query": "Grand Central Terminal, New York, United States",
+  "city": "New York",
+  "country": "United States",
+  "retrieved_utc": "2026-11-15T11:26:41.056359+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Grand+Central+Terminal%2C+New+York%2C+United+States&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 430844782,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 265947358,
+      "lat": "40.7526944",
+      "lon": "-73.9772530",
+      "category": "building",
+      "type": "train_station",
+      "place_rank": 30,
+      "importance": 0.5454188880865112,
+      "addresstype": "building",
+      "name": "Grand Central Terminal",
+      "display_name": "Grand Central Terminal, 89, East 42nd Street, Midtown, Manhattan Community Board 5, Manhattan, New York County, New York, 10168, United States",
+      "boundingbox": [
+        "40.7519810",
+        "40.7533155",
+        "-73.9781878",
+        "-73.9763618"
+      ]
+    },
+    {
+      "place_id": 359191670,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7099182377,
+      "lat": "40.7528064",
+      "lon": "-73.9771792",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.5454188880865112,
+      "addresstype": "railway",
+      "name": "Grand Central Terminal",
+      "display_name": "Grand Central Terminal, 89, East 42nd Street, Midtown, Manhattan Community Board 5, Manhattan, New York County, New York, 10168, United States",
+      "boundingbox": [
+        "40.7478064",
+        "40.7578064",
+        "-73.9821792",
+        "-73.9721792"
+      ]
+    }
+  ],
+  "response_sha256": "8e9f19d067608605718e85e381cdc2985fb644b11a919e074d1c0c104176597c",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

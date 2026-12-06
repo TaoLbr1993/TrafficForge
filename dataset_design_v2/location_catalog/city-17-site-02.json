@@ -1,0 +1,98 @@
+{
+  "id": "city-17-site-02",
+  "query": "Chiang Kai-shek Memorial Hall, Taipei, Taiwan",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "retrieved_utc": "2026-11-15T11:28:14.269671+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Chiang+Kai-shek+Memorial+Hall%2C+Taipei%2C+Taiwan&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 230236058,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1052759757,
+      "lat": "25.0345759",
+      "lon": "121.5217812",
+      "category": "tourism",
+      "type": "museum",
+      "place_rank": 30,
+      "importance": 0.48394649042536586,
+      "addresstype": "tourism",
+      "name": "Chiang Kai-shek Memorial Hall",
+      "display_name": "Chiang Kai-shek Memorial Hall, 21, Zhongshan South Road, Dongmen Village, Zhongzheng District, Longtsakoo, Taipei, 10048, Taiwan",
+      "boundingbox": [
+        "25.0338812",
+        "25.0353922",
+        "121.5209818",
+        "121.5226492"
+      ]
+    },
+    {
+      "place_id": 230620616,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3494960750,
+      "lat": "25.0336955",
+      "lon": "121.5175455",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.39892313782029826,
+      "addresstype": "railway",
+      "name": "Chiang Kai-Shek Memorial Hall",
+      "display_name": "Chiang Kai-Shek Memorial Hall, 8-1, Roosevelt Road Section 1, Longfu Village, Zhongzheng District, Longtsakoo, Taipei, 10074, Taiwan",
+      "boundingbox": [
+        "25.0286955",
+        "25.0386955",
+        "121.5125455",
+        "121.5225455"
+      ]
+    },
+    {
+      "place_id": 432962787,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4298899336,
+      "lat": "25.0336414",
+      "lon": "121.5174492",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 7.457007705801507e-05,
+      "addresstype": "railway",
+      "name": "Chiang Kai-Shek Memorial Hall",
+      "display_name": "Chiang Kai-Shek Memorial Hall, Roosevelt Road Section 1, Longfu Village, Zhongzheng District, Longtsakoo, Taipei, 100232, Taiwan",
+      "boundingbox": [
+        "25.0335914",
+        "25.0336914",
+        "121.5173992",
+        "121.5174992"
+      ]
+    },
+    {
+      "place_id": 432962761,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2051219433,
+      "lat": "25.0337550",
+      "lon": "121.5176457",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 7.457007705801507e-05,
+      "addresstype": "railway",
+      "name": "Chiang Kai-Shek Memorial Hall",
+      "display_name": "Chiang Kai-Shek Memorial Hall, Roosevelt Road Section 1, Xinying Village, Zhongzheng District, Longtsakoo, Taipei, 100215, Taiwan",
+      "boundingbox": [
+        "25.0337050",
+        "25.0338050",
+        "121.5175957",
+        "121.5176957"
+      ]
+    }
+  ],
+  "response_sha256": "58baffa48735aa3cee6ae049c3d7c7c2cbe7d1f6c7ed65118808fe0a6b2435f2",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

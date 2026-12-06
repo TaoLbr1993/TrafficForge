@@ -1,0 +1,119 @@
+{
+  "id": "city-08-site-00",
+  "query": "Sagrada Família, Barcelona, Spain",
+  "city": "Barcelona",
+  "country": "Spain",
+  "retrieved_utc": "2026-11-15T11:27:12.437005+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Sagrada+Fam%C3%ADlia%2C+Barcelona%2C+Spain&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 83613089,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 9194723,
+      "lat": "41.4035046",
+      "lon": "2.1744283",
+      "category": "amenity",
+      "type": "place_of_worship",
+      "place_rank": 30,
+      "importance": 0.5397707924352323,
+      "addresstype": "amenity",
+      "name": "Basilica of the Holy Family",
+      "display_name": "Basilica of the Holy Family, Carrer de Mallorca, la Sagrada Família, l'Eixample, Barcelona, Barcelonès, Barcelona, Catalonia, 08013, Spain",
+      "boundingbox": [
+        "41.4030422",
+        "41.4039672",
+        "2.1735675",
+        "2.1749928"
+      ]
+    },
+    {
+      "place_id": 83768076,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5308901391,
+      "lat": "41.4039801",
+      "lon": "2.1751136",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.427519450901518,
+      "addresstype": "railway",
+      "name": "Sagrada Família",
+      "display_name": "Sagrada Família, Carrer de la Marina, la Sagrada Família, l'Eixample, Barcelona, Barcelonès, Barcelona, Catalonia, 08013, Spain",
+      "boundingbox": [
+        "41.3989801",
+        "41.4089801",
+        "2.1701136",
+        "2.1801136"
+      ]
+    },
+    {
+      "place_id": 83612859,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3397396651,
+      "lat": "41.4039720",
+      "lon": "2.1750985",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 0.427519450901518,
+      "addresstype": "railway",
+      "name": "Sagrada Família",
+      "display_name": "Sagrada Família, Carrer de la Marina, la Sagrada Família, l'Eixample, Barcelona, Barcelonès, Barcelona, Catalonia, 08013, Spain",
+      "boundingbox": [
+        "41.4039220",
+        "41.4040220",
+        "2.1750485",
+        "2.1751485"
+      ]
+    },
+    {
+      "place_id": 83464296,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5308859849,
+      "lat": "41.4040337",
+      "lon": "2.1738819",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.427519450901518,
+      "addresstype": "railway",
+      "name": "Sagrada Família",
+      "display_name": "Sagrada Família, Carrer de Provença, la Sagrada Família, l'Eixample, Barcelona, Barcelonès, Barcelona, Catalonia, 08013, Spain",
+      "boundingbox": [
+        "41.3990337",
+        "41.4090337",
+        "2.1688819",
+        "2.1788819"
+      ]
+    },
+    {
+      "place_id": 83599844,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 462295964,
+      "lat": "41.4040242",
+      "lon": "2.1738918",
+      "category": "emergency",
+      "type": "defibrillator",
+      "place_rank": 30,
+      "importance": 0.427519450901518,
+      "addresstype": "emergency",
+      "name": "Sagrada Família",
+      "display_name": "Sagrada Família, Carrer de Provença, la Sagrada Família, l'Eixample, Barcelona, Barcelonès, Barcelona, Catalonia, 08013, Spain",
+      "boundingbox": [
+        "41.4039742",
+        "41.4040742",
+        "2.1738418",
+        "2.1739418"
+      ]
+    }
+  ],
+  "response_sha256": "cfa15f0ec295d5647c38a56770b97b4956142aa57fa8e462e43ddbc5c0083c03",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

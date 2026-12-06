@@ -1,0 +1,35 @@
+{
+  "id": "city-00-site-00",
+  "query": "Brandenburg Gate, Berlin, Germany",
+  "city": "Berlin",
+  "country": "Germany",
+  "retrieved_utc": "2026-11-15T11:26:18.906638+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Brandenburg+Gate%2C+Berlin%2C+Germany&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 145792549,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 518071791,
+      "lat": "52.5162699",
+      "lon": "13.3777034",
+      "category": "tourism",
+      "type": "attraction",
+      "place_rank": 30,
+      "importance": 0.5504719991549523,
+      "addresstype": "tourism",
+      "name": "Brandenburg Gate",
+      "display_name": "Brandenburg Gate, 1, Pariser Platz, Friedrich-Wilhelm-Stadt, Mitte, Berlin, 10117, Germany",
+      "boundingbox": [
+        "52.5161170",
+        "52.5164328",
+        "13.3775798",
+        "13.3778251"
+      ]
+    }
+  ],
+  "response_sha256": "6c87fcdc2efbf5107bae20f7486d3145449d5f8648d6cf0001e358eab3f90da8",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

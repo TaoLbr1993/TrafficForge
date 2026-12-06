@@ -1,0 +1,20 @@
+{
+  "city": "Encamp",
+  "center": [
+    42.535,
+    1.582
+  ],
+  "bbox_s_w_n_e": [
+    42.48379626302551,
+    1.5125113265088848,
+    42.58620373697448,
+    1.6514886734911154
+  ],
+  "country": "andorra",
+  "source_url": "https://download.openstreetmap.fr/extracts/europe/andorra-latest.osm.pbf",
+  "source_sha256": "e20c3b586cc5371b4ef7ded7c8fbb5ae95d07f12fd3dbef3777b4b95db326ea5",
+  "osm_timestamp": "2026-11-29T01:51:57Z",
+  "sha256": "38fb3ab527769dc5251b9f26d1f739edcb2a9ef41719717a06398e55f0b72453",
+  "nodes": 22501,
+  "ways": 2573
+}

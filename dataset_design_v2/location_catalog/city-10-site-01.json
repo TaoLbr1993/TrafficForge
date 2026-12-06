@@ -1,0 +1,56 @@
+{
+  "id": "city-10-site-01",
+  "query": "Plaza Mayor, Madrid, Spain",
+  "city": "Madrid",
+  "country": "Spain",
+  "retrieved_utc": "2026-11-15T11:27:27.525917+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Plaza+Mayor%2C+Madrid%2C+Spain&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 293784478,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 16657232,
+      "lat": "40.4153949",
+      "lon": "-3.7069974",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.4369550014316256,
+      "addresstype": "pedestrian",
+      "name": "Plaza Mayor",
+      "display_name": "Plaza Mayor, Barrio de los Austrias, Sol, Centro, Madrid, Community of Madrid, 28012, Spain",
+      "boundingbox": [
+        "40.4149890",
+        "40.4158125",
+        "-3.7081202",
+        "-3.7066291"
+      ]
+    },
+    {
+      "place_id": 292098630,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1332271198,
+      "lat": "40.4152692",
+      "lon": "-3.7073626",
+      "category": "highway",
+      "type": "footway",
+      "place_rank": 27,
+      "importance": 0.040085808346684966,
+      "addresstype": "road",
+      "name": "Plaza Mayor",
+      "display_name": "Plaza Mayor, Barrio de los Austrias, Sol, Centro, Madrid, Community of Madrid, 28013, Spain",
+      "boundingbox": [
+        "40.4149630",
+        "40.4158408",
+        "-3.7081570",
+        "-3.7065927"
+      ]
+    }
+  ],
+  "response_sha256": "80e24788e28448d4172c75f92e7c2a67956d459a04fd910a891c669d3907fef4",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

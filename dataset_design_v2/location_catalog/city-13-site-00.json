@@ -1,0 +1,35 @@
+{
+  "id": "city-13-site-00",
+  "query": "Sydney Opera House, Sydney, Australia",
+  "city": "Sydney",
+  "country": "Australia",
+  "retrieved_utc": "2026-11-15T11:27:45.289526+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Sydney+Opera+House%2C+Sydney%2C+Australia&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 23399376,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 9596872,
+      "lat": "-33.8571980",
+      "lon": "151.2151234",
+      "category": "amenity",
+      "type": "arts_centre",
+      "place_rank": 30,
+      "importance": 0.5741158437301086,
+      "addresstype": "amenity",
+      "name": "Sydney Opera House",
+      "display_name": "Sydney Opera House, 2, Macquarie Street, Quay Quarter, Sydney, New South Wales, 2000, Australia",
+      "boundingbox": [
+        "-33.8579304",
+        "-33.8563050",
+        "151.2144272",
+        "151.2158894"
+      ]
+    }
+  ],
+  "response_sha256": "17abe1917b60a9ea6eb42ba7b5da37d71762654bb80b20a43eb90a7eb7b4c0f8",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

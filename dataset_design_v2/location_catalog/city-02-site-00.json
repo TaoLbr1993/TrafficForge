@@ -1,0 +1,119 @@
+{
+  "id": "city-02-site-00",
+  "query": "Tower Bridge, London, United Kingdom",
+  "city": "London",
+  "country": "United Kingdom",
+  "retrieved_utc": "2026-11-15T11:26:32.398801+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Tower+Bridge%2C+London%2C+United+Kingdom&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 280233683,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 378541210,
+      "lat": "51.5055158",
+      "lon": "-0.0753665",
+      "category": "man_made",
+      "type": "bridge",
+      "place_rank": 30,
+      "importance": 0.5276612077010296,
+      "addresstype": "man_made",
+      "name": "Tower Bridge",
+      "display_name": "Tower Bridge, East Smithfield, Tower Hill, Wapping, London Borough of Tower Hamlets, Greater London, England, SE1 2LY, United Kingdom",
+      "boundingbox": [
+        "51.5041752",
+        "51.5069006",
+        "-0.0763520",
+        "-0.0743296"
+      ]
+    },
+    {
+      "place_id": 280272287,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2079674503,
+      "lat": "51.5055166",
+      "lon": "-0.0753662",
+      "category": "tourism",
+      "type": "attraction",
+      "place_rank": 30,
+      "importance": 0.5276612077010296,
+      "addresstype": "tourism",
+      "name": "Tower Bridge",
+      "display_name": "Tower Bridge, Butler's Wharf, Bermondsey Village, Bermondsey, London Borough of Tower Hamlets, Greater London, England, SE1 2LY, United Kingdom",
+      "boundingbox": [
+        "51.5054666",
+        "51.5055666",
+        "-0.0754162",
+        "-0.0753162"
+      ]
+    },
+    {
+      "place_id": 281454538,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 24951423,
+      "lat": "51.5063827",
+      "lon": "-0.0747727",
+      "category": "highway",
+      "type": "trunk",
+      "place_rank": 26,
+      "importance": 0.053426412603952055,
+      "addresstype": "trunk",
+      "name": "Tower Bridge",
+      "display_name": "Tower Bridge, East Smithfield, Tower Hill, Wapping, London Borough of Tower Hamlets, Greater London, England, EC3N 4AE, United Kingdom",
+      "boundingbox": [
+        "51.5059016",
+        "51.5068667",
+        "-0.0751054",
+        "-0.0744441"
+      ]
+    },
+    {
+      "place_id": 281508446,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 153173959,
+      "lat": "51.5046700",
+      "lon": "-0.0759323",
+      "category": "highway",
+      "type": "trunk",
+      "place_rank": 26,
+      "importance": 0.053426412603952055,
+      "addresstype": "trunk",
+      "name": "Tower Bridge",
+      "display_name": "Tower Bridge, Butler's Wharf, Bermondsey Village, Bermondsey, London Borough of Southwark, Greater London, England, SE1 2LY, United Kingdom",
+      "boundingbox": [
+        "51.5042111",
+        "51.5051289",
+        "-0.0762405",
+        "-0.0756241"
+      ]
+    },
+    {
+      "place_id": 281278508,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 153173958,
+      "lat": "51.5056661",
+      "lon": "-0.0752626",
+      "category": "highway",
+      "type": "trunk",
+      "place_rank": 26,
+      "importance": 0.053426412603952055,
+      "addresstype": "trunk",
+      "name": "Tower Bridge",
+      "display_name": "Tower Bridge, East Smithfield, Tower Hill, Wapping, London Borough of Tower Hamlets, Greater London, England, SE1 2LY, United Kingdom",
+      "boundingbox": [
+        "51.5055166",
+        "51.5058156",
+        "-0.0753637",
+        "-0.0751616"
+      ]
+    }
+  ],
+  "response_sha256": "7ecf10252bed9109c642e5849787f4aa316de66a8372e345b7eb056dfde7492a",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

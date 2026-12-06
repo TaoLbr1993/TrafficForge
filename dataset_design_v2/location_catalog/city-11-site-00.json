@@ -1,0 +1,77 @@
+{
+  "id": "city-11-site-00",
+  "query": "Washington Monument, Washington, United States",
+  "city": "Washington",
+  "country": "United States",
+  "retrieved_utc": "2026-11-15T11:27:31.945182+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Washington+Monument%2C+Washington%2C+United+States&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 347616733,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 766761337,
+      "lat": "38.8894754",
+      "lon": "-77.0352426",
+      "category": "historic",
+      "type": "monument",
+      "place_rank": 30,
+      "importance": 0.5215312534069724,
+      "addresstype": "historic",
+      "name": "Washington Monument",
+      "display_name": "Washington Monument, 2, 15th Street Northwest, Ward 2, Washington, District of Columbia, 20024, United States",
+      "boundingbox": [
+        "38.8893984",
+        "38.8895521",
+        "-77.0353412",
+        "-77.0351439"
+      ]
+    },
+    {
+      "place_id": 349376473,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4173438321,
+      "lat": "39.5004351",
+      "lon": "-77.6232019",
+      "category": "historic",
+      "type": "monument",
+      "place_rank": 30,
+      "importance": 0.4114290048959136,
+      "addresstype": "historic",
+      "name": "Washington Monument",
+      "display_name": "Washington Monument, Appalachian National Scenic Trail, Washington County, Maryland, 21713, United States",
+      "boundingbox": [
+        "39.5003851",
+        "39.5004851",
+        "-77.6232519",
+        "-77.6231519"
+      ]
+    },
+    {
+      "place_id": 349376522,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 416594269,
+      "lat": "39.5004457",
+      "lon": "-77.6232158",
+      "category": "building",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 0.12743869505990896,
+      "addresstype": "building",
+      "name": "Washington Monument",
+      "display_name": "Washington Monument, Appalachian National Scenic Trail, Washington County, Maryland, 21713, United States",
+      "boundingbox": [
+        "39.5003811",
+        "39.5005133",
+        "-77.6233154",
+        "-77.6231155"
+      ]
+    }
+  ],
+  "response_sha256": "3e25e55fd2cb0f7a88c669ba92a1f62bf23a83cd1ab154de8ae238c4c4a5c18f",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

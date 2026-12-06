@@ -1,0 +1,38 @@
+{
+  "version": "0.3.0-pilot-300",
+  "parent_version": "0.2.0-pilot-1-3km",
+  "created_utc": "2026-11-15T08:44:54.370586+00:00",
+  "sumo_version": "Eclipse SUMO sumo 1.28.0",
+  "netconvert_version": "Eclipse SUMO netconvert 1.28.0",
+  "counts": {
+    "train": {
+      "synthetic": 72,
+      "edit": 72,
+      "real_map": 40
+    },
+    "dev": {
+      "synthetic": 24,
+      "edit": 24,
+      "real_map": 10
+    },
+    "test": {
+      "synthetic": 24,
+      "edit": 24,
+      "real_map": 10
+    }
+  },
+  "real_map_scope": {
+    "rectangle_side_m": [
+      1000,
+      3000
+    ],
+    "circle_radius_m": [
+      1000,
+      3000
+    ]
+  },
+  "independent_real_locations": 6,
+  "label_status": "automatic_pilot",
+  "note": "Includes all 52 existing cases. 48 new real cases reuse 6 frozen OSM city snapshots; 100 new synthetic maps yield 200 synthetic/edit cases.",
+  "license": "Real map data © OpenStreetMap contributors, ODbL"
+}

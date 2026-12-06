@@ -1,0 +1,56 @@
+{
+  "id": "city-05-site-02",
+  "query": "Marina Bay Sands, Singapore, Singapore",
+  "city": "Singapore",
+  "country": "Singapore",
+  "retrieved_utc": "2026-11-15T11:26:57.430809+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Marina+Bay+Sands%2C+Singapore%2C+Singapore&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 256188204,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4302905987,
+      "lat": "1.2836965",
+      "lon": "103.8607226",
+      "category": "tourism",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 0.46658588691550174,
+      "addresstype": "tourism",
+      "name": "Marina Bay Sands",
+      "display_name": "Marina Bay Sands, 10, Bayfront Avenue, Bayfront Subzone, Civic District, Downtown Core, Central Region, Singapore, 018956, Singapore",
+      "boundingbox": [
+        "1.2836465",
+        "1.2837465",
+        "103.8606726",
+        "103.8607726"
+      ]
+    },
+    {
+      "place_id": 256070422,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7147947015,
+      "lat": "1.2856301",
+      "lon": "103.8610186",
+      "category": "amenity",
+      "type": "parking",
+      "place_rank": 30,
+      "importance": 8.432822156095243e-05,
+      "addresstype": "amenity",
+      "name": "Marina Bay Sands",
+      "display_name": "Marina Bay Sands, Bayfront Bridge, Bayfront, Civic District, Downtown Core, Central Region, Singapore, 018971, Singapore",
+      "boundingbox": [
+        "1.2855801",
+        "1.2856801",
+        "103.8609686",
+        "103.8610686"
+      ]
+    }
+  ],
+  "response_sha256": "6803ce22924f7674af7d15fa245e830edc051d7e36dbc87d07f8fcecf49d70bf",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

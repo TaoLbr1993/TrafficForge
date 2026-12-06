@@ -1,0 +1,35 @@
+{
+  "id": "city-08-site-02",
+  "query": "Barcelona Sants, Barcelona, Spain",
+  "city": "Barcelona",
+  "country": "Spain",
+  "retrieved_utc": "2026-11-15T11:27:17.227548+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Barcelona+Sants%2C+Barcelona%2C+Spain&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 83879161,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2158044594,
+      "lat": "41.3790068",
+      "lon": "2.1400042",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.4958598535284507,
+      "addresstype": "railway",
+      "name": "Barcelona - Sants",
+      "display_name": "Barcelona - Sants, 1-7, Plaça dels Països Catalans, Sants, Sants-Montjuïc, Barcelona, Barcelonès, Barcelona, Catalonia, 08014, Spain",
+      "boundingbox": [
+        "41.3740068",
+        "41.3840068",
+        "2.1350042",
+        "2.1450042"
+      ]
+    }
+  ],
+  "response_sha256": "8f0ae26f22085ccd77519feb5ae67eccf7e93da9472416446748086be0f3ae8d",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

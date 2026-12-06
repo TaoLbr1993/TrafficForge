@@ -1,0 +1,35 @@
+{
+  "id": "city-00-site-02",
+  "query": "Berlin Central Station, Berlin, Germany",
+  "city": "Berlin",
+  "country": "Germany",
+  "retrieved_utc": "2026-11-15T11:26:22.828224+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Berlin+Central+Station%2C+Berlin%2C+Germany&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 145347926,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3856100103,
+      "lat": "52.5249451",
+      "lon": "13.3696614",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.5282808011034157,
+      "addresstype": "railway",
+      "name": "Berlin Central Station",
+      "display_name": "Berlin Central Station, 1, Europaplatz, Europacity, Moabit, Mitte, Berlin, 10557, Germany",
+      "boundingbox": [
+        "52.5199451",
+        "52.5299451",
+        "13.3646614",
+        "13.3746614"
+      ]
+    }
+  ],
+  "response_sha256": "9fc37f882bd89d218c1a1d8cef0029322711a027505bc1f5d94c997c0f957997",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

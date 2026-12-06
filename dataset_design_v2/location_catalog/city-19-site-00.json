@@ -1,0 +1,35 @@
+{
+  "id": "city-19-site-00",
+  "query": "Zürich Hauptbahnhof, Zurich, Switzerland",
+  "city": "Zurich",
+  "country": "Switzerland",
+  "retrieved_utc": "2026-11-15T11:28:23.550738+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Z%C3%BCrich+Hauptbahnhof%2C+Zurich%2C+Switzerland&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 72260880,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1236383343,
+      "lat": "47.3781008",
+      "lon": "8.5393635",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.5146412638389467,
+      "addresstype": "railway",
+      "name": "Zürich Hauptbahnhof",
+      "display_name": "Zürich Hauptbahnhof, Passage Löwenstrasse, City, Altstadt, Zurich, District Zurich, Zurich, 8021, Switzerland",
+      "boundingbox": [
+        "47.3731008",
+        "47.3831008",
+        "8.5343635",
+        "8.5443635"
+      ]
+    }
+  ],
+  "response_sha256": "8a8354b900c5768fc5dfe8e981131e7cad3561a4320396c9e22aee43819b3503",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

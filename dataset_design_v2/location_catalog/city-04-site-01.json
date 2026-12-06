@@ -1,0 +1,119 @@
+{
+  "id": "city-04-site-01",
+  "query": "Shibuya Station, Tokyo, Japan",
+  "city": "Tokyo",
+  "country": "Japan",
+  "retrieved_utc": "2026-11-15T11:26:47.725263+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Shibuya+Station%2C+Tokyo%2C+Japan&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 265403941,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2869832746,
+      "lat": "35.6581780",
+      "lon": "139.7007191",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 8.593499656667457e-05,
+      "addresstype": "highway",
+      "name": "Shibuya Station",
+      "display_name": "Shibuya Station, Jingu-dori Street, Dōgenzaka 1, Dōgenzaka, Shibuya, Tokyo, 150-0043, Japan",
+      "boundingbox": [
+        "35.6581280",
+        "35.6582280",
+        "139.7006691",
+        "139.7007691"
+      ]
+    },
+    {
+      "place_id": 262198415,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 861115229,
+      "lat": "35.6591162",
+      "lon": "139.7001168",
+      "category": "railway",
+      "type": "subway_entrance",
+      "place_rank": 30,
+      "importance": 8.593499656667457e-05,
+      "addresstype": "railway",
+      "name": "Shibuya Station",
+      "display_name": "Shibuya Station, Jingu-dori Street, Dōgenzaka 2, Dōgenzaka, Shibuya, Tokyo, 150-0043, Japan",
+      "boundingbox": [
+        "35.6590662",
+        "35.6591662",
+        "139.7000668",
+        "139.7001668"
+      ]
+    },
+    {
+      "place_id": 264944308,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1316007443,
+      "lat": "35.6599502",
+      "lon": "139.7024630",
+      "category": "railway",
+      "type": "subway_entrance",
+      "place_rank": 30,
+      "importance": 8.593499656667457e-05,
+      "addresstype": "railway",
+      "name": "Shibuya Station",
+      "display_name": "Shibuya Station, Meiji Street, Shibuya 1, Shibuya, Tokyo, 150-0002, Japan",
+      "boundingbox": [
+        "35.6599002",
+        "35.6600002",
+        "139.7024130",
+        "139.7025130"
+      ]
+    },
+    {
+      "place_id": 265402251,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2850364794,
+      "lat": "35.6584413",
+      "lon": "139.7001754",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 8.593499656667457e-05,
+      "addresstype": "highway",
+      "name": "Shibuya Station",
+      "display_name": "Shibuya Station, Wave-dori Street, Dōgenzaka 1, Dōgenzaka, Shibuya, Tokyo, 150-0043, Japan",
+      "boundingbox": [
+        "35.6583913",
+        "35.6584913",
+        "139.7001254",
+        "139.7002254"
+      ]
+    },
+    {
+      "place_id": 265786906,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2676653649,
+      "lat": "35.6583244",
+      "lon": "139.7007061",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 8.593499656667457e-05,
+      "addresstype": "highway",
+      "name": "Shibuya Station",
+      "display_name": "Shibuya Station, Shibuya Deck, Dōgenzaka 1, Dōgenzaka, Shibuya, Tokyo, 150-0043, Japan",
+      "boundingbox": [
+        "35.6582744",
+        "35.6583744",
+        "139.7006561",
+        "139.7007561"
+      ]
+    }
+  ],
+  "response_sha256": "18c272f9d824b4e20709487ead7284db66a88c55acd5b637f7082412483d023a",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

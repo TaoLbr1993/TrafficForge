@@ -1,0 +1,35 @@
+{
+  "id": "city-19-site-01",
+  "query": "Paradeplatz, Zurich, Switzerland",
+  "city": "Zurich",
+  "country": "Switzerland",
+  "retrieved_utc": "2026-11-15T11:28:25.453312+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Paradeplatz%2C+Zurich%2C+Switzerland&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 72465808,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 905841,
+      "lat": "47.3696557",
+      "lon": "8.5388307",
+      "category": "place",
+      "type": "square",
+      "place_rank": 25,
+      "importance": 0.37441119788714866,
+      "addresstype": "square",
+      "name": "Paradeplatz",
+      "display_name": "Paradeplatz, City, Altstadt, Zurich, District Zurich, Zurich, Switzerland",
+      "boundingbox": [
+        "47.3693475",
+        "47.3699709",
+        "8.5381640",
+        "8.5395156"
+      ]
+    }
+  ],
+  "response_sha256": "a1e5771175c4a0ad0c374228a99905474c999d0c04bc702fa7fa7baa3cc2b775",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

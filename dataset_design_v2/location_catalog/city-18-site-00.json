@@ -1,0 +1,119 @@
+{
+  "id": "city-18-site-00",
+  "query": "Old Town Square, Prague, Czechia",
+  "city": "Prague",
+  "country": "Czechia",
+  "retrieved_utc": "2026-11-15T11:28:16.247322+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Old+Town+Square%2C+Prague%2C+Czechia&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 132735454,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2362716,
+      "lat": "50.0874453",
+      "lon": "14.4209714",
+      "category": "place",
+      "type": "square",
+      "place_rank": 25,
+      "importance": 0.4605703192961712,
+      "addresstype": "square",
+      "name": "Old Town Square",
+      "display_name": "Old Town Square, Josefov, obvod Praha 1, Prague, Czechia",
+      "boundingbox": [
+        "50.0864772",
+        "50.0884415",
+        "14.4197917",
+        "14.4221791"
+      ]
+    },
+    {
+      "place_id": 132358820,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 109301769,
+      "lat": "50.0880330",
+      "lon": "14.4210554",
+      "category": "highway",
+      "type": "residential",
+      "place_rank": 26,
+      "importance": 0.05341768291752495,
+      "addresstype": "residential",
+      "name": "Old Town Square",
+      "display_name": "Old Town Square, Josefov, obvod Praha 1, Prague, 110 00, Czechia",
+      "boundingbox": [
+        "50.0878086",
+        "50.0884289",
+        "14.4204583",
+        "14.4215578"
+      ]
+    },
+    {
+      "place_id": 132948042,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 126333841,
+      "lat": "50.0867918",
+      "lon": "14.4204430",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.05341768291752495,
+      "addresstype": "pedestrian",
+      "name": "Old Town Square",
+      "display_name": "Old Town Square, Old Town, obvod Praha 1, Prague, 110 00, Czechia",
+      "boundingbox": [
+        "50.0865301",
+        "50.0870374",
+        "14.4198213",
+        "14.4210716"
+      ]
+    },
+    {
+      "place_id": 132343135,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 4643650,
+      "lat": "50.0874322",
+      "lon": "14.4207700",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.05341768291752495,
+      "addresstype": "pedestrian",
+      "name": "Old Town Square",
+      "display_name": "Old Town Square, Josefov, obvod Praha 1, Prague, 110 00, Czechia",
+      "boundingbox": [
+        "50.0870374",
+        "50.0878188",
+        "14.4204583",
+        "14.4210716"
+      ]
+    },
+    {
+      "place_id": 132734499,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 79091679,
+      "lat": "50.0877501",
+      "lon": "14.4202018",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.05341768291752495,
+      "addresstype": "pedestrian",
+      "name": "Old Town Square",
+      "display_name": "Old Town Square, Josefov, obvod Praha 1, Prague, 115 72, Czechia",
+      "boundingbox": [
+        "50.0876980",
+        "50.0878188",
+        "14.4199436",
+        "14.4204583"
+      ]
+    }
+  ],
+  "response_sha256": "a67414a2ee13bd1afaf3fa48f3589b6352a5e4c07416cb839b8b3e687b04fc42",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "city-14-site-02",
+  "query": "Queen Victoria Market, Melbourne, Australia",
+  "city": "Melbourne",
+  "country": "Australia",
+  "retrieved_utc": "2026-11-15T11:27:55.837308+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Queen+Victoria+Market%2C+Melbourne%2C+Australia&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 22367431,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 113434071,
+      "lat": "-37.8073881",
+      "lon": "144.9573918",
+      "category": "amenity",
+      "type": "marketplace",
+      "place_rank": 30,
+      "importance": 0.3618648643770844,
+      "addresstype": "amenity",
+      "name": "Queen Victoria Market",
+      "display_name": "Queen Victoria Market, Queen Street, Melbourne, Victoria, 3000, Australia",
+      "boundingbox": [
+        "-37.8089759",
+        "-37.8060036",
+        "144.9556841",
+        "144.9597393"
+      ]
+    },
+    {
+      "place_id": 22731363,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 25467961,
+      "lat": "-37.8069984",
+      "lon": "144.9569511",
+      "category": "amenity",
+      "type": "marketplace",
+      "place_rank": 30,
+      "importance": 0.3618648643770844,
+      "addresstype": "amenity",
+      "name": "Queen Victoria Market",
+      "display_name": "Queen Victoria Market, Victoria Street, Melbourne, Victoria, 3000, Australia",
+      "boundingbox": [
+        "-37.8080057",
+        "-37.8060326",
+        "144.9558732",
+        "144.9580240"
+      ]
+    },
+    {
+      "place_id": 22359552,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 25467962,
+      "lat": "-37.8069165",
+      "lon": "144.9589489",
+      "category": "amenity",
+      "type": "marketplace",
+      "place_rank": 30,
+      "importance": 8.045242999919154e-05,
+      "addresstype": "amenity",
+      "name": "Queen Victoria Market",
+      "display_name": "Queen Victoria Market, H Shed, Melbourne, Victoria, 3000, Australia",
+      "boundingbox": [
+        "-37.8074344",
+        "-37.8062827",
+        "144.9582329",
+        "144.9596733"
+      ]
+    }
+  ],
+  "response_sha256": "3ad6c8a756e50b51da497242cac0ce48b9dc3d9b0db1f0960a9ef39ae1afb506",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "city-12-site-00",
+  "query": "CN Tower, Toronto, Canada",
+  "city": "Toronto",
+  "country": "Canada",
+  "retrieved_utc": "2026-11-15T11:27:38.565221+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=CN+Tower%2C+Toronto%2C+Canada&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 351963561,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 32742038,
+      "lat": "43.6425637",
+      "lon": "-79.3870872",
+      "category": "man_made",
+      "type": "tower",
+      "place_rank": 30,
+      "importance": 0.502218163087928,
+      "addresstype": "man_made",
+      "name": "CN Tower",
+      "display_name": "CN Tower, 290, Bremner Boulevard, Harbourfront-CityPlace, Downtown, Spadina—Fort York, Toronto, Ontario, M5V 3L9, Canada",
+      "boundingbox": [
+        "43.6423338",
+        "43.6427965",
+        "-79.3874416",
+        "-79.3867985"
+      ]
+    }
+  ],
+  "response_sha256": "ad26c261a9a5a72cc3ede770a98895edfde3f4ae6a742bbb7d5401c53e7c11ef",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

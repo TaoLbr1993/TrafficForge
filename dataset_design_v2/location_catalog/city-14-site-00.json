@@ -1,0 +1,35 @@
+{
+  "id": "city-14-site-00",
+  "query": "Flinders Street Station, Melbourne, Australia",
+  "city": "Melbourne",
+  "country": "Australia",
+  "retrieved_utc": "2026-11-15T11:27:51.774717+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Flinders+Street+Station%2C+Melbourne%2C+Australia&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 22508836,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4936370201,
+      "lat": "-37.8184161",
+      "lon": "144.9664779",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.4533676461487328,
+      "addresstype": "railway",
+      "name": "Flinders Street",
+      "display_name": "Flinders Street, Melbourne, Victoria, 3000, Australia",
+      "boundingbox": [
+        "-37.8234161",
+        "-37.8134161",
+        "144.9614779",
+        "144.9714779"
+      ]
+    }
+  ],
+  "response_sha256": "3555b6fdbe947c761d792c8d42da58cf230137cfd126894e95a06bb167029aa1",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

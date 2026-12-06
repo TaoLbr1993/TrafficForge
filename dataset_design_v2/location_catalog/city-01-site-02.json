@@ -1,0 +1,119 @@
+{
+  "id": "city-01-site-02",
+  "query": "Gare du Nord, Paris, France",
+  "city": "Paris",
+  "country": "France",
+  "retrieved_utc": "2026-11-15T11:26:30.263780+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Gare+du+Nord%2C+Paris%2C+France&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 97706529,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5364676905,
+      "lat": "48.8795666",
+      "lon": "2.3572124",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.46097369385693177,
+      "addresstype": "railway",
+      "name": "Gare du Nord",
+      "display_name": "Gare du Nord, Rue du Faubourg Saint-Denis, Quartier Saint-Vincent-de-Paul, 10th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75010, France",
+      "boundingbox": [
+        "48.8745666",
+        "48.8845666",
+        "2.3522124",
+        "2.3622124"
+      ]
+    },
+    {
+      "place_id": 96959318,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 588798750,
+      "lat": "48.8797148",
+      "lon": "2.3560250",
+      "category": "railway",
+      "type": "platform",
+      "place_rank": 30,
+      "importance": 9.317235065227768e-05,
+      "addresstype": "railway",
+      "name": "Gare du Nord (Métro ligne 4)",
+      "display_name": "Gare du Nord (Métro ligne 4), Rue de Dunkerque, Quartier Saint-Vincent-de-Paul, 10th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75010, France",
+      "boundingbox": [
+        "48.8796465",
+        "48.8798345",
+        "2.3551934",
+        "2.3564332"
+      ]
+    },
+    {
+      "place_id": 97588294,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12444586874,
+      "lat": "48.8797598",
+      "lon": "2.3565964",
+      "category": "railway",
+      "type": "train_station_entrance",
+      "place_rank": 30,
+      "importance": 9.317235065227768e-05,
+      "addresstype": "railway",
+      "name": "Gare du Nord",
+      "display_name": "Gare du Nord, Voie d'accès vélostation Gare du Nord, Quartier Saint-Vincent-de-Paul, 10th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75010, France",
+      "boundingbox": [
+        "48.8797098",
+        "48.8798098",
+        "2.3565464",
+        "2.3566464"
+      ]
+    },
+    {
+      "place_id": 96959475,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2504497535,
+      "lat": "48.8797004",
+      "lon": "2.3564351",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 9.317235065227768e-05,
+      "addresstype": "railway",
+      "name": "Gare du Nord",
+      "display_name": "Gare du Nord, Rue de Dunkerque, Quartier Saint-Vincent-de-Paul, 10th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75010, France",
+      "boundingbox": [
+        "48.8796504",
+        "48.8797504",
+        "2.3563851",
+        "2.3564851"
+      ]
+    },
+    {
+      "place_id": 99695074,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 9547823884,
+      "lat": "48.8812429",
+      "lon": "2.3577208",
+      "category": "railway",
+      "type": "train_station_entrance",
+      "place_rank": 30,
+      "importance": 9.317235065227768e-05,
+      "addresstype": "railway",
+      "name": "Gare du Nord",
+      "display_name": "Gare du Nord, Rue du Faubourg Saint-Denis, Quartier Saint-Vincent-de-Paul, 10th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75010, France",
+      "boundingbox": [
+        "48.8811929",
+        "48.8812929",
+        "2.3576708",
+        "2.3577708"
+      ]
+    }
+  ],
+  "response_sha256": "ba2fa47a4ee0dc69d37ef2403509bf6c9bae0bf83c6b2d3a27fd425686bfdf51",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

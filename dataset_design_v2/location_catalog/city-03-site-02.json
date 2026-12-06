@@ -1,0 +1,77 @@
+{
+  "id": "city-03-site-02",
+  "query": "Union Square, New York, United States",
+  "city": "New York",
+  "country": "United States",
+  "retrieved_utc": "2026-11-15T11:26:43.151779+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Union+Square%2C+New+York%2C+United+States&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 359205413,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5706568338,
+      "lat": "40.7360717",
+      "lon": "-73.9901888",
+      "category": "place",
+      "type": "neighbourhood",
+      "place_rank": 24,
+      "importance": 0.5253593527607874,
+      "addresstype": "neighbourhood",
+      "name": "Union Square",
+      "display_name": "Union Square, Manhattan Community Board 5, Manhattan, New York County, New York, 10003, United States",
+      "boundingbox": [
+        "40.7260717",
+        "40.7460717",
+        "-74.0001888",
+        "-73.9801888"
+      ]
+    },
+    {
+      "place_id": 351817846,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1091689609,
+      "lat": "43.1138267",
+      "lon": "-77.8098782",
+      "category": "landuse",
+      "type": "residential",
+      "place_rank": 24,
+      "importance": 0.08005014343480579,
+      "addresstype": "residential",
+      "name": "Union Square",
+      "display_name": "Union Square, North Chili, Town of Chili, Monroe County, New York, United States",
+      "boundingbox": [
+        "43.1093060",
+        "43.1169084",
+        "-77.8174625",
+        "-77.8032190"
+      ]
+    },
+    {
+      "place_id": 353688859,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6940405531,
+      "lat": "43.3086684",
+      "lon": "-73.6476700",
+      "category": "place",
+      "type": "square",
+      "place_rank": 25,
+      "importance": 0.06672529411764705,
+      "addresstype": "square",
+      "name": "Union Square",
+      "display_name": "Union Square, City of Glens Falls, Warren County, New York, 12801, United States",
+      "boundingbox": [
+        "43.3086184",
+        "43.3087184",
+        "-73.6477200",
+        "-73.6476200"
+      ]
+    }
+  ],
+  "response_sha256": "690df3a8fdb0d835c6cc4f697f61705e5121a81c134a567989ac31297d599c2c",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

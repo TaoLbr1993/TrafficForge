@@ -1,0 +1,10 @@
+{"id": "test-synthetic-00", "instruction": "生成一个十字路口，各方向每条道路为 1 条车道，限速 10 米/秒，各支路长度 220 米，中心设置信号灯。", "input_files": []}
+{"id": "test-synthetic-00-edit", "instruction": "将地图中由北向中心路口行驶的道路限速从 10 米/秒改为 13 米/秒，其他道路限速不变。", "input_files": [{"role": "input_map", "path": "data/artifacts/test-synthetic-00/network.net.xml", "sha256": "190906583ef4e1363d28826d36791b24e8bd7c1c450fa14a5790ac98c6417d3b"}]}
+{"id": "test-synthetic-01", "instruction": "生成一个T 形路口，朝北、朝南和朝东三条支路，各方向每条道路为 2 条车道，限速 12 米/秒，各支路长度 220 米，中心设置优先通行路口，不设信号灯。", "input_files": []}
+{"id": "test-synthetic-01-edit", "instruction": "将地图中由北向中心路口行驶的道路限速从 12 米/秒改为 15 米/秒，其他道路限速不变。", "input_files": [{"role": "input_map", "path": "data/artifacts/test-synthetic-01/network.net.xml", "sha256": "6a3b3125247926fbca39be7591e877c02ac4f9c20c1302448e321de9e1b8a14f"}]}
+{"id": "test-synthetic-02", "instruction": "生成一个十字路口，各方向每条道路为 3 条车道，限速 14 米/秒，各支路长度 220 米，中心设置优先通行路口，不设信号灯。", "input_files": []}
+{"id": "test-synthetic-02-edit", "instruction": "将地图中由北向中心路口行驶的道路限速从 14 米/秒改为 17 米/秒，其他道路限速不变。", "input_files": [{"role": "input_map", "path": "data/artifacts/test-synthetic-02/network.net.xml", "sha256": "94f6f56bcd1bf4b173f09b7f9583194d7eac5be9927e36fe5a7fdbfed72f12fd"}]}
+{"id": "test-synthetic-03", "instruction": "生成一个T 形路口，朝北、朝南和朝东三条支路，各方向每条道路为 1 条车道，限速 16 米/秒，各支路长度 220 米，中心设置信号灯。", "input_files": []}
+{"id": "test-synthetic-03-edit", "instruction": "将地图中由北向中心路口行驶的道路限速从 16 米/秒改为 19 米/秒，其他道路限速不变。", "input_files": [{"role": "input_map", "path": "data/artifacts/test-synthetic-03/network.net.xml", "sha256": "73e78e8b045408a6ace38dc6094a16475d004972cdee0a75bd180cb817f6aa02"}]}
+{"id": "test-place-05-1to3km", "instruction": "从 OpenStreetMap 提取 Vienna, Austria 中心附近，矩形范围经度 16.3522848 到 16.3927236、纬度 48.194879 到 48.2218284 内的机动车路网，按 SUMO 矩形边界筛选道路。", "input_files": []}
+{"id": "test-place-05-circle-1to3km", "instruction": "以 WGS84 坐标纬度 48.2083537、经度 16.3725042 为中心，提取半径 3 公里的机动车路网，按 SUMO 圆形近似边界筛选道路。", "input_files": []}

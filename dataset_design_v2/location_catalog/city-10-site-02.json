@@ -1,0 +1,119 @@
+{
+  "id": "city-10-site-02",
+  "query": "Madrid Atocha, Madrid, Spain",
+  "city": "Madrid",
+  "country": "Spain",
+  "retrieved_utc": "2026-11-15T11:27:29.859909+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Madrid+Atocha%2C+Madrid%2C+Spain&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 291744600,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 733993037,
+      "lat": "40.4046611",
+      "lon": "-3.6889703",
+      "category": "building",
+      "type": "train_station",
+      "place_rank": 30,
+      "importance": 0.2924747081334101,
+      "addresstype": "building",
+      "name": "Madrid-Puerta de Atocha-Almudena Grandes",
+      "display_name": "Madrid-Puerta de Atocha-Almudena Grandes, Intercambiador de Atocha, Atocha, Arganzuela, Madrid, Community of Madrid, 28014, Spain",
+      "boundingbox": [
+        "40.4024798",
+        "40.4066344",
+        "-3.6914299",
+        "-3.6859371"
+      ]
+    },
+    {
+      "place_id": 424358119,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1544959310,
+      "lat": "40.4049876",
+      "lon": "-3.6875606",
+      "category": "amenity",
+      "type": "parking",
+      "place_rank": 30,
+      "importance": 8.580834668493199e-05,
+      "addresstype": "amenity",
+      "name": "Saba Estación Tren Madrid - Atocha P2",
+      "display_name": "Saba Estación Tren Madrid - Atocha P2, Avenida de la Ciudad de Barcelona, Pacífico, Retiro, Madrid, Community of Madrid, 28007, Spain",
+      "boundingbox": [
+        "40.4042568",
+        "40.4062259",
+        "-3.6890037",
+        "-3.6866894"
+      ]
+    },
+    {
+      "place_id": 291865266,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 259246352,
+      "lat": "40.3969496",
+      "lon": "-3.6823067",
+      "category": "tourism",
+      "type": "hotel",
+      "place_rank": 30,
+      "importance": 8.580834668493199e-05,
+      "addresstype": "tourism",
+      "name": "Four Points Flex by Sheraton Madrid Atocha",
+      "display_name": "Four Points Flex by Sheraton Madrid Atocha, 5B, Calle Mezquite, Delicias, Arganzuela, Madrid, Community of Madrid, 28045, Spain",
+      "boundingbox": [
+        "40.3967310",
+        "40.3971681",
+        "-3.6825879",
+        "-3.6820254"
+      ]
+    },
+    {
+      "place_id": 293542613,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7499028216,
+      "lat": "40.4056837",
+      "lon": "-3.6900187",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 8.580834668493199e-05,
+      "addresstype": "railway",
+      "name": "Madrid-Puerta de Atocha-Almudena Grandes",
+      "display_name": "Madrid-Puerta de Atocha-Almudena Grandes, Intercambiador de Atocha, Atocha, Arganzuela, Madrid, Community of Madrid, 28014, Spain",
+      "boundingbox": [
+        "40.4006837",
+        "40.4106837",
+        "-3.6950187",
+        "-3.6850187"
+      ]
+    },
+    {
+      "place_id": 293825060,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 9486203327,
+      "lat": "40.4069395",
+      "lon": "-3.6878284",
+      "category": "shop",
+      "type": "books",
+      "place_rank": 30,
+      "importance": 8.580834668493199e-05,
+      "addresstype": "shop",
+      "name": "Re-Read Madrid – Atocha",
+      "display_name": "Re-Read Madrid – Atocha, 15, Paseo de la Infanta Isabel, Jerónimos, Retiro, Madrid, Community of Madrid, 28014, Spain",
+      "boundingbox": [
+        "40.4068895",
+        "40.4069895",
+        "-3.6878784",
+        "-3.6877784"
+      ]
+    }
+  ],
+  "response_sha256": "ae25c96834781efed5aeac3bbbd2a22e768cae8edf532020cfb377843d876a56",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

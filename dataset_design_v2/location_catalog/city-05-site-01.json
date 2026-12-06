@@ -1,0 +1,35 @@
+{
+  "id": "city-05-site-01",
+  "query": "Raffles Place MRT Station, Singapore, Singapore",
+  "city": "Singapore",
+  "country": "Singapore",
+  "retrieved_utc": "2026-11-15T11:26:55.352006+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Raffles+Place+MRT+Station%2C+Singapore%2C+Singapore&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 255811976,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 743563592,
+      "lat": "1.2835417",
+      "lon": "103.8514602",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.41683092676635153,
+      "addresstype": "railway",
+      "name": "Raffles Place",
+      "display_name": "Raffles Place, Collyer Quay, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 049315, Singapore",
+      "boundingbox": [
+        "1.2816110",
+        "1.2853425",
+        "103.8509863",
+        "103.8525347"
+      ]
+    }
+  ],
+  "response_sha256": "0eb224d21d2304e046a3450f3b6206e64b14cd912ea18173a1229c62e166e364",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

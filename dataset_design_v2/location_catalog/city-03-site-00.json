@@ -1,0 +1,98 @@
+{
+  "id": "city-03-site-00",
+  "query": "Times Square, New York, United States",
+  "city": "New York",
+  "country": "United States",
+  "retrieved_utc": "2026-11-15T11:26:38.664317+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Times+Square%2C+New+York%2C+United+States&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 356904282,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14942838,
+      "lat": "40.7570095",
+      "lon": "-73.9859724",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.5993951332589262,
+      "addresstype": "pedestrian",
+      "name": "Times Square",
+      "display_name": "Times Square, Manhattan Community Board 5, Manhattan, New York County, New York, 10036, United States",
+      "boundingbox": [
+        "40.7558313",
+        "40.7591362",
+        "-73.9870666",
+        "-73.9845108"
+      ]
+    },
+    {
+      "place_id": 359793570,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 702540318,
+      "lat": "40.7572614",
+      "lon": "-73.9858998",
+      "category": "place",
+      "type": "square",
+      "place_rank": 25,
+      "importance": 0.5993951332589262,
+      "addresstype": "square",
+      "name": "Times Square",
+      "display_name": "Times Square, Manhattan Community Board 5, Manhattan, New York County, New York, 10036, United States",
+      "boundingbox": [
+        "40.7564751",
+        "40.7580455",
+        "-73.9866378",
+        "-73.9853729"
+      ]
+    },
+    {
+      "place_id": 358394601,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7613305940,
+      "lat": "40.7555923",
+      "lon": "-73.9858388",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.5271403640607235,
+      "addresstype": "railway",
+      "name": "Times Square",
+      "display_name": "Times Square, West 42nd Street, Times Square, Manhattan Community Board 5, Manhattan, New York County, New York, 10110, United States",
+      "boundingbox": [
+        "40.7505923",
+        "40.7605923",
+        "-73.9908388",
+        "-73.9808388"
+      ]
+    },
+    {
+      "place_id": 358566784,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1315783397,
+      "lat": "40.7584763",
+      "lon": "-73.9852945",
+      "category": "tourism",
+      "type": "artwork",
+      "place_rank": 30,
+      "importance": 0.3756911839236167,
+      "addresstype": "tourism",
+      "name": "Times Square",
+      "display_name": "Times Square, Manhattan Community Board 5, Manhattan, New York County, New York, 10036, United States",
+      "boundingbox": [
+        "40.7584086",
+        "40.7585614",
+        "-73.9853379",
+        "-73.9852297"
+      ]
+    }
+  ],
+  "response_sha256": "1cca45cf99ac40910ca6620160caa9154a4a7e79efcf260ae3a5a47adc0a34ee",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

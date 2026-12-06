@@ -1,0 +1,98 @@
+{
+  "id": "city-18-site-02",
+  "query": "Charles Bridge, Prague, Czechia",
+  "city": "Prague",
+  "country": "Czechia",
+  "retrieved_utc": "2026-11-15T11:28:21.586394+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Charles+Bridge%2C+Prague%2C+Czechia&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 133090521,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 119016167,
+      "lat": "50.0866258",
+      "lon": "14.4101485",
+      "category": "man_made",
+      "type": "bridge",
+      "place_rank": 30,
+      "importance": 0.49268141906622254,
+      "addresstype": "man_made",
+      "name": "Charles Bridge",
+      "display_name": "Charles Bridge, Lesser Town, obvod Praha 1, Prague, 118 01, Czechia",
+      "boundingbox": [
+        "50.0860407",
+        "50.0872138",
+        "14.4071201",
+        "14.4139988"
+      ]
+    },
+    {
+      "place_id": 133090573,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 4053134,
+      "lat": "50.0864857",
+      "lon": "14.4113712",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.49268141906622254,
+      "addresstype": "pedestrian",
+      "name": "Charles Bridge",
+      "display_name": "Charles Bridge, Lesser Town, obvod Praha 1, Prague, 116 93, Czechia",
+      "boundingbox": [
+        "50.0861866",
+        "50.0867580",
+        "14.4092038",
+        "14.4135349"
+      ]
+    },
+    {
+      "place_id": 132632697,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 132415117,
+      "lat": "50.0869957",
+      "lon": "14.4079481",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.49268141906622254,
+      "addresstype": "pedestrian",
+      "name": "Charles Bridge",
+      "display_name": "Charles Bridge, Lesser Town, obvod Praha 1, Prague, 118 01, Czechia",
+      "boundingbox": [
+        "50.0868403",
+        "50.0871739",
+        "14.4071450",
+        "14.4087562"
+      ]
+    },
+    {
+      "place_id": 132741884,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 93480380,
+      "lat": "50.0861752",
+      "lon": "14.4136092",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.49268141906622254,
+      "addresstype": "pedestrian",
+      "name": "Charles Bridge",
+      "display_name": "Charles Bridge, Old Town, obvod Praha 1, Prague, 116 93, Czechia",
+      "boundingbox": [
+        "50.0861637",
+        "50.0861866",
+        "14.4135349",
+        "14.4136834"
+      ]
+    }
+  ],
+  "response_sha256": "c07c86a3659a719688ffc147dcd79b59ec5161f37fd0622490d819d9e3f073aa",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

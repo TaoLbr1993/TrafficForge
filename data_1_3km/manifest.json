@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0-pilot-1-3km",
+  "created_utc": "2026-11-15T01:32:19.033349+00:00",
+  "netconvert_version": "Eclipse SUMO netconvert 1.28.0",
+  "sumo_version": "Eclipse SUMO sumo 1.28.0",
+  "counts": {
+    "train": {
+      "synthetic": 12,
+      "real_map": 8,
+      "edit": 12
+    },
+    "dev": {
+      "synthetic": 4,
+      "real_map": 2,
+      "edit": 4
+    },
+    "test": {
+      "synthetic": 4,
+      "real_map": 2,
+      "edit": 4
+    }
+  },
+  "label_status": "automatic_pilot",
+  "license": "Real map data © OpenStreetMap contributors, ODbL",
+  "real_map_scope": {
+    "rectangle_side_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "circle_radius_m": [
+      1000,
+      2000,
+      3000
+    ]
+  },
+  "parent_version": "0.1.1-pilot"
+}

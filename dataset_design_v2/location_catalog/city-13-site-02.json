@@ -1,0 +1,35 @@
+{
+  "id": "city-13-site-02",
+  "query": "Central Station, Sydney, Australia",
+  "city": "Sydney",
+  "country": "Australia",
+  "retrieved_utc": "2026-11-15T11:27:49.396771+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Central+Station%2C+Sydney%2C+Australia&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 23543347,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 679354513,
+      "lat": "-33.8839907",
+      "lon": "151.2063423",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.48459053282923953,
+      "addresstype": "railway",
+      "name": "Central",
+      "display_name": "Central, Eddy Avenue, Thai Town, Haymarket, Sydney, New South Wales, 2000, Australia",
+      "boundingbox": [
+        "-33.8855882",
+        "-33.8821731",
+        "151.2037925",
+        "151.2081492"
+      ]
+    }
+  ],
+  "response_sha256": "a899e11ac236b8d7d486392e7ba2fb98154f8c09d3777ba5030401b07e3693c2",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

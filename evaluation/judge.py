@@ -72,7 +72,7 @@ def settings(args):
     return url + "/chat/completions", key
 
 
-def infer(endpoint, key, model, packet, folder, timeout, retries):
+def infer(endpoint, key, model, packet, folder, timeout, retries, *, rubric=None, validate=validated):
     evidence = {k: packet[k] for k in ("task", "instruction", "expected", "evidence")}
     content = [{"type": "text", "text": json.dumps(evidence, ensure_ascii=False)}]
     for file in packet["images"]:
@@ -81,7 +81,8 @@ def infer(endpoint, key, model, packet, folder, timeout, retries):
         content.extend([{"type": "text", "text": role},
                         {"type": "image_url", "image_url": {"url": "data:image/png;base64," + img}}])
     check = packet["evidence"].get("range_check", {})
-    rubric = RUBRIC + "\n" + RANGE_RUBRIC if check.get("status") in ("pass", "fail") else RUBRIC
+    if rubric is None:
+        rubric = RUBRIC + "\n" + RANGE_RUBRIC if check.get("status") in ("pass", "fail") else RUBRIC
     body = json.dumps({"model": model, "messages": [{"role":"system","content":rubric},
                                                      {"role":"user","content":content}]}).encode()
     req = Request(endpoint, data=body, headers={"Content-Type":"application/json","Authorization":"Bearer " + key})
@@ -93,7 +94,7 @@ def infer(endpoint, key, model, packet, folder, timeout, retries):
             raw = result["choices"][0]["message"]["content"].strip()
             if raw.startswith("```") and raw.endswith("```"):
                 raw = raw.split("\n", 1)[1][:-3].strip()
-            rating = validated(json.loads(raw))
+            rating = validate(json.loads(raw))
             return {**rating, "returned_model":result.get("model"), "usage":result.get("usage")}
         except HTTPError as exc:
             if exc.code not in {408, 429, 500, 502, 503, 504} or attempt == retries:

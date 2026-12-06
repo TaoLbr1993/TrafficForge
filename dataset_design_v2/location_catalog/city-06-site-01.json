@@ -1,0 +1,35 @@
+{
+  "id": "city-06-site-01",
+  "query": "Rijksmuseum, Amsterdam, Netherlands",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "retrieved_utc": "2026-11-15T11:27:01.318874+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Rijksmuseum%2C+Amsterdam%2C+Netherlands&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 155093561,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 29989787,
+      "lat": "52.3598431",
+      "lon": "4.8850395",
+      "category": "tourism",
+      "type": "museum",
+      "place_rank": 30,
+      "importance": 0.602736659721957,
+      "addresstype": "tourism",
+      "name": "Rijksmuseum",
+      "display_name": "Rijksmuseum, Hobbemakade, Museumkwartier, Oud-Zuid, Zuid, Amsterdam, North Holland, Netherlands, 1072 AG, Netherlands",
+      "boundingbox": [
+        "52.3589151",
+        "52.3608067",
+        "4.8834356",
+        "4.8865559"
+      ]
+    }
+  ],
+  "response_sha256": "7bdd4c7f4b1de9b9bb807dde892639fa5f0087e362a83487bac9a25a5ce120b7",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

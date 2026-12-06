@@ -1,0 +1,119 @@
+{
+  "id": "city-15-site-02",
+  "query": "Gangnam Station, Seoul, South Korea",
+  "city": "Seoul",
+  "country": "South Korea",
+  "retrieved_utc": "2026-11-15T11:28:01.722357+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Gangnam+Station%2C+Seoul%2C+South+Korea&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 230398453,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 494828563,
+      "lat": "37.4948259",
+      "lon": "127.0291916",
+      "category": "highway",
+      "type": "platform",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "highway",
+      "name": "Gangnam Station (Shinbundang Line)",
+      "display_name": "Gangnam Station (Shinbundang Line), Gangnam-daero 53-gil, Seocho 2(i)-dong, Seocho-gu, Seoul, 06621, South Korea",
+      "boundingbox": [
+        "37.4944578",
+        "37.4951921",
+        "127.0290199",
+        "127.0293591"
+      ]
+    },
+    {
+      "place_id": 223054462,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 357885448,
+      "lat": "37.5000559",
+      "lon": "127.0263524",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "highway",
+      "name": "Gangnam Station",
+      "display_name": "Gangnam Station, Gangnam-daero, Seocho 4(sa)-dong, Seocho-gu, Seoul, 06614, South Korea",
+      "boundingbox": [
+        "37.5000059",
+        "37.5001059",
+        "127.0263024",
+        "127.0264024"
+      ]
+    },
+    {
+      "place_id": 223371703,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 9153615886,
+      "lat": "37.4942635",
+      "lon": "127.0296323",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "highway",
+      "name": "Gangnam Station",
+      "display_name": "Gangnam Station, Gangnam-daero, Yeoksam 1(il)-dong, Gangnam-gu, Seoul, 06241, South Korea",
+      "boundingbox": [
+        "37.4942135",
+        "37.4943135",
+        "127.0295823",
+        "127.0296823"
+      ]
+    },
+    {
+      "place_id": 223242035,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 357839304,
+      "lat": "37.4959644",
+      "lon": "127.0285697",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "highway",
+      "name": "Gangnam Station (Center Lane)",
+      "display_name": "Gangnam Station (Center Lane), Gangnam-daero, Yeoksam 1(il)-dong, Gangnam-gu, Seoul, 06232, South Korea",
+      "boundingbox": [
+        "37.4959144",
+        "37.4960144",
+        "127.0285197",
+        "127.0286197"
+      ]
+    },
+    {
+      "place_id": 223306107,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 357834797,
+      "lat": "37.4975555",
+      "lon": "127.0268078",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "highway",
+      "name": "Gangnam Station",
+      "display_name": "Gangnam Station, Seocho-daero, Seocho 2(i)-dong, Seocho-gu, Seoul, 06615, South Korea",
+      "boundingbox": [
+        "37.4975055",
+        "37.4976055",
+        "127.0267578",
+        "127.0268578"
+      ]
+    }
+  ],
+  "response_sha256": "d9a3e9ee2e4752b8b17903caf016497362335bc753b6cff5a181bf73a22db753",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

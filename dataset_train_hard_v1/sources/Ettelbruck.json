@@ -1,0 +1,20 @@
+{
+  "city": "Ettelbruck",
+  "center": [
+    49.849,
+    6.104
+  ],
+  "bbox_s_w_n_e": [
+    49.79779626302551,
+    6.024590260700251,
+    49.90020373697448,
+    6.18340973929975
+  ],
+  "country": "luxembourg",
+  "source_url": "https://download.openstreetmap.fr/extracts/europe/luxembourg-latest.osm.pbf",
+  "source_sha256": "a471218350e33f8819612499539593328bdbac3c9153a2714bd06095df3b21d6",
+  "osm_timestamp": "2026-11-29T02:23:29Z",
+  "sha256": "3b7278887467faf6141eddbb3d0278d410c3021d9f1f3fadb155d470169b58ac",
+  "nodes": 18754,
+  "ways": 3141
+}

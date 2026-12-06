@@ -1,0 +1,20 @@
+{
+  "city": "Luxembourg",
+  "center": [
+    49.61,
+    6.131
+  ],
+  "bbox_s_w_n_e": [
+    49.55879626302551,
+    6.051980299391965,
+    49.661203736974485,
+    6.2100197006080355
+  ],
+  "country": "luxembourg",
+  "source_url": "https://download.openstreetmap.fr/extracts/europe/luxembourg-latest.osm.pbf",
+  "source_sha256": "a471218350e33f8819612499539593328bdbac3c9153a2714bd06095df3b21d6",
+  "osm_timestamp": "2026-11-29T02:23:29Z",
+  "sha256": "a62d732c2824c4ef6462988f809863924d6add1826399b5df5e359e9d71bbbd9",
+  "nodes": 46759,
+  "ways": 10071
+}

@@ -1,0 +1,35 @@
+{
+  "id": "city-12-site-02",
+  "query": "Nathan Phillips Square, Toronto, Canada",
+  "city": "Toronto",
+  "country": "Canada",
+  "retrieved_utc": "2026-11-15T11:27:43.166611+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Nathan+Phillips+Square%2C+Toronto%2C+Canada&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 351989772,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 198500757,
+      "lat": "43.6527083",
+      "lon": "-79.3838423",
+      "category": "place",
+      "type": "square",
+      "place_rank": 25,
+      "importance": 0.4104423115181327,
+      "addresstype": "square",
+      "name": "Nathan Phillips Square",
+      "display_name": "Nathan Phillips Square, Yonge-Bay Corridor, Downtown, Spadina—Fort York, Toronto, Ontario, M5H 2N1, Canada",
+      "boundingbox": [
+        "43.6514204",
+        "43.6538633",
+        "-79.3853184",
+        "-79.3823844"
+      ]
+    }
+  ],
+  "response_sha256": "ab12674ef306918ddf6d188af805e1ce7de08f641558ac7aaee8f821d05f73ed",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

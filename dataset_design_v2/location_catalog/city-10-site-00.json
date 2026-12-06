@@ -1,0 +1,35 @@
+{
+  "id": "city-10-site-00",
+  "query": "Puerta del Sol, Madrid, Spain",
+  "city": "Madrid",
+  "country": "Spain",
+  "retrieved_utc": "2026-11-15T11:27:25.366696+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Puerta+del+Sol%2C+Madrid%2C+Spain&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 293351546,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7424032,
+      "lat": "40.4168630",
+      "lon": "-3.7038762",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 25,
+      "importance": 0.4794252209824919,
+      "addresstype": "square",
+      "name": "Puerta del Sol",
+      "display_name": "Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Community of Madrid, 28013, Spain",
+      "boundingbox": [
+        "40.4164803",
+        "40.4172442",
+        "-3.7047263",
+        "-3.7022633"
+      ]
+    }
+  ],
+  "response_sha256": "513dd048dfd34d64f04fa3b7c365c1e09fa0e649110751d1a9b67eef5ca7d097",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

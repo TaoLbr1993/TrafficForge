@@ -1,0 +1,98 @@
+{
+  "id": "city-00-site-01",
+  "query": "Alexanderplatz, Berlin, Germany",
+  "city": "Berlin",
+  "country": "Germany",
+  "retrieved_utc": "2026-11-15T11:26:20.988642+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Alexanderplatz%2C+Berlin%2C+Germany&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 144771482,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 783052052,
+      "lat": "52.5219814",
+      "lon": "13.4136358",
+      "category": "place",
+      "type": "square",
+      "place_rank": 25,
+      "importance": 0.5119277148736227,
+      "addresstype": "square",
+      "name": "Alexanderplatz",
+      "display_name": "Alexanderplatz, Spandauer Vorstadt, Mitte, Berlin, Germany",
+      "boundingbox": [
+        "52.5201457",
+        "52.5238113",
+        "13.4103097",
+        "13.4160801"
+      ]
+    },
+    {
+      "place_id": 145557852,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3908141014,
+      "lat": "52.5215661",
+      "lon": "13.4112804",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.4682518726909874,
+      "addresstype": "railway",
+      "name": "Alexanderplatz",
+      "display_name": "Alexanderplatz, 2, Dircksenstraße, Klosterviertel, Spandauer Vorstadt, Mitte, Berlin, 10179, Germany",
+      "boundingbox": [
+        "52.5165661",
+        "52.5265661",
+        "13.4062804",
+        "13.4162804"
+      ]
+    },
+    {
+      "place_id": 145072492,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 301241681,
+      "lat": "52.5235299",
+      "lon": "13.4135824",
+      "category": "highway",
+      "type": "primary",
+      "place_rank": 26,
+      "importance": 0.05342208819714653,
+      "addresstype": "primary",
+      "name": "Alexanderstraße",
+      "display_name": "Alexanderstraße, Rosenthaler Vorstadt, Mitte, Berlin, 10178, Germany",
+      "boundingbox": [
+        "52.5233742",
+        "52.5236856",
+        "13.4132421",
+        "13.4139228"
+      ]
+    },
+    {
+      "place_id": 145205900,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 301733777,
+      "lat": "52.5221400",
+      "lon": "13.4160395",
+      "category": "highway",
+      "type": "primary",
+      "place_rank": 26,
+      "importance": 0.05342208819714653,
+      "addresstype": "primary",
+      "name": "Alexanderstraße",
+      "display_name": "Alexanderstraße, Mitte, Berlin, 10178, Germany",
+      "boundingbox": [
+        "52.5220341",
+        "52.5222454",
+        "13.4158136",
+        "13.4162651"
+      ]
+    }
+  ],
+  "response_sha256": "2fad9f072b1c8d851e8d15bd6b511f59fbe72322fccfb715b6dca1cf8ffcc874",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

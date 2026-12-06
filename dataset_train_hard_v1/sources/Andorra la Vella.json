@@ -1,0 +1,20 @@
+{
+  "city": "Andorra la Vella",
+  "center": [
+    42.508,
+    1.531
+  ],
+  "bbox_s_w_n_e": [
+    42.45679626302552,
+    1.4615413486017748,
+    42.55920373697449,
+    1.600458651398225
+  ],
+  "country": "andorra",
+  "source_url": "https://download.openstreetmap.fr/extracts/europe/andorra-latest.osm.pbf",
+  "source_sha256": "e20c3b586cc5371b4ef7ded7c8fbb5ae95d07f12fd3dbef3777b4b95db326ea5",
+  "osm_timestamp": "2026-11-29T01:51:57Z",
+  "sha256": "072a840489c37ae84be93da6b9073214b429bdfc37320e73742d59e5a908cb6e",
+  "nodes": 25057,
+  "ways": 2872
+}

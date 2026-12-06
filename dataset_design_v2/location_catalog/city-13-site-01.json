@@ -1,0 +1,35 @@
+{
+  "id": "city-13-site-01",
+  "query": "Sydney Town Hall, Sydney, Australia",
+  "city": "Sydney",
+  "country": "Australia",
+  "retrieved_utc": "2026-11-15T11:27:47.235577+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Sydney+Town+Hall%2C+Sydney%2C+Australia&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 23356875,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 104948253,
+      "lat": "-33.8731968",
+      "lon": "151.2061792",
+      "category": "amenity",
+      "type": "townhall",
+      "place_rank": 30,
+      "importance": 0.43293801503914436,
+      "addresstype": "amenity",
+      "name": "Sydney Town Hall",
+      "display_name": "Sydney Town Hall, George Street, Koreatown, Sydney, New South Wales, 2000, Australia",
+      "boundingbox": [
+        "-33.8734627",
+        "-33.8729460",
+        "151.2056367",
+        "151.2067062"
+      ]
+    }
+  ],
+  "response_sha256": "7ceabd4e826548557c5dce4d6c869939e5ac583d07871977e1c643448879b643",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

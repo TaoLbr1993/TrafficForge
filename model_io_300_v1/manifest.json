@@ -1,0 +1,34 @@
+{
+  "version": "model-io-full-pilot-v1",
+  "source_dataset": "data_300_v1",
+  "counts": {
+    "synthetic": 120,
+    "edit": 120,
+    "real_map": 60
+  },
+  "cases": 300,
+  "splits": {
+    "train": {
+      "count": 184,
+      "source_sha256": "b0d68a90a4998833022a751f666baa0f56ce01f6a9c7c335d42021fe53b3081a",
+      "public_sha256": "7c932a7ebbe7e5247e102682b34b253c7e964c28f1067807fe680d2475a8536f",
+      "private_sha256": "d1fb82009a8785ccb6c0d5801d846e34364a7489e05589f58f282494d474b63d"
+    },
+    "dev": {
+      "count": 58,
+      "source_sha256": "c341c69c7d6bc9ed67794f62064d0835af26869f8267cbddf746b0a6eb33fbab",
+      "public_sha256": "aea06af7abc1d3d24fbb8f7c9191f70206b9268741f910ad1fb3c9274bbc387b",
+      "private_sha256": "501a0261ea687cc53333af7b6ce499d1a10500fc30a0112c68911ab3ae362f59"
+    },
+    "test": {
+      "count": 58,
+      "source_sha256": "e19d465b1a17d72975b61c986139e0b616bbd13991afed061356ba6c87a0c8fd",
+      "public_sha256": "0a004055c34799ab8e4fd8243ff037b17c4bba9eeb8c380e15a615ebbf4ad102",
+      "private_sha256": "62df5c58cfd68f36484f905b47dc118db474783e0ca76b293edba672f661df24"
+    }
+  },
+  "all_public_sha256": "b092a9f07fd06fc733764f0c45ed3917f8b57e46489e6ec8eaae89c885032c4e",
+  "all_private_sha256": "d409a27abeadad41bb8a2daece8dc32f56bc42c910112cea953611901f847d6c",
+  "schema_sha256": "0d650a37a3b8dc2e747e2fc56c61a62e47e9fd2eea6abbdd6e5e85813e1afbe5",
+  "note": "All original train/dev/test splits reused as diagnostic test cases, not a new independent holdout."
+}

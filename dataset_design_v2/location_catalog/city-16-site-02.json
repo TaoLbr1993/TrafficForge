@@ -1,0 +1,119 @@
+{
+  "id": "city-16-site-02",
+  "query": "Star Ferry Pier, Hong Kong, China",
+  "city": "Hong Kong",
+  "country": "China",
+  "retrieved_utc": "2026-11-15T11:28:07.799127+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Star+Ferry+Pier%2C+Hong+Kong%2C+China&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 236544799,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1483823681,
+      "lat": "22.2870418",
+      "lon": "114.1611903",
+      "category": "man_made",
+      "type": "pier",
+      "place_rank": 30,
+      "importance": 8.64309147783172e-05,
+      "addresstype": "man_made",
+      "name": "Central Star Ferry Pier",
+      "display_name": "Central Star Ferry Pier, 11, Man Kwong Street, Central, Central and Western District, Hong Kong Island, Hong Kong, China",
+      "boundingbox": [
+        "22.2866542",
+        "22.2874452",
+        "114.1608557",
+        "114.1614697"
+      ]
+    },
+    {
+      "place_id": 237261007,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1483823682,
+      "lat": "22.2870742",
+      "lon": "114.1612046",
+      "category": "building",
+      "type": "transportation",
+      "place_rank": 30,
+      "importance": 8.64309147783172e-05,
+      "addresstype": "building",
+      "name": "Central Star Ferry Pier",
+      "display_name": "Central Star Ferry Pier, Man Kwong Street, Central, Central and Western District, Hong Kong Island, Hong Kong, China",
+      "boundingbox": [
+        "22.2867032",
+        "22.2874452",
+        "114.1609395",
+        "114.1614697"
+      ]
+    },
+    {
+      "place_id": 237243092,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14941144,
+      "lat": "22.2935413",
+      "lon": "114.1679870",
+      "category": "amenity",
+      "type": "ferry_terminal",
+      "place_rank": 30,
+      "importance": 6.60189211871064e-05,
+      "addresstype": "amenity",
+      "name": "Tsim Sha Tsui Star Ferry Pier",
+      "display_name": "Tsim Sha Tsui Star Ferry Pier, Salisbury Road, Tsim Sha Tsui, Yau Tsim Mong District, Kowloon, Hong Kong, China",
+      "boundingbox": [
+        "22.2929484",
+        "22.2941331",
+        "114.1678864",
+        "114.1690565"
+      ]
+    },
+    {
+      "place_id": 237175714,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14941145,
+      "lat": "22.2935508",
+      "lon": "114.1679924",
+      "category": "building",
+      "type": "transportation",
+      "place_rank": 30,
+      "importance": 6.60189211871064e-05,
+      "addresstype": "building",
+      "name": "Tsim Sha Tsui Star Ferry Pier",
+      "display_name": "Tsim Sha Tsui Star Ferry Pier, Salisbury Road, Tsim Sha Tsui, Yau Tsim Mong District, Kowloon, Hong Kong, China",
+      "boundingbox": [
+        "22.2929593",
+        "22.2941331",
+        "114.1678945",
+        "114.1690565"
+      ]
+    },
+    {
+      "place_id": 237366895,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 14941151,
+      "lat": "22.2935169",
+      "lon": "114.1679765",
+      "category": "man_made",
+      "type": "pier",
+      "place_rank": 30,
+      "importance": 6.60189211871064e-05,
+      "addresstype": "man_made",
+      "name": "Tsim Sha Tsui Star Ferry Pier",
+      "display_name": "Tsim Sha Tsui Star Ferry Pier, Salisbury Road, Tsim Sha Tsui, Yau Tsim Mong District, Kowloon, Hong Kong, China",
+      "boundingbox": [
+        "22.2929484",
+        "22.2940992",
+        "114.1678864",
+        "114.1689558"
+      ]
+    }
+  ],
+  "response_sha256": "0919a5998df526dea42eddbe579214ddd6c0af881ee0bf47eeff37d17f8862da",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

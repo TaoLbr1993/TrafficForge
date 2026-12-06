@@ -1,0 +1,22 @@
+[
+  {"city":"Berlin","country":"Germany","queries":["Brandenburg Gate","Alexanderplatz","Berlin Central Station"]},
+  {"city":"Paris","country":"France","queries":["Eiffel Tower","Arc de Triomphe","Gare du Nord"]},
+  {"city":"London","country":"United Kingdom","queries":["Tower Bridge","Trafalgar Square","King's Cross Station"]},
+  {"city":"New York","country":"United States","queries":["Times Square","Grand Central Terminal","Union Square"]},
+  {"city":"Tokyo","country":"Japan","queries":["Tokyo Station","Shibuya Station","Tokyo Tower"]},
+  {"city":"Singapore","country":"Singapore","queries":["Merlion Park","Raffles Place MRT Station","Marina Bay Sands"]},
+  {"city":"Amsterdam","country":"Netherlands","queries":["Amsterdam Centraal","Rijksmuseum","Dam Square"]},
+  {"city":"Vienna","country":"Austria","queries":["Stephansplatz","Wien Hauptbahnhof","Schönbrunn Palace"]},
+  {"city":"Barcelona","country":"Spain","queries":["Sagrada Família","Plaça de Catalunya","Barcelona Sants"]},
+  {"city":"Rome","country":"Italy","queries":["Colosseum","Trevi Fountain","Roma Termini"]},
+  {"city":"Madrid","country":"Spain","queries":["Puerta del Sol","Plaza Mayor","Madrid Atocha"]},
+  {"city":"Washington","country":"United States","queries":["Washington Monument","Washington Union Station","White House"]},
+  {"city":"Toronto","country":"Canada","queries":["CN Tower","Toronto Union Station","Nathan Phillips Square"]},
+  {"city":"Sydney","country":"Australia","queries":["Sydney Opera House","Sydney Town Hall","Central Station"]},
+  {"city":"Melbourne","country":"Australia","queries":["Flinders Street Station","Federation Square","Queen Victoria Market"]},
+  {"city":"Seoul","country":"South Korea","queries":["Seoul Station","Gwanghwamun","Gangnam Station"]},
+  {"city":"Hong Kong","country":"China","queries":["Central MTR Station","Victoria Park","Star Ferry Pier"]},
+  {"city":"Taipei","country":"Taiwan","queries":["Taipei 101","Taipei Main Station","Chiang Kai-shek Memorial Hall"]},
+  {"city":"Prague","country":"Czechia","queries":["Old Town Square","Prague Main Railway Station","Charles Bridge"]},
+  {"city":"Zurich","country":"Switzerland","queries":["Zürich Hauptbahnhof","Paradeplatz","Kunsthaus Zürich"]}
+]

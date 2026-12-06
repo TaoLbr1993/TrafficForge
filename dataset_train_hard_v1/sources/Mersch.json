@@ -1,0 +1,20 @@
+{
+  "city": "Mersch",
+  "center": [
+    49.749,
+    6.106
+  ],
+  "bbox_s_w_n_e": [
+    49.697796263025516,
+    6.0267540921446425,
+    49.80020373697449,
+    6.185245907855357
+  ],
+  "country": "luxembourg",
+  "source_url": "https://download.openstreetmap.fr/extracts/europe/luxembourg-latest.osm.pbf",
+  "source_sha256": "a471218350e33f8819612499539593328bdbac3c9153a2714bd06095df3b21d6",
+  "osm_timestamp": "2026-11-29T02:23:29Z",
+  "sha256": "cdff6c2517ad105e34104b0f24eff94ab6aa64c905ae3893a2fedace1a26dcb2",
+  "nodes": 15139,
+  "ways": 2704
+}

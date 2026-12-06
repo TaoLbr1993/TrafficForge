@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TrafficForge model output pilot v1",
+  "description": "Successful structured plan. Execution and failure reporting are handled by the adapter.",
+  "oneOf": [
+    {
+      "type": "object", "additionalProperties": false,
+      "required": ["task", "network", "roads", "output_format"],
+      "properties": {
+        "task": {"const": "generate_synthetic_map"},
+        "network": {"type":"object", "additionalProperties":false,
+          "required":["type","shape","arms","traffic_control"],
+          "properties": {
+            "type":{"const":"intersection"},
+            "shape":{"enum":["cross","t_junction"]},
+            "arms":{"type":"array","uniqueItems":true,"minItems":3,"maxItems":4,
+              "items":{"enum":["north","south","east","west"]}},
+            "traffic_control":{"enum":["traffic_light","priority"]}
+          }
+        },
+        "roads":{"type":"object","additionalProperties":false,
+          "required":["direction","lanes_per_direction","speed_limit_mps","arm_length_m"],
+          "properties":{
+            "direction":{"const":"bidirectional"},
+            "lanes_per_direction":{"type":"integer","minimum":1},
+            "speed_limit_mps":{"type":"number","exclusiveMinimum":0},
+            "arm_length_m":{"type":"number","exclusiveMinimum":0}
+          }
+        },
+        "output_format":{"const":"sumo_net"}
+      }
+    },
+    {
+      "type":"object","additionalProperties":false,
+      "required":["task","location","region","road_filter","output_format"],
+      "properties":{
+        "task":{"const":"retrieve_real_map"},
+        "location":{"oneOf":[
+          {"type":"object","additionalProperties":false,"required":["type","query"],
+           "properties":{"type":{"const":"place_name"},"query":{"type":"string","minLength":1}}},
+          {"type":"object","additionalProperties":false,"required":["type","latitude","longitude"],
+           "properties":{"type":{"const":"coordinates"},"latitude":{"type":"number","minimum":-90,"maximum":90},
+                         "longitude":{"type":"number","minimum":-180,"maximum":180}}}
+        ]},
+        "region":{"oneOf":[
+          {"type":"object","additionalProperties":false,"required":["type","radius_m","boundary_rule"],
+           "properties":{"type":{"const":"circle"},"radius_m":{"type":"number","exclusiveMinimum":0},
+                         "boundary_rule":{"const":"sumo_36_vertex_polygon_edge_selection"}}},
+          {"type":"object","additionalProperties":false,"required":["type","west","south","east","north","boundary_rule"],
+           "properties":{"type":{"const":"bbox"},"west":{"type":"number","minimum":-180,"maximum":180},
+                         "south":{"type":"number","minimum":-90,"maximum":90},"east":{"type":"number","minimum":-180,"maximum":180},
+                         "north":{"type":"number","minimum":-90,"maximum":90},
+                         "boundary_rule":{"const":"sumo_geo_polygon_edge_selection"}}}
+        ]},
+        "road_filter":{"type":"object","additionalProperties":false,"required":["vehicle_class"],
+                       "properties":{"vehicle_class":{"const":"passenger"}}},
+        "output_format":{"const":"sumo_net"}
+      }
+    },
+    {
+      "type":"object","additionalProperties":false,"required":["task","input_map","operations","constraints","output_format"],
+      "properties":{
+        "task":{"const":"edit_map"}, "input_map":{"type":"string","minLength":1},
+        "operations":{"type":"array","minItems":1,"items":{
+          "type":"object","additionalProperties":false,"required":["operation","target","value","unit"],
+          "properties":{"operation":{"const":"set_speed_limit"},
+            "target":{"type":"object","additionalProperties":false,"required":["type","value"],
+                      "properties":{"type":{"const":"edge_id"},"value":{"type":"string","minLength":1}}},
+            "value":{"type":"number","exclusiveMinimum":0},"unit":{"const":"m/s"}}
+        }},
+        "constraints":{"type":"object","additionalProperties":false,"required":["preserve_other_edge_speeds"],
+                       "properties":{"preserve_other_edge_speeds":{"type":"boolean"}}},
+        "output_format":{"const":"sumo_net"}
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "city-07-site-02",
+  "query": "Schönbrunn Palace, Vienna, Austria",
+  "city": "Vienna",
+  "country": "Austria",
+  "retrieved_utc": "2026-11-15T11:27:10.530598+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Sch%C3%B6nbrunn+Palace%2C+Vienna%2C+Austria&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 186243651,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 8756754,
+      "lat": "48.1849894",
+      "lon": "16.3115684",
+      "category": "building",
+      "type": "castle",
+      "place_rank": 30,
+      "importance": 0.547765578972426,
+      "addresstype": "building",
+      "name": "Schonbrunn Palace",
+      "display_name": "Schonbrunn Palace, 47, Schönbrunner Schloßstraße, Katastralgemeinde Schönbrunn, Hietzing, Vienna, 1130, Austria",
+      "boundingbox": [
+        "48.1844821",
+        "48.1855024",
+        "16.3110742",
+        "16.3135928"
+      ]
+    }
+  ],
+  "response_sha256": "c0e9bf61fe272a0552713010e0dd376240b1564bd84337cfc4ce11335d0d9eec",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

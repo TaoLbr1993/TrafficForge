@@ -1,0 +1,35 @@
+{
+  "id": "city-06-site-00",
+  "query": "Amsterdam Centraal, Amsterdam, Netherlands",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "retrieved_utc": "2026-11-15T11:26:59.457554+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Amsterdam+Centraal%2C+Amsterdam%2C+Netherlands&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 154161372,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4290854847,
+      "lat": "52.3789010",
+      "lon": "4.9005805",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.5187618325919438,
+      "addresstype": "railway",
+      "name": "Amsterdam Central Station",
+      "display_name": "Amsterdam Central Station, Middentunnel, Centrum, Amsterdam, North Holland, Netherlands, 1012 AB, Netherlands",
+      "boundingbox": [
+        "52.3739010",
+        "52.3839010",
+        "4.8955805",
+        "4.9055805"
+      ]
+    }
+  ],
+  "response_sha256": "4f543a3c10f70fbce27efe2964d702feaa087a967d8725fee3c49c3f35107318",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

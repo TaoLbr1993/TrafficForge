@@ -1,0 +1,35 @@
+{
+  "id": "city-18-site-01",
+  "query": "Prague Main Railway Station, Prague, Czechia",
+  "city": "Prague",
+  "country": "Czechia",
+  "retrieved_utc": "2026-11-15T11:28:18.242384+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Prague+Main+Railway+Station%2C+Prague%2C+Czechia&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 133486456,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3134751791,
+      "lat": "50.0829628",
+      "lon": "14.4360939",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.4830914573184161,
+      "addresstype": "railway",
+      "name": "Prague Main Station",
+      "display_name": "Prague Main Station, Wilsonova, New Town, obvod Praha 1, Prague, 116 47, Czechia",
+      "boundingbox": [
+        "50.0779628",
+        "50.0879628",
+        "14.4310939",
+        "14.4410939"
+      ]
+    }
+  ],
+  "response_sha256": "9f1d1fe2db4e5927511e44272074cb61a649df5183e1062bfc22669657900704",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

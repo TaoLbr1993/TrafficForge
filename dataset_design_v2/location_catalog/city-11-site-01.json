@@ -1,0 +1,98 @@
+{
+  "id": "city-11-site-01",
+  "query": "Washington Union Station, Washington, United States",
+  "city": "Washington",
+  "country": "United States",
+  "retrieved_utc": "2026-11-15T11:27:34.010379+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Washington+Union+Station%2C+Washington%2C+United+States&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 348758351,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 67100178,
+      "lat": "38.8976428",
+      "lon": "-77.0061464",
+      "category": "tourism",
+      "type": "attraction",
+      "place_rank": 30,
+      "importance": 0.46957495878438793,
+      "addresstype": "tourism",
+      "name": "Washington Union Station",
+      "display_name": "Washington Union Station, Union Station Drive Northeast, NoMa, Ward 6, Washington, District of Columbia, 20212, United States",
+      "boundingbox": [
+        "38.8968333",
+        "38.8983537",
+        "-77.0074118",
+        "-77.0049061"
+      ]
+    },
+    {
+      "place_id": 348622629,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6097540128,
+      "lat": "38.8983696",
+      "lon": "-77.0058628",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.46957495878438793,
+      "addresstype": "railway",
+      "name": "Washington Union Station",
+      "display_name": "Washington Union Station, 50, Massachusetts Avenue Northeast, NoMa, Ward 6, Washington, District of Columbia, 20002, United States",
+      "boundingbox": [
+        "38.8933696",
+        "38.9033696",
+        "-77.0108628",
+        "-77.0008628"
+      ]
+    },
+    {
+      "place_id": 349091390,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7103858088,
+      "lat": "38.8981485",
+      "lon": "-77.0053976",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 8.492942702368227e-05,
+      "addresstype": "railway",
+      "name": "Washington Union Station",
+      "display_name": "Washington Union Station, Union Station Drive Northeast, NoMa, Near Northeast, Ward 6, Washington, District of Columbia, 20549, United States",
+      "boundingbox": [
+        "38.8980985",
+        "38.8981985",
+        "-77.0054476",
+        "-77.0053476"
+      ]
+    },
+    {
+      "place_id": 348258229,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1131109622,
+      "lat": "38.8999788",
+      "lon": "-77.0045945",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 8.492942702368227e-05,
+      "addresstype": "railway",
+      "name": "Washington Union Station",
+      "display_name": "Washington Union Station, H Street Northeast, NoMa, Near Northeast, Ward 6, Washington, District of Columbia, 20549, United States",
+      "boundingbox": [
+        "38.8999288",
+        "38.9000288",
+        "-77.0046445",
+        "-77.0045445"
+      ]
+    }
+  ],
+  "response_sha256": "5d8fc255e642514b8fc3bc1a93dd73849dc403f3c591d5bbe454ae81424c7b31",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

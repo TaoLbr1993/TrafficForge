@@ -1,0 +1,35 @@
+{
+  "id": "city-19-site-02",
+  "query": "Kunsthaus Zürich, Zurich, Switzerland",
+  "city": "Zurich",
+  "country": "Switzerland",
+  "retrieved_utc": "2026-11-15T11:28:27.436967+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Kunsthaus+Z%C3%BCrich%2C+Zurich%2C+Switzerland&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 72172474,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3768127,
+      "lat": "47.3702241",
+      "lon": "8.5479797",
+      "category": "tourism",
+      "type": "museum",
+      "place_rank": 30,
+      "importance": 0.5114776063379526,
+      "addresstype": "tourism",
+      "name": "Kunsthaus",
+      "display_name": "Kunsthaus, 1, Heimplatz, Hochschulen, Altstadt, Zurich, District Zurich, Zurich, 8001, Switzerland",
+      "boundingbox": [
+        "47.3695651",
+        "47.3708962",
+        "8.5473425",
+        "8.5487069"
+      ]
+    }
+  ],
+  "response_sha256": "6001994fb6d879e90dcbb10627339467758f083d76097ee27a3f73d88999e013",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

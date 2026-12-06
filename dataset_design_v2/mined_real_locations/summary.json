@@ -1,0 +1,50 @@
+[
+  {
+    "source": "dev-place-04",
+    "place": "Amsterdam, Netherlands",
+    "named_way_count": 3677,
+    "intersection_candidates": 738,
+    "circle_covered": 391,
+    "rectangle_covered": 738
+  },
+  {
+    "source": "test-place-05",
+    "place": "Vienna, Austria",
+    "named_way_count": 7103,
+    "intersection_candidates": 2399,
+    "circle_covered": 1683,
+    "rectangle_covered": 2399
+  },
+  {
+    "source": "train-place-00",
+    "place": "Berlin, Germany",
+    "named_way_count": 1340,
+    "intersection_candidates": 71,
+    "circle_covered": 0,
+    "rectangle_covered": 71
+  },
+  {
+    "source": "train-place-01",
+    "place": "Paris, France",
+    "named_way_count": 3065,
+    "intersection_candidates": 992,
+    "circle_covered": 332,
+    "rectangle_covered": 992
+  },
+  {
+    "source": "train-place-02",
+    "place": "New York, New York, USA",
+    "named_way_count": 4199,
+    "intersection_candidates": 1207,
+    "circle_covered": 860,
+    "rectangle_covered": 1207
+  },
+  {
+    "source": "train-place-03",
+    "place": "Tokyo, Japan",
+    "named_way_count": 602,
+    "intersection_candidates": 76,
+    "circle_covered": 0,
+    "rectangle_covered": 76
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "id": "city-17-site-00",
+  "query": "Taipei 101, Taipei, Taiwan",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "retrieved_utc": "2026-11-15T11:28:10.292553+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Taipei+101%2C+Taipei%2C+Taiwan&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 229825013,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1159328965,
+      "lat": "25.0338352",
+      "lon": "121.5644995",
+      "category": "tourism",
+      "type": "attraction",
+      "place_rank": 30,
+      "importance": 0.5453714025007607,
+      "addresstype": "tourism",
+      "name": "Taipei 101",
+      "display_name": "Taipei 101, 7, Section 5, Xinyi Road, Xicun Village, Xinyi District, Xinyi Shopping District, Taipei, 11049, Taiwan",
+      "boundingbox": [
+        "25.0332803",
+        "25.0346102",
+        "121.5638583",
+        "121.5652356"
+      ]
+    }
+  ],
+  "response_sha256": "9aaaf473b68eee695e601244b771599fb4dcb04e8894735388ae6c44d17f23cc",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

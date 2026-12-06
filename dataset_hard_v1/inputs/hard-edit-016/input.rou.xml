@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes><route id="r0" edges="1081642533 113964917#0 113964917#1" /><route id="r1" edges="755965674 418303520" /><flow id="f0" route="r0" begin="0" end="3600" vehsPerHour="680" /><flow id="f1" route="r1" begin="0" end="3600" vehsPerHour="140" /></routes>

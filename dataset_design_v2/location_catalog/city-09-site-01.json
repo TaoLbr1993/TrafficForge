@@ -1,0 +1,35 @@
+{
+  "id": "city-09-site-01",
+  "query": "Trevi Fountain, Rome, Italy",
+  "city": "Rome",
+  "country": "Italy",
+  "retrieved_utc": "2026-11-15T11:27:21.025377+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Trevi+Fountain%2C+Rome%2C+Italy&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 80802710,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 13448560,
+      "lat": "41.9009778",
+      "lon": "12.4832848",
+      "category": "amenity",
+      "type": "fountain",
+      "place_rank": 30,
+      "importance": 0.5128187562941472,
+      "addresstype": "amenity",
+      "name": "Trevi Fountain",
+      "display_name": "Trevi Fountain, Piazza di Trevi, Trevi, Municipio Roma I, Rome, Roma Capitale, Lazio, 00187, Italy",
+      "boundingbox": [
+        "41.9007919",
+        "41.9011377",
+        "12.4829971",
+        "12.4835664"
+      ]
+    }
+  ],
+  "response_sha256": "4003e8639c634be133ff1d8c51dde77df36968de60d5adda97b51091c09c95f2",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

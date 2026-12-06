@@ -1,3 +1,11 @@
 * text=auto eol=lf
 # Preserve original Overpass response bytes and its recorded SHA-256 across platforms.
 data/artifacts/**/source.osm.xml -text
+
+# Preserve the original bytes covered by published dataset manifests.
+data_1_3km/*.jsonl -text whitespace=cr-at-eol
+data_300_v1/*.jsonl -text whitespace=cr-at-eol
+model_io_*_v1/**/*.jsonl -text whitespace=cr-at-eol
+model_io_*_v1/public/output.schema.json -text whitespace=cr-at-eol
+dataset_hard_v1/*.jsonl -text whitespace=cr-at-eol
+dataset_train_hard_v1/train.jsonl -text

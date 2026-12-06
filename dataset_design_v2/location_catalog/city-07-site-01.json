@@ -1,0 +1,119 @@
+{
+  "id": "city-07-site-01",
+  "query": "Wien Hauptbahnhof, Vienna, Austria",
+  "city": "Vienna",
+  "country": "Austria",
+  "retrieved_utc": "2026-11-15T11:27:08.580250+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Wien+Hauptbahnhof%2C+Vienna%2C+Austria&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 186560733,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1839787470,
+      "lat": "48.1849883",
+      "lon": "16.3779391",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.4704258221707363,
+      "addresstype": "railway",
+      "name": "Vienna Central Station",
+      "display_name": "Vienna Central Station, 1, Am Hauptbahnhof, Quartier Belvedere, Katastralgemeinde Favoriten, Favoriten, Vienna, 1100, Austria",
+      "boundingbox": [
+        "48.1799883",
+        "48.1899883",
+        "16.3729391",
+        "16.3829391"
+      ]
+    },
+    {
+      "place_id": 186183836,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3124681423,
+      "lat": "48.1859936",
+      "lon": "16.3751198",
+      "category": "railway",
+      "type": "halt",
+      "place_rank": 30,
+      "importance": 0.3095991533582804,
+      "addresstype": "railway",
+      "name": "Wien Hauptbahnhof",
+      "display_name": "Wien Hauptbahnhof, Südtiroler Platz, Quartier Belvedere, Katastralgemeinde Favoriten, Favoriten, Vienna, 1100, Austria",
+      "boundingbox": [
+        "48.1859436",
+        "48.1860436",
+        "16.3750698",
+        "16.3751698"
+      ]
+    },
+    {
+      "place_id": 186177040,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 5578432,
+      "lat": "48.1846464",
+      "lon": "16.3786492",
+      "category": "railway",
+      "type": "platform",
+      "place_rank": 30,
+      "importance": 8.694209201185653e-05,
+      "addresstype": "railway",
+      "name": "Wien Hauptbahnhof",
+      "display_name": "Wien Hauptbahnhof, Karl-Popper-Straße, Quartier Belvedere, Katastralgemeinde Favoriten, Favoriten, Vienna, 1100, Austria",
+      "boundingbox": [
+        "48.1841649",
+        "48.1850713",
+        "16.3752173",
+        "16.3812818"
+      ]
+    },
+    {
+      "place_id": 189407491,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 122871717,
+      "lat": "48.1849459",
+      "lon": "16.3712185",
+      "category": "highway",
+      "type": "platform",
+      "place_rank": 30,
+      "importance": 8.694209201185653e-05,
+      "addresstype": "highway",
+      "name": "Wien Hauptbahnhof",
+      "display_name": "Wien Hauptbahnhof, Wiedner Gürtel, Schaumburgergrund, Wieden, Vienna, 1040, Austria",
+      "boundingbox": [
+        "48.1849098",
+        "48.1849820",
+        "16.3711291",
+        "16.3713079"
+      ]
+    },
+    {
+      "place_id": 189406909,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1918483229,
+      "lat": "48.1859984",
+      "lon": "16.3750723",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 8.694209201185653e-05,
+      "addresstype": "railway",
+      "name": "Wien Hauptbahnhof",
+      "display_name": "Wien Hauptbahnhof, Südtiroler Platz, Quartier Belvedere, Katastralgemeinde Favoriten, Favoriten, Vienna, 1100, Austria",
+      "boundingbox": [
+        "48.1859484",
+        "48.1860484",
+        "16.3750223",
+        "16.3751223"
+      ]
+    }
+  ],
+  "response_sha256": "f1177ed876dcbc7b22c0a93a548e54d6e2481cb25290c5f2da96eb2e150e086d",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

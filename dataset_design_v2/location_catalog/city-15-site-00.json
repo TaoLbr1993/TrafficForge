@@ -1,0 +1,119 @@
+{
+  "id": "city-15-site-00",
+  "query": "Seoul Station, Seoul, South Korea",
+  "city": "Seoul",
+  "country": "South Korea",
+  "retrieved_utc": "2026-11-15T11:27:57.825984+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Seoul+Station%2C+Seoul%2C+South+Korea&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 223664652,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 8574527311,
+      "lat": "37.5554175",
+      "lon": "126.9725862",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.5394595907898287,
+      "addresstype": "railway",
+      "name": "Seoul Station",
+      "display_name": "Seoul Station, Sejong-daero, Bongnae-dong 2-ga, Hoehyeon-dong, Jung-gu, Seoul, 04509, South Korea",
+      "boundingbox": [
+        "37.5504175",
+        "37.5604175",
+        "126.9675862",
+        "126.9775862"
+      ]
+    },
+    {
+      "place_id": 223413376,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6036160343,
+      "lat": "37.5528527",
+      "lon": "126.9725721",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.5394595907898287,
+      "addresstype": "railway",
+      "name": "Seoul Station",
+      "display_name": "Seoul Station, 지하392, Hangang-daero, Dongja-dong, Namyeong-dong, Yongsan-gu, Seoul, 04323, South Korea",
+      "boundingbox": [
+        "37.5478527",
+        "37.5578527",
+        "126.9675721",
+        "126.9775721"
+      ]
+    },
+    {
+      "place_id": 223503804,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7368810705,
+      "lat": "37.5538871",
+      "lon": "126.9698806",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.5394595907898287,
+      "addresstype": "railway",
+      "name": "Seoul Station",
+      "display_name": "Seoul Station, 378, Cheongpa-ro, Seogye-dong, Namyeong-dong, Yongsan-gu, Seoul, 04301, South Korea",
+      "boundingbox": [
+        "37.5488871",
+        "37.5588871",
+        "126.9648806",
+        "126.9748806"
+      ]
+    },
+    {
+      "place_id": 223613129,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 8414031491,
+      "lat": "37.5548238",
+      "lon": "126.9722165",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 0.5394595907898287,
+      "addresstype": "railway",
+      "name": "Seoul Station",
+      "display_name": "Seoul Station, 지하2, Sejong-daero, Bongnae-dong 2-ga, Hoehyeon-dong, Jung-gu, Seoul, 04527, South Korea",
+      "boundingbox": [
+        "37.5547738",
+        "37.5548738",
+        "126.9721665",
+        "126.9722665"
+      ]
+    },
+    {
+      "place_id": 223749108,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 8829280690,
+      "lat": "37.5560719",
+      "lon": "126.9723599",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.5394595907898287,
+      "addresstype": "railway",
+      "name": "Seoul Station",
+      "display_name": "Seoul Station, 지하2, Sejong-daero, Bongnae-dong 2-ga, Hoehyeon-dong, Jung-gu, Seoul, 04527, South Korea",
+      "boundingbox": [
+        "37.5510719",
+        "37.5610719",
+        "126.9673599",
+        "126.9773599"
+      ]
+    }
+  ],
+  "response_sha256": "fa5d4d5f3c75bcbbe001e04fe26a2a125f167045cbadbca68a02a3296b28751e",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

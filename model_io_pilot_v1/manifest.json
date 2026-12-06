@@ -1,0 +1,21 @@
+{
+  "version": "model-io-pilot-v1",
+  "source_dataset": "data_1_3km/test.jsonl",
+  "source_sha256": "a26506371914eded5391958defd8c559cd5e07b06f3dca7a449fd93e25fbb712",
+  "cases": 10,
+  "counts": {
+    "synthetic": 4,
+    "real_map": 2,
+    "edit": 4
+  },
+  "public_sha256": "a8687d106dbd4ea6b6431e0b4c28a7f87c97ebd3fd467305054f91ffcf0ec825",
+  "private_sha256": "4ba416c6ed08ec4e7f292e66bc875580cf1e63e0cff0b88e83ce0f2d301835c1",
+  "model_input_excludes": [
+    "expected",
+    "reference_net",
+    "osm_snapshot",
+    "patch",
+    "target_json"
+  ],
+  "note": "Derived held-out split; already exposed in earlier baseline experiments, not fresh blind test."
+}

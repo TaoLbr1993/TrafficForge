@@ -1,0 +1,127 @@
+{
+  "rows": 6000,
+  "tasks": {
+    "synthetic": 2000,
+    "edit": 2000,
+    "real_map": 2000
+  },
+  "subtypes": {
+    "synthetic": {
+      "merge": 200,
+      "grid_combination": 200,
+      "diverge": 200,
+      "five_way": 200,
+      "roundabout": 200,
+      "cross": 200,
+      "y_junction": 200,
+      "t_junction": 200,
+      "multi_junction": 200,
+      "six_way": 200
+    },
+    "edit": {
+      "shortcut": 400,
+      "timed_transfer": 400,
+      "capacity": 400,
+      "closure": 400,
+      "turn_control": 400
+    },
+    "real_map": {
+      "midpoint": 400,
+      "minimax": 800,
+      "backup": 600,
+      "direction": 200
+    }
+  },
+  "cities": {
+    "edit": {
+      "Andorra la Vella": 400,
+      "Encamp": 400,
+      "Luxembourg": 400,
+      "Mersch": 400,
+      "Ettelbruck": 400
+    },
+    "real_map": {
+      "Mersch": 400,
+      "Encamp": 400,
+      "Andorra la Vella": 400,
+      "Ettelbruck": 400,
+      "Luxembourg": 400
+    }
+  },
+  "unique_public_messages": 6000,
+  "distinct_instructions_without_input": 4877,
+  "unique_real_centers": 1541,
+  "maximum_queries_at_one_center": 6,
+  "distinct_candidate_nodes": 2537,
+  "shapes": {
+    "circle": 1000,
+    "rectangle": 1000
+  },
+  "sizes_m": [
+    1000,
+    1050,
+    1100,
+    1150,
+    1200,
+    1250,
+    1300,
+    1350,
+    1400,
+    1450,
+    1500,
+    1550,
+    1600,
+    1650,
+    1700,
+    1750,
+    1800,
+    1850,
+    1900,
+    1950,
+    2000,
+    2050,
+    2100,
+    2150,
+    2200,
+    2250,
+    2300,
+    2350,
+    2400,
+    2450,
+    2500,
+    2550,
+    2600,
+    2650,
+    2700,
+    2750,
+    2800,
+    2850,
+    2900,
+    2950,
+    3000
+  ],
+  "with_requested_traffic": {
+    "synthetic": 1200,
+    "real_map": 1200
+  },
+  "unique_edit_patch_edge_sets": 1819,
+  "distinct_synthetic_geometries_ignoring_edge_names": 2000,
+  "test_rows": 300,
+  "shared_synthetic_configurations_with_test": 0,
+  "shared_ids": 0,
+  "shared_instructions_with_test": 0,
+  "shared_center_osm_ids": 0,
+  "train_candidate_ids_in_test_gazetteers": 0,
+  "shared_edit_edge_ids_with_test": 0,
+  "sumo_network_and_route_loading": {
+    "synthetic": 2000,
+    "real_map": 2000,
+    "edit": 2000
+  },
+  "sumo_version": "Eclipse SUMO sumo 1.28.0",
+  "sha256": {
+    "train.jsonl": "158bca5f8582e819abe4d0a538cbf3e2a9e4b252b3a70b8c1f86d612b5c1adbf",
+    "edit_inputs.zip": "aef4786d1d27a5196635078510562be676194fd2125360c45ad045c9c130777d",
+    "public.jsonl": "9bca0dac32e5281bc7a9760f9270a3c728bc394d7dfaefc34acf7747e1be5605"
+  }
+}

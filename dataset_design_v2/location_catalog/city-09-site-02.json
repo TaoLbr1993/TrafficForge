@@ -1,0 +1,119 @@
+{
+  "id": "city-09-site-02",
+  "query": "Roma Termini, Rome, Italy",
+  "city": "Rome",
+  "country": "Italy",
+  "retrieved_utc": "2026-11-15T11:27:23.421309+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Roma+Termini%2C+Rome%2C+Italy&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 81187777,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 23276946,
+      "lat": "41.9011950",
+      "lon": "12.5016713",
+      "category": "building",
+      "type": "train_station",
+      "place_rank": 30,
+      "importance": 0.4958935680898877,
+      "addresstype": "building",
+      "name": "Roma Termini",
+      "display_name": "Roma Termini, Piazza dei Cinquecento, Esquilino, Municipio Roma I, Rome, Roma Capitale, Lazio, 00185, Italy",
+      "boundingbox": [
+        "41.9002663",
+        "41.9020942",
+        "12.5007241",
+        "12.5027228"
+      ]
+    },
+    {
+      "place_id": 80616771,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 251904108,
+      "lat": "41.9005815",
+      "lon": "12.5025272",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.4958935680898877,
+      "addresstype": "railway",
+      "name": "Rome",
+      "display_name": "Rome, Galleria Termini, Esquilino, Municipio Roma I, Rome, Roma Capitale, Lazio, 00185, Italy",
+      "boundingbox": [
+        "41.8955815",
+        "41.9055815",
+        "12.4975272",
+        "12.5075272"
+      ]
+    },
+    {
+      "place_id": 80507250,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 8987989070,
+      "lat": "41.9001581",
+      "lon": "12.5022146",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 8.896238651097914e-05,
+      "addresstype": "railway",
+      "name": "Roma Termini",
+      "display_name": "Roma Termini, Via Giovanni Giolitti, Esquilino, Municipio Roma I, Rome, Roma Capitale, Lazio, 00185, Italy",
+      "boundingbox": [
+        "41.9001081",
+        "41.9002081",
+        "12.5021646",
+        "12.5022646"
+      ]
+    },
+    {
+      "place_id": 82092304,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 8987989085,
+      "lat": "41.9010344",
+      "lon": "12.5031424",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 8.896238651097914e-05,
+      "addresstype": "railway",
+      "name": "Roma Termini",
+      "display_name": "Roma Termini, 1, Esquilino, Municipio Roma I, Rome, Roma Capitale, Lazio, 00185, Italy",
+      "boundingbox": [
+        "41.9009844",
+        "41.9010844",
+        "12.5030924",
+        "12.5031924"
+      ]
+    },
+    {
+      "place_id": 82094020,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13278053200,
+      "lat": "41.8978633",
+      "lon": "12.5056272",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 8.896238651097914e-05,
+      "addresstype": "railway",
+      "name": "Roma Termini",
+      "display_name": "Roma Termini, Sottopasso Turbigo, Esquilino, Municipio Roma I, Rome, Roma Capitale, Lazio, 00185, Italy",
+      "boundingbox": [
+        "41.8978133",
+        "41.8979133",
+        "12.5055772",
+        "12.5056772"
+      ]
+    }
+  ],
+  "response_sha256": "e2437a0b49a7e183851516ef870189790cfd3f8f7bcf51265b4d3ec0498f581f",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

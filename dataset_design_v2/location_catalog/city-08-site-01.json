@@ -1,0 +1,98 @@
+{
+  "id": "city-08-site-01",
+  "query": "Plaça de Catalunya, Barcelona, Spain",
+  "city": "Barcelona",
+  "country": "Spain",
+  "retrieved_utc": "2026-11-15T11:27:15.319317+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Pla%C3%A7a+de+Catalunya%2C+Barcelona%2C+Spain&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 84164227,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 8380812,
+      "lat": "41.3878166",
+      "lon": "2.1696655",
+      "category": "highway",
+      "type": "secondary",
+      "place_rank": 26,
+      "importance": 0.4678393325290842,
+      "addresstype": "secondary",
+      "name": "Plaça de Catalunya",
+      "display_name": "Plaça de Catalunya, la Dreta de l'Eixample, l'Eixample, Barcelona, Barcelonès, Barcelona, Catalonia, 08007, Spain",
+      "boundingbox": [
+        "41.3877085",
+        "41.3879226",
+        "2.1693814",
+        "2.1699505"
+      ]
+    },
+    {
+      "place_id": 83742472,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 295263591,
+      "lat": "41.3877378",
+      "lon": "2.1704589",
+      "category": "highway",
+      "type": "secondary",
+      "place_rank": 26,
+      "importance": 0.4678393325290842,
+      "addresstype": "secondary",
+      "name": "Plaça de Catalunya",
+      "display_name": "Plaça de Catalunya, la Dreta de l'Eixample, l'Eixample, Barcelona, Barcelonès, Barcelona, Catalonia, 08010, Spain",
+      "boundingbox": [
+        "41.3876332",
+        "41.3878424",
+        "2.1703372",
+        "2.1705807"
+      ]
+    },
+    {
+      "place_id": 83862291,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1106220054,
+      "lat": "41.3871534",
+      "lon": "2.1709496",
+      "category": "highway",
+      "type": "service",
+      "place_rank": 27,
+      "importance": 0.4678393325290842,
+      "addresstype": "road",
+      "name": "Plaça de Catalunya",
+      "display_name": "Plaça de Catalunya, la Dreta de l'Eixample, l'Eixample, Barcelona, Barcelonès, Barcelona, Catalonia, 08010, Spain",
+      "boundingbox": [
+        "41.3870788",
+        "41.3872280",
+        "2.1708566",
+        "2.1710426"
+      ]
+    },
+    {
+      "place_id": 83423253,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 914791432,
+      "lat": "41.3861504",
+      "lon": "2.1697815",
+      "category": "highway",
+      "type": "secondary",
+      "place_rank": 26,
+      "importance": 0.4678393325290842,
+      "addresstype": "secondary",
+      "name": "Plaça de Catalunya",
+      "display_name": "Plaça de Catalunya, la Dreta de l'Eixample, l'Eixample, Barcelona, Barcelonès, Barcelona, Catalonia, 08001, Spain",
+      "boundingbox": [
+        "41.3861336",
+        "41.3861671",
+        "2.1697669",
+        "2.1697962"
+      ]
+    }
+  ],
+  "response_sha256": "72eac93e6a69068147afdb80eaf06b370316e3cdde5360d6608cfd988743f415",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

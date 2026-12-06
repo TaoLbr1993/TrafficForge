@@ -1,0 +1,56 @@
+{
+  "id": "city-09-site-00",
+  "query": "Colosseum, Rome, Italy",
+  "city": "Rome",
+  "country": "Italy",
+  "retrieved_utc": "2026-11-15T11:27:19.144623+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Colosseum%2C+Rome%2C+Italy&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 80450023,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 215801333,
+      "lat": "41.8909421",
+      "lon": "12.4919030",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.5846893264327375,
+      "addresstype": "pedestrian",
+      "name": "Colosseum",
+      "display_name": "Colosseum, Celio, Municipio Roma I, Rome, Roma Capitale, Lazio, 00184, Italy",
+      "boundingbox": [
+        "41.8894087",
+        "41.8909705",
+        "12.4910938",
+        "12.4937409"
+      ]
+    },
+    {
+      "place_id": 427639109,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 1834818,
+      "lat": "41.8902572",
+      "lon": "12.4923841",
+      "category": "tourism",
+      "type": "attraction",
+      "place_rank": 30,
+      "importance": 0.5846893264327375,
+      "addresstype": "tourism",
+      "name": "Colosseum",
+      "display_name": "Colosseum, Piazza del Colosseo, Celio, Municipio Roma I, Rome, Roma Capitale, Lazio, 00184, Italy",
+      "boundingbox": [
+        "41.8896078",
+        "41.8909127",
+        "12.4913001",
+        "12.4934472"
+      ]
+    }
+  ],
+  "response_sha256": "75e37caad40c897949f6f7ea4f44979382df9bfc37f82af893a90e6eec72e790",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "city-01-site-01",
+  "query": "Arc de Triomphe, Paris, France",
+  "city": "Paris",
+  "country": "France",
+  "retrieved_utc": "2026-11-15T11:26:28.056351+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Arc+de+Triomphe%2C+Paris%2C+France&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 97566993,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 226413508,
+      "lat": "48.8737791",
+      "lon": "2.2950372",
+      "category": "building",
+      "type": "triumphal_arch",
+      "place_rank": 30,
+      "importance": 0.579484195672536,
+      "addresstype": "building",
+      "name": "Arc de Triomphe",
+      "display_name": "Arc de Triomphe, Charles de Gaulle Square, Quartier du Faubourg-du-Roule, 8th Arrondissement of Paris, Paris, Ile-de-France, Metropolitan France, 75008, France",
+      "boundingbox": [
+        "48.8735201",
+        "48.8740363",
+        "2.2947196",
+        "2.2953512"
+      ]
+    }
+  ],
+  "response_sha256": "e6cf23ef9708e27c82b4973dc053cdf42a64736e79c5b41507b013c84256b4fd",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "city-06-site-02",
+  "query": "Dam Square, Amsterdam, Netherlands",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "retrieved_utc": "2026-11-15T11:27:03.339777+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Dam+Square%2C+Amsterdam%2C+Netherlands&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 157089141,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 94756489,
+      "lat": "52.3731162",
+      "lon": "4.8923511",
+      "category": "place",
+      "type": "square",
+      "place_rank": 25,
+      "importance": 0.4709212143524359,
+      "addresstype": "square",
+      "name": "Dam Square",
+      "display_name": "Dam Square, Centrum, Amsterdam, North Holland, Netherlands",
+      "boundingbox": [
+        "52.3724013",
+        "52.3738438",
+        "4.8907250",
+        "4.8944937"
+      ]
+    }
+  ],
+  "response_sha256": "5187316aefdd367e22a2024281ed910f3574b80d39b148c5fc214040dec83e42",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

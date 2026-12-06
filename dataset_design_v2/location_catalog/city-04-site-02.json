@@ -1,0 +1,35 @@
+{
+  "id": "city-04-site-02",
+  "query": "Tokyo Tower, Tokyo, Japan",
+  "city": "Tokyo",
+  "country": "Japan",
+  "retrieved_utc": "2026-11-15T11:26:50.628519+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Tokyo+Tower%2C+Tokyo%2C+Japan&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 265526562,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 4247312,
+      "lat": "35.6584491",
+      "lon": "139.7455360",
+      "category": "man_made",
+      "type": "tower",
+      "place_rank": 30,
+      "importance": 0.5412881471858949,
+      "addresstype": "man_made",
+      "name": "Tokyo Tower",
+      "display_name": "Tokyo Tower, Tokyo Tower Street, Shibakōen 4, Parc de Shiba, Minato, Tokyo, 106-0041, Japan",
+      "boundingbox": [
+        "35.6581782",
+        "35.6589495",
+        "139.7449463",
+        "139.7459337"
+      ]
+    }
+  ],
+  "response_sha256": "cbc9eed9bba009736c6a5406b55183df76ecd6f771b08d4da66f10efc11da78e",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

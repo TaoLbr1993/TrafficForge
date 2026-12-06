@@ -1,0 +1,35 @@
+{
+  "id": "city-14-site-01",
+  "query": "Federation Square, Melbourne, Australia",
+  "city": "Melbourne",
+  "country": "Australia",
+  "retrieved_utc": "2026-11-15T11:27:53.925536+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Federation+Square%2C+Melbourne%2C+Australia&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 22210942,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1098427843,
+      "lat": "-37.8177396",
+      "lon": "144.9691559",
+      "category": "place",
+      "type": "square",
+      "place_rank": 25,
+      "importance": 0.40540706245566294,
+      "addresstype": "square",
+      "name": "Federation Square",
+      "display_name": "Federation Square, Melbourne, Victoria, Australia",
+      "boundingbox": [
+        "-37.8187282",
+        "-37.8168029",
+        "144.9676713",
+        "144.9709395"
+      ]
+    }
+  ],
+  "response_sha256": "c1d49b487ea0d6b6dccd8f1c681007ccc9ac2bd3795494dab7477b4a30471c4d",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "city-07-site-00",
+  "query": "Stephansplatz, Vienna, Austria",
+  "city": "Vienna",
+  "country": "Austria",
+  "retrieved_utc": "2026-11-15T11:27:05.317760+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Stephansplatz%2C+Vienna%2C+Austria&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 186921681,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3500528328,
+      "lat": "48.2080838",
+      "lon": "16.3715166",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.39635455236634,
+      "addresstype": "railway",
+      "name": "Stephansplatz",
+      "display_name": "Stephansplatz, Stock-im-Eisen-Platz, Kärntner Viertel, Katastralgemeinde Innere Stadt, Innere Stadt, Vienna, 1010, Austria",
+      "boundingbox": [
+        "48.2030838",
+        "48.2130838",
+        "16.3665166",
+        "16.3765166"
+      ]
+    },
+    {
+      "place_id": 186944987,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4560869722,
+      "lat": "48.2084639",
+      "lon": "16.3720438",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.39635455236634,
+      "addresstype": "railway",
+      "name": "Stephansplatz",
+      "display_name": "Stephansplatz, Stubenviertel, Katastralgemeinde Innere Stadt, Innere Stadt, Vienna, 1010, Austria",
+      "boundingbox": [
+        "48.2034639",
+        "48.2134639",
+        "16.3670438",
+        "16.3770438"
+      ]
+    },
+    {
+      "place_id": 187811912,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 152813,
+      "lat": "48.2085828",
+      "lon": "16.3739210",
+      "category": "place",
+      "type": "square",
+      "place_rank": 25,
+      "importance": 0.35293318613167857,
+      "addresstype": "square",
+      "name": "Stephansplatz",
+      "display_name": "Stephansplatz, Stubenviertel, Katastralgemeinde Innere Stadt, Innere Stadt, Vienna, Austria",
+      "boundingbox": [
+        "48.2079339",
+        "48.2092268",
+        "16.3716293",
+        "16.3743371"
+      ]
+    },
+    {
+      "place_id": 187167046,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 311792000,
+      "lat": "48.2080420",
+      "lon": "16.3732601",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.35293318613167857,
+      "addresstype": "pedestrian",
+      "name": "Stephansplatz",
+      "display_name": "Stephansplatz, Stubenviertel, Katastralgemeinde Innere Stadt, Innere Stadt, Vienna, 1010, Austria",
+      "boundingbox": [
+        "48.2080394",
+        "48.2087330",
+        "16.3718138",
+        "16.3740272"
+      ]
+    }
+  ],
+  "response_sha256": "8d8775e105132a49ed6c895d6f15098040b8e1aaa03e5d599c2ae3b15786d713",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

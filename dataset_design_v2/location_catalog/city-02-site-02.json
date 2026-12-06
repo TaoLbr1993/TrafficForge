@@ -1,0 +1,77 @@
+{
+  "id": "city-02-site-02",
+  "query": "King's Cross Station, London, United Kingdom",
+  "city": "London",
+  "country": "United Kingdom",
+  "retrieved_utc": "2026-11-15T11:26:36.406457+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=King%27s+Cross+Station%2C+London%2C+United+Kingdom&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 277274666,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 317316873,
+      "lat": "51.5304561",
+      "lon": "-0.1232594",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 9.307927061870783e-05,
+      "addresstype": "highway",
+      "name": "King's Cross Station",
+      "display_name": "King's Cross Station, Euston Road, King's Cross, London Borough of Camden, Greater London, England, N1C 4DE, United Kingdom",
+      "boundingbox": [
+        "51.5304061",
+        "51.5305061",
+        "-0.1233094",
+        "-0.1232094"
+      ]
+    },
+    {
+      "place_id": 280534664,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 469760948,
+      "lat": "51.5304907",
+      "lon": "-0.1216553",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 9.307927061870783e-05,
+      "addresstype": "highway",
+      "name": "King's Cross Station",
+      "display_name": "King's Cross Station, Gray's Inn Road, King's Cross, London Borough of Camden, Greater London, England, WC1X 8PX, United Kingdom",
+      "boundingbox": [
+        "51.5304407",
+        "51.5305407",
+        "-0.1217053",
+        "-0.1216053"
+      ]
+    },
+    {
+      "place_id": 280493020,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4565754130,
+      "lat": "51.5318780",
+      "lon": "-0.1225374",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 9.307927061870783e-05,
+      "addresstype": "highway",
+      "name": "King's Cross Station",
+      "display_name": "King's Cross Station, York Way, Barnsbury, London Borough of Islington, Greater London, England, N1 9AB, United Kingdom",
+      "boundingbox": [
+        "51.5318280",
+        "51.5319280",
+        "-0.1225874",
+        "-0.1224874"
+      ]
+    }
+  ],
+  "response_sha256": "959e4e2c384c8cc233ae0af19c02ac21edf1d8d5393960dc56d3c0b1a4d8d5a3",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

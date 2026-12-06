@@ -1,0 +1,28 @@
+{
+  "release": "dataset_hard_v1",
+  "counts": {
+    "synthetic": 100,
+    "real_map": 100,
+    "edit": 100
+  },
+  "real_categories": {
+    "minimax": 40,
+    "backup": 30,
+    "midpoint": 20,
+    "direction": 10
+  },
+  "real_facility_or_crossing_nodes": 100,
+  "real_with_two_demand_windows": 60,
+  "minimum_margin_m": 17.92,
+  "unique_edit_patches": 100,
+  "edit_categories": {
+    "shortcut": 20,
+    "closure": 20,
+    "capacity": 20,
+    "turn_control": 20,
+    "timed_transfer": 20
+  },
+  "sumo": "Eclipse SUMO sumo 1.28.0",
+  "public_sha256": "9bca0dac32e5281bc7a9760f9270a3c728bc394d7dfaefc34acf7747e1be5605",
+  "references_sha256": "20a3ee276652ef8ed7684af41b9b09d0c37da02f8870949bf6abd3bedb2b91dc"
+}

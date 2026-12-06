@@ -1,0 +1,35 @@
+{
+  "id": "city-01-site-00",
+  "query": "Eiffel Tower, Paris, France",
+  "city": "Paris",
+  "country": "France",
+  "retrieved_utc": "2026-11-15T11:26:25.043450+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Eiffel+Tower%2C+Paris%2C+France&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 97665530,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 5013364,
+      "lat": "48.8582599",
+      "lon": "2.2945006",
+      "category": "man_made",
+      "type": "tower",
+      "place_rank": 30,
+      "importance": 0.6205937724353116,
+      "addresstype": "man_made",
+      "name": "Eiffel Tower",
+      "display_name": "Eiffel Tower, 5, Avenue Anatole France, Quartier du Gros-Caillou, 7th Arrondissement, Paris, Ile-de-France, Metropolitan France, 75007, France",
+      "boundingbox": [
+        "48.8574753",
+        "48.8590453",
+        "2.2933119",
+        "2.2956897"
+      ]
+    }
+  ],
+  "response_sha256": "c6a75982ee62bba9adb79e909e0260aa1bd81cf832135a36d1a4124670494ea3",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

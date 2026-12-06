@@ -1,0 +1,765 @@
+{"place": "'s-Gravelandse Veer × Groenburgwal", "lat": 52.3677569, "lon": 4.8970958, "osm_node": "46367842"}
+{"place": "'s-Gravelandse Veer × Kloveniersburgwal", "lat": 52.3677125, "lon": 4.8960227, "osm_node": "46367895"}
+{"place": "'s-Gravenhekje × Rapenburg", "lat": 52.37205, "lon": 4.9072015, "osm_node": "46388346"}
+{"place": "Achtergracht × Maarten Jansz. Kosterstraat", "lat": 52.3610775, "lon": 4.901161, "osm_node": "46340207"}
+{"place": "Adelaarsweg × Reigerweg", "lat": 52.3848256, "lon": 4.9124544, "osm_node": "46448352"}
+{"place": "Akoleienstraat × Bloemstraat", "lat": 52.3733989, "lon": 4.8780385, "osm_node": "46394761"}
+{"place": "Akoleienstraat × Rozengracht", "lat": 52.3728356, "lon": 4.8784239, "osm_node": "2020569012"}
+{"place": "Akoleienstraat × Tweede Rozendwarsstraat", "lat": 52.3728356, "lon": 4.8784239, "osm_node": "2020569012"}
+{"place": "Alberdingk Thijmstraat × Bosboom Toussaintstraat", "lat": 52.3653035, "lon": 4.8752266, "osm_node": "46357493"}
+{"place": "Alberdingk Thijmstraat × Derde Helmersstraat", "lat": 52.3648217, "lon": 4.8756232, "osm_node": "46355856"}
+{"place": "Alberdingk Thijmstraat × Eerste Helmersstraat", "lat": 52.363799, "lon": 4.876367, "osm_node": "46351658"}
+{"place": "Alberdingk Thijmstraat × Jacob van Lennepkade", "lat": 52.3657863, "lon": 4.8748413, "osm_node": "46359489"}
+{"place": "Alberdingk Thijmstraat × Tweede Helmersstraat", "lat": 52.3643047, "lon": 4.8759891, "osm_node": "46353629"}
+{"place": "Allard Piersonstraat × Da Costakade", "lat": 52.3702867, "lon": 4.8722102, "osm_node": "46380090"}
+{"place": "Allard Piersonstraat × Nassaukade", "lat": 52.3708327, "lon": 4.8745029, "osm_node": "46382948"}
+{"place": "Amaliastraat × Eerste Kostverlorenkade", "lat": 52.3795809, "lon": 4.8738106, "osm_node": "46424043"}
+{"place": "Amaliastraat × Frederik Hendrikplantsoen", "lat": 52.379284, "lon": 4.8750916, "osm_node": "46422772"}
+{"place": "Amstel × Amstelstraat", "lat": 52.3662233, "lon": 4.9003051, "osm_node": "7223353540"}
+{"place": "Amstel × Halvemaansbrug", "lat": 52.3670025, "lon": 4.8957664, "osm_node": "46364379"}
+{"place": "Amstel × Kerkstraat", "lat": 52.3634534, "lon": 4.9016807, "osm_node": "46350271"}
+{"place": "Amstel × Korte Amstelstraat", "lat": 52.3616685, "lon": 4.9040981, "osm_node": "46342858"}
+{"place": "Amstel × Maarten Jansz. Kosterstraat", "lat": 52.3607345, "lon": 4.9030486, "osm_node": "46338837"}
+{"place": "Amstel × Muntplein", "lat": 52.3672367, "lon": 4.8936697, "osm_node": "3177152084"}
+{"place": "Amstel × Nieuwe Kerkstraat", "lat": 52.3637115, "lon": 4.9030516, "osm_node": "46351322"}
+{"place": "Amstel × Utrechtsedwarsstraat", "lat": 52.3620838, "lon": 4.9023589, "osm_node": "366346196"}
+{"place": "Amstelstraat × Blauwbrug", "lat": 52.3662233, "lon": 4.9003051, "osm_node": "7223353540"}
+{"place": "Andreas Bonnstraat × Mauritskade", "lat": 52.3599868, "lon": 4.9109888, "osm_node": "46335169"}
+{"place": "Andreas Bonnstraat × Van Musschenbroekstraat", "lat": 52.3599868, "lon": 4.9109888, "osm_node": "46335169"}
+{"place": "Anjeliersstraat × Eerste Anjeliersdwarsstraat", "lat": 52.3778213, "lon": 4.8835989, "osm_node": "46415826"}
+{"place": "Anjeliersstraat × Eerste Tuindwarsstraat", "lat": 52.3778213, "lon": 4.8835989, "osm_node": "46415826"}
+{"place": "Anjeliersstraat × Lijnbaansgracht", "lat": 52.3767988, "lon": 4.8787577, "osm_node": "46410991"}
+{"place": "Anjeliersstraat × Prinsengracht", "lat": 52.3783533, "lon": 4.8861622, "osm_node": "1318851540"}
+{"place": "Anjeliersstraat × Tweede Anjeliersdwarsstraat", "lat": 52.3774201, "lon": 4.8816913, "osm_node": "46413961"}
+{"place": "Anjeliersstraat × Tweede Tuindwarsstraat", "lat": 52.3774201, "lon": 4.8816913, "osm_node": "46413961"}
+{"place": "Anne Frankstraat × Nieuwe Herengracht", "lat": 52.3692958, "lon": 4.9096563, "osm_node": "46374887"}
+{"place": "Anton Jolingbrug × Leliegracht", "lat": 52.3748977, "lon": 4.887755, "osm_node": "3176714954"}
+{"place": "Antonie Heinsiusstraat × Eerste Kostverlorenkade", "lat": 52.3801611, "lon": 4.874293, "osm_node": "305144927"}
+{"place": "Armeensebrug × Korte Keizersstraat", "lat": 52.3714694, "lon": 4.9023834, "osm_node": "46385484"}
+{"place": "Atlas Maiorbrug × Derde Leliedwarsstraat", "lat": 52.3744206, "lon": 4.8792247, "osm_node": "4492770453"}
+{"place": "Atlas Maiorbrug × Tweede Bloemdwarsstraat", "lat": 52.374311, "lon": 4.8792895, "osm_node": "4492770454"}
+{"place": "Badhuiskade × Docklandsweg", "lat": 52.3862168, "lon": 4.9066986, "osm_node": "9581807678"}
+{"place": "Badhuiskade × Overhoeksplein", "lat": 52.3838255, "lon": 4.9031652, "osm_node": "256980447"}
+{"place": "Bantammerbrug × Binnen Bantammerstraat", "lat": 52.3740733, "lon": 4.9015475, "osm_node": "46398069"}
+{"place": "Bantammerbrug × Geldersekade", "lat": 52.3740733, "lon": 4.9015475, "osm_node": "46398069"}
+{"place": "Bantammerbrug × Stormsteeg", "lat": 52.3742034, "lon": 4.9011778, "osm_node": "452388568"}
+{"place": "Bentinckstraat × Fannius Scholtenstraat", "lat": 52.3836064, "lon": 4.8738738, "osm_node": "46442946"}
+{"place": "Bentinckstraat × Groen van Prinstererstraat", "lat": 52.3833107, "lon": 4.8721773, "osm_node": "46441487"}
+{"place": "Bentinckstraat × Van Limburg Stirumplein", "lat": 52.3842196, "lon": 4.8749922, "osm_node": "46445564"}
+{"place": "Bercylaan × Overhoeksplein", "lat": 52.3844843, "lon": 4.9023363, "osm_node": "4175963799"}
+{"place": "Berenstraat × Keizersgracht", "lat": 52.3703696, "lon": 4.8843873, "osm_node": "46380482"}
+{"place": "Berenstraat × Marten Toonderbrug", "lat": 52.3703656, "lon": 4.884513, "osm_node": "451946439"}
+{"place": "Bet van Beerenbrug × Korte Niezel", "lat": 52.3745328, "lon": 4.9000716, "osm_node": "46400250"}
+{"place": "Bet van Beerenbrug × Korte Stormsteeg", "lat": 52.3744839, "lon": 4.9002447, "osm_node": "46399893"}
+{"place": "Beulingstraat × Herengracht", "lat": 52.367779, "lon": 4.8869657, "osm_node": "46368135"}
+{"place": "Beulingstraat × Singel", "lat": 52.3681871, "lon": 4.8880937, "osm_node": "46369860"}
+{"place": "Beursplein × Beursstraat", "lat": 52.3746261, "lon": 4.8961852, "osm_node": "46400248"}
+{"place": "Beursplein × Papenbrugsteeg", "lat": 52.373969, "lon": 4.895186, "osm_node": "46397669"}
+{"place": "Beursstraat × Oudebrugsteeg", "lat": 52.3753894, "lon": 4.8973204, "osm_node": "46404230"}
+{"place": "Bickersgracht × Hendrik Jonkerplein", "lat": 52.3838319, "lon": 4.8885558, "osm_node": "46443111"}
+{"place": "Bickersgracht × Kleine Bickersstraat", "lat": 52.3855366, "lon": 4.88882, "osm_node": "46451344"}
+{"place": "Bickersgracht × Minnemoersstraat", "lat": 52.3845848, "lon": 4.8886998, "osm_node": "46447283"}
+{"place": "Bilderdijkkade × Jacob van Lennepkade", "lat": 52.3652811, "lon": 4.8715678, "osm_node": "46357546"}
+{"place": "Bilderdijkpark × Bilderdijkstraat", "lat": 52.3715341, "lon": 4.8706103, "osm_node": "2296170442"}
+{"place": "Bilderdijkstraat × Kwakersplein", "lat": 52.3689241, "lon": 4.8708979, "osm_node": "2300133169"}
+{"place": "Binnen Bantammerstraat × Geldersekade", "lat": 52.3740733, "lon": 4.9015475, "osm_node": "46398069"}
+{"place": "Binnen Brouwersstraat × Brouwersgracht", "lat": 52.3797617, "lon": 4.8903052, "osm_node": "46424835"}
+{"place": "Binnen Brouwersstraat × Buiten Brouwersstraat", "lat": 52.3805322, "lon": 4.8910081, "osm_node": "46429065"}
+{"place": "Binnen Dommersstraat × Buiten Dommersstraat", "lat": 52.3833129, "lon": 4.886019, "osm_node": "46441726"}
+{"place": "Binnen Dommersstraat × Vinkenstraat", "lat": 52.3830108, "lon": 4.8855563, "osm_node": "717833727"}
+{"place": "Binnen Oranjestraat × Brouwersgracht", "lat": 52.3818004, "lon": 4.886512, "osm_node": "46435047"}
+{"place": "Binnen Oranjestraat × Buiten Oranjestraat", "lat": 52.3824812, "lon": 4.8875398, "osm_node": "46437992"}
+{"place": "Binnen Oranjestraat × Oranjebrug", "lat": 52.3818004, "lon": 4.886512, "osm_node": "46435047"}
+{"place": "Binnen Oranjestraat × Vinkenstraat", "lat": 52.3821661, "lon": 4.887057, "osm_node": "46436689"}
+{"place": "Binnen Vissersstraat × Brouwersgracht", "lat": 52.3792312, "lon": 4.8926636, "osm_node": "46422430"}
+{"place": "Binnen Wieringerstraat × Brouwersgracht", "lat": 52.3793458, "lon": 4.8921612, "osm_node": "46422988"}
+{"place": "Binnenkant × Kalkmarkt", "lat": 52.372444, "lon": 4.9063424, "osm_node": "46390324"}
+{"place": "Binnenkant × Waalseilandbrug", "lat": 52.3738064, "lon": 4.9039595, "osm_node": "46396666"}
+{"place": "Blauwburgwal × Langestraat", "lat": 52.3767232, "lon": 4.8905761, "osm_node": "46410554"}
+{"place": "Blauwburgwal × Lijnbaansbrug", "lat": 52.3763571, "lon": 4.8909896, "osm_node": "46408934"}
+{"place": "Blauwburgwal × Van Mierlobrug", "lat": 52.3767517, "lon": 4.8900446, "osm_node": "46410773"}
+{"place": "Bloedstraat × New Market", "lat": 52.3727427, "lon": 4.8999679, "osm_node": "1377984469"}
+{"place": "Bloedstraat × Oudezijds Achterburgwal", "lat": 52.3730601, "lon": 4.8987011, "osm_node": "46393084"}
+{"place": "Bloemgracht × Derde Leliedwarsstraat", "lat": 52.3744499, "lon": 4.8792074, "osm_node": "46399891"}
+{"place": "Bloemgracht × Eerste Bloemdwarsstraat", "lat": 52.3747078, "lon": 4.8812081, "osm_node": "46401214"}
+{"place": "Bloemgracht × Eerste Leliedwarsstraat", "lat": 52.3753003, "lon": 4.8829651, "osm_node": "46403916"}
+{"place": "Bloemgracht × Tweede Bloemdwarsstraat", "lat": 52.3742668, "lon": 4.8793156, "osm_node": "46398982"}
+{"place": "Bloemgracht × Tweede Leliedwarsstraat", "lat": 52.3748818, "lon": 4.8811063, "osm_node": "46401914"}
+{"place": "Bloemgracht × Westerkade", "lat": 52.3739662, "lon": 4.8770553, "osm_node": "46397480"}
+{"place": "Bloemstraat × Eerste Bloemdwarsstraat", "lat": 52.3741938, "lon": 4.8815281, "osm_node": "46398632"}
+{"place": "Bloemstraat × Lijnbaansgracht", "lat": 52.373122, "lon": 4.8767752, "osm_node": "46393385"}
+{"place": "Bloemstraat × Prinsengracht", "lat": 52.374478, "lon": 4.8828739, "osm_node": "46399935"}
+{"place": "Bloemstraat × Tweede Bloemdwarsstraat", "lat": 52.3737526, "lon": 4.8796264, "osm_node": "46396602"}
+{"place": "Blokmakerstraat × Grote Bickersstraat", "lat": 52.3836574, "lon": 4.8889886, "osm_node": "46442778"}
+{"place": "Blokmakerstraat × Ketelmakerstraat", "lat": 52.383607, "lon": 4.889963, "osm_node": "46442549"}
+{"place": "Boerhaaveplein × Mary Zeldenruststraat", "lat": 52.3602057, "lon": 4.9128321, "osm_node": "46336237"}
+{"place": "Boomklokstraat × Droogbak", "lat": 52.3803239, "lon": 4.8932694, "osm_node": "46427763"}
+{"place": "Boomklokstraat × Nieuwe Westerdokstraat", "lat": 52.3807639, "lon": 4.893761, "osm_node": "46429971"}
+{"place": "Boomstraat × Eerste Boomdwarsstraat", "lat": 52.3791807, "lon": 4.8846911, "osm_node": "46422220"}
+{"place": "Boomstraat × Noordermarkt", "lat": 52.3794574, "lon": 4.8861944, "osm_node": "46423518"}
+{"place": "Boomstraat × Tweede Boomdwarsstraat", "lat": 52.378882, "lon": 4.8829985, "osm_node": "46420850"}
+{"place": "Bosboom Toussaintstraat × De Genestetstraat", "lat": 52.3656721, "lon": 4.8764188, "osm_node": "46359001"}
+{"place": "Bosboom Toussaintstraat × Eerste Constantijn Huygensstraat", "lat": 52.3650505, "lon": 4.8743261, "osm_node": "1667654372"}
+{"place": "Bosboom Toussaintstraat × Nassaukade", "lat": 52.3660893, "lon": 4.877864, "osm_node": "46360978"}
+{"place": "Brouwersgracht × Driehoekstraat", "lat": 52.3829088, "lon": 4.8837839, "osm_node": "46439956"}
+{"place": "Brouwersgracht × Goudsbloemstraat", "lat": 52.3811387, "lon": 4.8869243, "osm_node": "46431801"}
+{"place": "Brouwersgracht × Herenmarkt", "lat": 52.3794292, "lon": 4.891776, "osm_node": "46423401"}
+{"place": "Brouwersgracht × Korte Marnixkade", "lat": 52.3840414, "lon": 4.882757, "osm_node": "2337046503"}
+{"place": "Brouwersgracht × Korte Marnixstraat", "lat": 52.3840414, "lon": 4.882757, "osm_node": "2337046503"}
+{"place": "Brouwersgracht × Langestraat", "lat": 52.3790099, "lon": 4.8927576, "osm_node": "46421416"}
+{"place": "Brouwersgracht × Lijnbaansgracht", "lat": 52.3833606, "lon": 4.8829591, "osm_node": "46441813"}
+{"place": "Brouwersgracht × Nieuwe Wagenstraat", "lat": 52.3836751, "lon": 4.883199, "osm_node": "46443132"}
+{"place": "Brouwersgracht × Palmstraat", "lat": 52.3819211, "lon": 4.8855322, "osm_node": "46435490"}
+{"place": "Brouwersgracht × Willemsstraat", "lat": 52.3815302, "lon": 4.8862496, "osm_node": "11285868977"}
+{"place": "Brug 66 × Looiersgracht", "lat": 52.3689188, "lon": 4.8823589, "osm_node": "46373209"}
+{"place": "Brug 66 × Prinsengracht", "lat": 52.3689188, "lon": 4.8823589, "osm_node": "46373209"}
+{"place": "Brug 66 × Runstraat", "lat": 52.3689161, "lon": 4.8827895, "osm_node": "451946433"}
+{"place": "Brug 69 × Nieuwe Spiegelstraat", "lat": 52.3627745, "lon": 4.8881111, "osm_node": "5433879756"}
+{"place": "Brug 69 × Spiegelbrug", "lat": 52.3626009, "lon": 4.8879515, "osm_node": "5433879763"}
+{"place": "Buiksloterweg × Ranonkelkade", "lat": 52.3845926, "lon": 4.9063791, "osm_node": "46447070"}
+{"place": "Buiksloterweg × Tolhuisweg", "lat": 52.383654, "lon": 4.9059894, "osm_node": "5625391345"}
+{"place": "Buiksloterweg（轮渡码头）〔同名点1〕", "lat": 52.3821461, "lon": 4.9031727, "osm_node": "1496686505"}
+{"place": "Buiksloterweg（轮渡码头）〔同名点2〕", "lat": 52.3822974, "lon": 4.9029854, "osm_node": "1928884376"}
+{"place": "Buiten Dommersstraat × Haarlemmer Houttuinen", "lat": 52.3838042, "lon": 4.8867253, "osm_node": "2047973302"}
+{"place": "Bullebak × Korte Marnixstraat", "lat": 52.3839318, "lon": 4.8826459, "osm_node": "5827459033"}
+{"place": "Bullebak × Marnixstraat", "lat": 52.3838545, "lon": 4.8825606, "osm_node": "5827459072"}
+{"place": "Bushuissluis × Nieuwe Hoogstraat", "lat": 52.3709483, "lon": 4.8988735, "osm_node": "452388574"}
+{"place": "Bushuissluis × Oude Hoogstraat", "lat": 52.3710256, "lon": 4.8986217, "osm_node": "452388576"}
+{"place": "Buyskade × Buyspad", "lat": 52.3773227, "lon": 4.8710578, "osm_node": "1706367964"}
+{"place": "Buyskade × Donker Curtiusstraat", "lat": 52.3776736, "lon": 4.8713724, "osm_node": "46415601"}
+{"place": "Buyskade × Visseringstraat", "lat": 52.3766224, "lon": 4.8704299, "osm_node": "46409687"}
+{"place": "Centraal Station（轨道交通车站）", "lat": 52.3774316, "lon": 4.9009578, "osm_node": "5424713348"}
+{"place": "Centraal Station（轮渡码头）〔同名点1〕", "lat": 52.3786651, "lon": 4.9059863, "osm_node": "9548252070"}
+{"place": "Centraal Station（轮渡码头）〔同名点2〕", "lat": 52.3786952, "lon": 4.9057531, "osm_node": "9740300607"}
+{"place": "Cliffordstraat × Fannius Scholtenstraat", "lat": 52.3840452, "lon": 4.8734233, "osm_node": "46444801"}
+{"place": "Cliffordstraat × Groen van Prinstererstraat", "lat": 52.3837957, "lon": 4.8719964, "osm_node": "46443605"}
+{"place": "Corsgenbrug × Korsjespoortsteeg", "lat": 52.377073, "lon": 4.891946, "osm_node": "452003311"}
+{"place": "Corsgenbrug × Korte Korsjespoortsteeg", "lat": 52.3769857, "lon": 4.8922548, "osm_node": "452003312"}
+{"place": "Céramiquelaan × Docklandsweg", "lat": 52.3863611, "lon": 4.9061509, "osm_node": "4175963806"}
+{"place": "Céramiquelaan × Overhoeksparklaan", "lat": 52.3853473, "lon": 4.900491, "osm_node": "675775524"}
+{"place": "Céramiquelaan × Sausalitolaan", "lat": 52.3859356, "lon": 4.9037721, "osm_node": "7033110170"}
+{"place": "Da Costakade × Hugo de Grootkade", "lat": 52.3725655, "lon": 4.8725467, "osm_node": "46390812"}
+{"place": "Da Costakade × Nassaukade", "lat": 52.3728587, "lon": 4.8744546, "osm_node": "46392048"}
+{"place": "Da Costastraat × De Clercqstraat", "lat": 52.3715451, "lon": 4.8732116, "osm_node": "12962304694"}
+{"place": "Da Costastraat × Jacob van Lennepstraat", "lat": 52.3669051, "lon": 4.8755694, "osm_node": "46363984"}
+{"place": "Da Costastraat × Kinkerstraat", "lat": 52.3679751, "lon": 4.8747874, "osm_node": "7042617201"}
+{"place": "Da Costastraat × Potgieterstraat", "lat": 52.3696151, "lon": 4.8736855, "osm_node": "46376831"}
+{"place": "Dam × Damrak", "lat": 52.3731818, "lon": 4.8933547, "osm_node": "8608994370"}
+{"place": "Dam × Damstraat", "lat": 52.372509, "lon": 4.8939706, "osm_node": "46390544"}
+{"place": "Dam × Nes", "lat": 52.372509, "lon": 4.8939706, "osm_node": "46390544"}
+{"place": "Dam × Rokin", "lat": 52.3726777, "lon": 4.8930735, "osm_node": "46391778"}
+{"place": "Dam × Warmoesstraat", "lat": 52.3728996, "lon": 4.8944566, "osm_node": "30441801"}
+{"place": "Damrak × Oudebrugsteeg", "lat": 52.3757361, "lon": 4.896567, "osm_node": "1527925299"}
+{"place": "Damrak × Prins Hendrikkade", "lat": 52.3769098, "lon": 4.8986403, "osm_node": "5789984101"}
+{"place": "Damrak/Prins Hendrikkade（地铁出入口）", "lat": 52.3778332, "lon": 4.8992702, "osm_node": "3175419232"}
+{"place": "Damstraat × Nes", "lat": 52.372509, "lon": 4.8939706, "osm_node": "46390544"}
+{"place": "Damstraat × Oudezijds Voorburgwal", "lat": 52.3719253, "lon": 4.8956528, "osm_node": "46387698"}
+{"place": "Damstraat × Varkenssluis", "lat": 52.3718844, "lon": 4.8957711, "osm_node": "452376064"}
+{"place": "De Clercqstraat × Nassaukade", "lat": 52.3717973, "lon": 4.8741032, "osm_node": "297095280"}
+{"place": "De Clercqstraat × Rozengracht", "lat": 52.3717973, "lon": 4.8741032, "osm_node": "297095280"}
+{"place": "De Genestetstraat × Derde Helmersstraat", "lat": 52.3651566, "lon": 4.87686, "osm_node": "46357050"}
+{"place": "De Genestetstraat × Tweede Helmersstraat", "lat": 52.3646809, "lon": 4.8772306, "osm_node": "46355285"}
+{"place": "De Kempenaerstraat × Van Rappardstraat", "lat": 52.3786107, "lon": 4.8703885, "osm_node": "46419644"}
+{"place": "De Wittenkade × Eerste Keucheniusstraat", "lat": 52.3811245, "lon": 4.8734997, "osm_node": "46431996"}
+{"place": "De Wittenkade × Fannius Scholtenstraat", "lat": 52.3825239, "lon": 4.8756788, "osm_node": "46438252"}
+{"place": "De Wittenkade × Korte De Wittenstraat", "lat": 52.3820617, "lon": 4.8756446, "osm_node": "46436071"}
+{"place": "De Wittenkade × Nassauplein", "lat": 52.3850676, "lon": 4.8804631, "osm_node": "46449162"}
+{"place": "De Wittenkade × Van Limburg Stirumstraat", "lat": 52.3832952, "lon": 4.8768603, "osm_node": "2020614379"}
+{"place": "De Wittenkade × Van der Duijnstraat", "lat": 52.3840211, "lon": 4.8780209, "osm_node": "46444743"}
+{"place": "De Wittenstraat × Eerste Nassaustraat", "lat": 52.3834456, "lon": 4.8790291, "osm_node": "46442239"}
+{"place": "De Wittenstraat × Korte De Wittenstraat", "lat": 52.3815344, "lon": 4.8760048, "osm_node": "46433671"}
+{"place": "De Wittenstraat × Nassauplein", "lat": 52.3846972, "lon": 4.8810666, "osm_node": "46447745"}
+{"place": "De Wittenstraat × Tweede Nassaustraat", "lat": 52.3827109, "lon": 4.8778513, "osm_node": "7027372303"}
+{"place": "Derde Egelantiersdwarsstraat × Egelantiersgracht", "lat": 52.3758879, "lon": 4.8805061, "osm_node": "46406646"}
+{"place": "Derde Egelantiersdwarsstraat × Egelantiersstraat", "lat": 52.3762313, "lon": 4.8802921, "osm_node": "46408328"}
+{"place": "Derde Egelantiersdwarsstraat × Tuinstraat", "lat": 52.3765691, "lon": 4.8800839, "osm_node": "46409979"}
+{"place": "Derde Goudsbloemdwarsstraat × Goudsbloemstraat", "lat": 52.3804316, "lon": 4.8823696, "osm_node": "46428530"}
+{"place": "Derde Goudsbloemdwarsstraat × Lindengracht", "lat": 52.3799797, "lon": 4.8825589, "osm_node": "46426217"}
+{"place": "Derde Helmersstraat × Nassaukade", "lat": 52.3656484, "lon": 4.8784504, "osm_node": "46358880"}
+{"place": "Derde Hugo de Grootstraat × Van Houweningenstraat", "lat": 52.3739012, "lon": 4.8713855, "osm_node": "46397185"}
+{"place": "Derde Hugo de Grootstraat × Van Oldenbarneveldtstraat", "lat": 52.373453, "lon": 4.8734509, "osm_node": "46395194"}
+{"place": "Derde Hugo de Grootstraat × Van Reigersbergenstraat", "lat": 52.3740633, "lon": 4.8707074, "osm_node": "46398148"}
+{"place": "Derde Leliedwarsstraat × Egelantiersgracht", "lat": 52.3752968, "lon": 4.8786862, "osm_node": "46403876"}
+{"place": "Derde Leliedwarsstraat × Nieuwe Leliestraat", "lat": 52.3748703, "lon": 4.8789527, "osm_node": "46401870"}
+{"place": "Derde Looiersdwarsstraat × Elandsgracht", "lat": 52.3689972, "lon": 4.8790199, "osm_node": "46373371"}
+{"place": "Derde Looiersdwarsstraat × Looiersgracht", "lat": 52.3680835, "lon": 4.8797423, "osm_node": "46369368"}
+{"place": "Derde Marnixdwarsstraat × Marnixstraat", "lat": 52.3728148, "lon": 4.875974, "osm_node": "5919170991"}
+{"place": "Derde Weteringdwarsstraat × Vijzelgracht", "lat": 52.3609192, "lon": 4.8910197, "osm_node": "46339322"}
+{"place": "Derde Weteringdwarsstraat × Weteringstraat", "lat": 52.3611747, "lon": 4.8887187, "osm_node": "46340644"}
+{"place": "Donker Curtiusstraat × Van Rappardstraat", "lat": 52.3785209, "lon": 4.8710448, "osm_node": "46418967"}
+{"place": "Donker Curtiusstraat × Van Reenenstraat", "lat": 52.3791219, "lon": 4.8715764, "osm_node": "46421834"}
+{"place": "Driehoekstraat × Lijnbaansgracht", "lat": 52.3827571, "lon": 4.8825338, "osm_node": "46439227"}
+{"place": "Driehoekstraat × Palmgracht", "lat": 52.3821425, "lon": 4.8834333, "osm_node": "46436687"}
+{"place": "Driekoningenstraat × Herengracht", "lat": 52.3740107, "lon": 4.8875358, "osm_node": "46397705"}
+{"place": "Droogbak × Haarlemmer Houttuinen", "lat": 52.3803694, "lon": 4.893174, "osm_node": "46428076"}
+{"place": "Eerste Anjeliersdwarsstraat × Eerste Tuindwarsstraat", "lat": 52.3778213, "lon": 4.8835989, "osm_node": "46415826"}
+{"place": "Eerste Anjeliersdwarsstraat × Tweede Boomdwarsstraat", "lat": 52.3784431, "lon": 4.8832474, "osm_node": "46418935"}
+{"place": "Eerste Bloemdwarsstraat × Rosa Overbeekbrug", "lat": 52.3747422, "lon": 4.8811902, "osm_node": "4492770451"}
+{"place": "Eerste Bloemdwarsstraat × Rozengracht", "lat": 52.3736878, "lon": 4.8818469, "osm_node": "3185460795"}
+{"place": "Eerste Boomdwarsstraat × Eerste Lindendwarsstraat", "lat": 52.3795319, "lon": 4.884546, "osm_node": "46423854"}
+{"place": "Eerste Boomdwarsstraat × Lindenstraat", "lat": 52.3795319, "lon": 4.884546, "osm_node": "46423854"}
+{"place": "Eerste Boomdwarsstraat × Violettenstraat", "lat": 52.3787411, "lon": 4.8848843, "osm_node": "46420326"}
+{"place": "Eerste Boomdwarsstraat × Westerstraat", "lat": 52.3787411, "lon": 4.8848843, "osm_node": "46420326"}
+{"place": "Eerste Breeuwersstraat × Nieuwe Teertuinen", "lat": 52.3863553, "lon": 4.8855347, "osm_node": "46455127"}
+{"place": "Eerste Breeuwersstraat × Planciusstraat", "lat": 52.386387, "lon": 4.8846109, "osm_node": "46455251"}
+{"place": "Eerste Egelantiersdwarsstraat × Eerste Tuindwarsstraat", "lat": 52.3773687, "lon": 4.8838616, "osm_node": "46413895"}
+{"place": "Eerste Egelantiersdwarsstraat × Egelantiersgracht", "lat": 52.3766869, "lon": 4.884252, "osm_node": "46410411"}
+{"place": "Eerste Egelantiersdwarsstraat × Egelantiersstraat", "lat": 52.3770315, "lon": 4.8840591, "osm_node": "46411959"}
+{"place": "Eerste Egelantiersdwarsstraat × Tuinstraat", "lat": 52.3773687, "lon": 4.8838616, "osm_node": "46413895"}
+{"place": "Eerste Goudsbloemdwarsstraat × Goudsbloemstraat", "lat": 52.3809056, "lon": 4.8855933, "osm_node": "46430802"}
+{"place": "Eerste Goudsbloemdwarsstraat × Lindengracht", "lat": 52.3804607, "lon": 4.8857779, "osm_node": "46428787"}
+{"place": "Eerste Goudsbloemdwarsstraat × Willemsstraat", "lat": 52.3813644, "lon": 4.885394, "osm_node": "46432875"}
+{"place": "Eerste Helmersstraat × Marius van Bouwdijk Bastiaansestraat", "lat": 52.3625354, "lon": 4.8714474, "osm_node": "46346468"}
+{"place": "Eerste Helmersstraat × Tweede Constantijn Huygensstraat", "lat": 52.3630079, "lon": 4.8732301, "osm_node": "46348430"}
+{"place": "Eerste Hugo de Grootstraat × Gillis van Ledenberchstraat", "lat": 52.3765633, "lon": 4.8720819, "osm_node": "46409976"}
+{"place": "Eerste Hugo de Grootstraat × Nassaukade", "lat": 52.3756514, "lon": 4.8758813, "osm_node": "46405314"}
+{"place": "Eerste Hugo de Grootstraat × Van Oldenbarneveldtstraat", "lat": 52.3758961, "lon": 4.8749129, "osm_node": "2301119431"}
+{"place": "Eerste Keucheniusstraat × Groen van Prinstererstraat", "lat": 52.381279, "lon": 4.8731186, "osm_node": "46432573"}
+{"place": "Eerste Keucheniusstraat × Van Beuningenplein", "lat": 52.3809566, "lon": 4.8712815, "osm_node": "46431091"}
+{"place": "Eerste Keucheniusstraat × Van Hallstraat", "lat": 52.3809566, "lon": 4.8712815, "osm_node": "46431091"}
+{"place": "Eerste Kostverlorenkade × Fagelstraat", "lat": 52.3799143, "lon": 4.8741012, "osm_node": "46425658"}
+{"place": "Eerste Kostverlorenkade × Kostverlorenstraat", "lat": 52.378933, "lon": 4.8732529, "osm_node": "46421006"}
+{"place": "Eerste Kostverlorenkade × Van Hallstraat", "lat": 52.378933, "lon": 4.8732529, "osm_node": "46421006"}
+{"place": "Eerste Kostverlorenkade × Zaagmolenstraat", "lat": 52.3782748, "lon": 4.8727091, "osm_node": "46418007"}
+{"place": "Eerste Laurierdwarsstraat × Eerste Rozendwarsstraat", "lat": 52.3726728, "lon": 4.8806151, "osm_node": "46391478"}
+{"place": "Eerste Laurierdwarsstraat × Lauriergracht", "lat": 52.3716429, "lon": 4.8813344, "osm_node": "46386454"}
+{"place": "Eerste Laurierdwarsstraat × Laurierstraat", "lat": 52.3721941, "lon": 4.8809494, "osm_node": "46388899"}
+{"place": "Eerste Laurierdwarsstraat × Rozenstraat", "lat": 52.3726728, "lon": 4.8806151, "osm_node": "46391478"}
+{"place": "Eerste Leliedwarsstraat × Egelantiersgracht", "lat": 52.3761095, "lon": 4.882483, "osm_node": "46407881"}
+{"place": "Eerste Leliedwarsstraat × Nieuwe Leliestraat", "lat": 52.3757108, "lon": 4.8827199, "osm_node": "46405764"}
+{"place": "Eerste Leliedwarsstraat × Tweede Egelantiersdwarsstraat", "lat": 52.3761095, "lon": 4.882483, "osm_node": "46407881"}
+{"place": "Eerste Lindendwarsstraat × Lindenstraat", "lat": 52.3795319, "lon": 4.884546, "osm_node": "46423854"}
+{"place": "Eerste Lindendwarsstraat × Tweede Goudsbloemdwarsstraat", "lat": 52.3802305, "lon": 4.8842479, "osm_node": "46427652"}
+{"place": "Eerste Looiersdwarsstraat × Elandsgracht", "lat": 52.3695316, "lon": 4.8806748, "osm_node": "46375985"}
+{"place": "Eerste Looiersdwarsstraat × Looiersgracht", "lat": 52.368588, "lon": 4.8813268, "osm_node": "46371430"}
+{"place": "Eerste Looiersdwarsstraat × Oude Looiersstraat", "lat": 52.3691253, "lon": 4.8809621, "osm_node": "46374077"}
+{"place": "Eerste Marnixdwarsstraat × Marnixkade", "lat": 52.383505, "lon": 4.8815856, "osm_node": "46442357"}
+{"place": "Eerste Marnixdwarsstraat × Marnixstraat", "lat": 52.3833509, "lon": 4.8822281, "osm_node": "5827691886"}
+{"place": "Eerste Nassaustraat × Nassaukade", "lat": 52.3827099, "lon": 4.8802563, "osm_node": "46439130"}
+{"place": "Eerste Passeerdersdwarsstraat × Passeerdersgracht", "lat": 52.3672549, "lon": 4.881505, "osm_node": "46365720"}
+{"place": "Eerste Passeerdersdwarsstraat × Passeerdersstraat", "lat": 52.3676822, "lon": 4.8811403, "osm_node": "46367561"}
+{"place": "Eerste Rozendwarsstraat × Rozengracht", "lat": 52.373278, "lon": 4.880202, "osm_node": "2020569045"}
+{"place": "Eerste Rozendwarsstraat × Rozenstraat", "lat": 52.3726728, "lon": 4.8806151, "osm_node": "46391478"}
+{"place": "Eerste Tuindwarsstraat × Tuinstraat", "lat": 52.3773687, "lon": 4.8838616, "osm_node": "46413895"}
+{"place": "Eerste Weteringdwarsstraat × Spiegelgracht", "lat": 52.3620872, "lon": 4.8875068, "osm_node": "46344791"}
+{"place": "Eerste Weteringdwarsstraat × Vijzelgracht", "lat": 52.3615698, "lon": 4.8912533, "osm_node": "46342473"}
+{"place": "Eerste Weteringdwarsstraat × Weteringstraat", "lat": 52.3618803, "lon": 4.8889728, "osm_node": "46343829"}
+{"place": "Eerste Weteringplantsoen × Weteringschans", "lat": 52.3599618, "lon": 4.8893089, "osm_node": "46334874"}
+{"place": "Egelantiersgracht × Tweede Leliedwarsstraat", "lat": 52.3757056, "lon": 4.8806129, "osm_node": "46405798"}
+{"place": "Egelantiersstraat × Lijnbaansgracht", "lat": 52.3757813, "lon": 4.8781149, "osm_node": "46406206"}
+{"place": "Egelantiersstraat × Prinsengracht", "lat": 52.3772404, "lon": 4.8851283, "osm_node": "46413078"}
+{"place": "Egelantiersstraat × Tweede Egelantiersdwarsstraat", "lat": 52.3766318, "lon": 4.8821651, "osm_node": "46410213"}
+{"place": "Elandsgracht × Hazenstraat", "lat": 52.369657, "lon": 4.8805935, "osm_node": "46376972"}
+{"place": "Elandsgracht × Tweede Looiersdwarsstraat", "lat": 52.3691597, "lon": 4.8795343, "osm_node": "46374243"}
+{"place": "Elandsstraat × Hazenstraat", "lat": 52.3703137, "lon": 4.8801521, "osm_node": "46380158"}
+{"place": "Elandsstraat × Konijnenstraat", "lat": 52.3708254, "lon": 4.8819, "osm_node": "10291428769"}
+{"place": "Elandsstraat × Prinsengracht", "lat": 52.3709997, "lon": 4.8825187, "osm_node": "46383466"}
+{"place": "Fagelstraat × Gerard Schaepstraat", "lat": 52.3800806, "lon": 4.8752864, "osm_node": "46426683"}
+{"place": "Fagelstraat × Lodewijk Tripstraat", "lat": 52.3803097, "lon": 4.8765178, "osm_node": "46428029"}
+{"place": "Fagelstraat × Nassaukade", "lat": 52.3807507, "lon": 4.878973, "osm_node": "46430099"}
+{"place": "Falckstraat × Huidekoperstraat", "lat": 52.3603162, "lon": 4.8972068, "osm_node": "46336569"}
+{"place": "Fannius Scholtenstraat × Joan Melchior Kemperstraat", "lat": 52.3849001, "lon": 4.8732899, "osm_node": "46448500"}
+{"place": "Fannius Scholtenstraat × Van Beuningenstraat", "lat": 52.382871, "lon": 4.8750887, "osm_node": "46439661"}
+{"place": "Fannius Scholtenstraat × Van Hogendorpstraat", "lat": 52.3832151, "lon": 4.8744895, "osm_node": "46441286"}
+{"place": "Fannius Scholtenstraat × Van der Hoopstraat", "lat": 52.3844226, "lon": 4.8733578, "osm_node": "7027316064"}
+{"place": "Foeliedwarsstraat × Nieuwe Foeliestraat", "lat": 52.3708913, "lon": 4.9104382, "osm_node": "46383094"}
+{"place": "Foeliedwarsstraat × Rapenburgerplein", "lat": 52.3703996, "lon": 4.9113324, "osm_node": "46380741"}
+{"place": "Foeliedwarsstraat × Schippersgracht", "lat": 52.3703996, "lon": 4.9113324, "osm_node": "46380741"}
+{"place": "Foeliestraat × Nieuwegrachtje", "lat": 52.3705044, "lon": 4.9089441, "osm_node": "46381235"}
+{"place": "Foeliestraat × Rapenburg", "lat": 52.3708354, "lon": 4.9094864, "osm_node": "46382877"}
+{"place": "Foeliestraat × Valkenburgerstraat", "lat": 52.3705044, "lon": 4.9089441, "osm_node": "46381235"}
+{"place": "Fokke Simonszstraat × Reguliersgracht", "lat": 52.3600974, "lon": 4.8960103, "osm_node": "46335798"}
+{"place": "Fokke Simonszstraat × Vijzelgracht", "lat": 52.3605212, "lon": 4.8911693, "osm_node": "6949114047"}
+{"place": "Frederik Hendrikplantsoen × Gerard Schaepstraat", "lat": 52.3795405, "lon": 4.8755208, "osm_node": "46424018"}
+{"place": "Frederik Hendrikplantsoen × Kostverlorenstraat", "lat": 52.3789987, "lon": 4.8751135, "osm_node": "46421375"}
+{"place": "Frederik Hendrikplantsoen × Lodewijk Tripstraat", "lat": 52.3796923, "lon": 4.8768782, "osm_node": "46424606"}
+{"place": "Frederik Hendrikstraat × Van Oldenbarneveldtplein", "lat": 52.3776193, "lon": 4.8748079, "osm_node": "2400161649"}
+{"place": "Frederiksplein × Utrechtsestraat", "lat": 52.3610035, "lon": 4.8994058, "osm_node": "46339885"}
+{"place": "Galgenbrug × Kleine Bickersstraat", "lat": 52.3855337, "lon": 4.8885563, "osm_node": "370876659"}
+{"place": "Galgenbrug × Prinseneiland", "lat": 52.3855645, "lon": 4.8880706, "osm_node": "370876070"}
+{"place": "Galgenstraat × Sloterdijkstraat", "lat": 52.3856452, "lon": 4.8865694, "osm_node": "46451712"}
+{"place": "Gasthuismolensteeg × Herengracht", "lat": 52.3722544, "lon": 4.8873177, "osm_node": "46389269"}
+{"place": "Gasthuismolensteeg × Singel", "lat": 52.3721982, "lon": 4.8881819, "osm_node": "46388842"}
+{"place": "Gedempte Insteekhaven × Gieterij", "lat": 52.3818816, "lon": 4.9136628, "osm_node": "46435166"}
+{"place": "Gedempte Insteekhaven × Smederij", "lat": 52.38233, "lon": 4.91429, "osm_node": "46437396"}
+{"place": "Geldersekade × Koningsstraat", "lat": 52.3728433, "lon": 4.9009333, "osm_node": "90098486"}
+{"place": "Geldersekade × New Market", "lat": 52.3728433, "lon": 4.9009333, "osm_node": "90098486"}
+{"place": "Geldersekade × Nieuwmarkt", "lat": 52.3730487, "lon": 4.9004191, "osm_node": "90204588"}
+{"place": "Geldersekade × Stormsteeg", "lat": 52.3742652, "lon": 4.9009851, "osm_node": "46398946"}
+{"place": "Gerard Borstkade × Ketelhuisplein", "lat": 52.3640063, "lon": 4.8704966, "osm_node": "46352495"}
+{"place": "Geurt Brinkgrevebrug × Krom Boomssloot", "lat": 52.3724227, "lon": 4.9028792, "osm_node": "46390036"}
+{"place": "Gieterij × Noordwal", "lat": 52.3812368, "lon": 4.9138395, "osm_node": "46432260"}
+{"place": "Gietersstraat × Karthuizersstraat", "lat": 52.3788011, "lon": 4.8808864, "osm_node": "46420465"}
+{"place": "Gietersstraat × Lijnbaansgracht", "lat": 52.3787134, "lon": 4.8799791, "osm_node": "46420083"}
+{"place": "Gietersstraat × Tichelstraat", "lat": 52.3788011, "lon": 4.8808864, "osm_node": "46420465"}
+{"place": "Gillis van Ledenberchstraat × Zaagmolenstraat", "lat": 52.3781671, "lon": 4.87313, "osm_node": "46417392"}
+{"place": "Gosschalklaan × Haarlemmerweg", "lat": 52.3865373, "lon": 4.8748311, "osm_node": "46456480"}
+{"place": "Gosschalklaan × Pazzanistraat", "lat": 52.386447, "lon": 4.8716345, "osm_node": "527955766"}
+{"place": "Goudsbloemstraat × Lijnbaansgracht", "lat": 52.3802367, "lon": 4.88095, "osm_node": "46427289"}
+{"place": "Goudsbloemstraat × Tweede Goudsbloemdwarsstraat", "lat": 52.3806759, "lon": 4.8840679, "osm_node": "46429728"}
+{"place": "Grimburgwal × Nes", "lat": 52.3693404, "lon": 4.8932394, "osm_node": "46375285"}
+{"place": "Groen van Prinstererstraat × Joan Melchior Kemperstraat", "lat": 52.384865, "lon": 4.871508, "osm_node": "46448408"}
+{"place": "Groen van Prinstererstraat × Van Beuningenstraat", "lat": 52.3818064, "lon": 4.8729203, "osm_node": "46434784"}
+{"place": "Groen van Prinstererstraat × Van Boetzelaerstraat", "lat": 52.382378, "lon": 4.8726547, "osm_node": "46437475"}
+{"place": "Groen van Prinstererstraat × Van Hogendorpstraat", "lat": 52.382831, "lon": 4.8724085, "osm_node": "46439532"}
+{"place": "Groen van Prinstererstraat × Van der Hoopstraat", "lat": 52.3843306, "lon": 4.8717532, "osm_node": "46445783"}
+{"place": "Groenburgwal × Staalkade", "lat": 52.3677562, "lon": 4.8974243, "osm_node": "46367967"}
+{"place": "Groenmarktkade × Marnixstraat", "lat": 52.3714461, "lon": 4.8761009, "osm_node": "1069290042"}
+{"place": "Groenmarktkade × Rozengracht", "lat": 52.3719003, "lon": 4.8748444, "osm_node": "2020568929"}
+{"place": "Grote Bickersstraat × Hendrik Jonkerplein", "lat": 52.3834733, "lon": 4.8888865, "osm_node": "46442240"}
+{"place": "Grote Bickersstraat × Kleine Bickersstraat", "lat": 52.3855214, "lon": 4.8892363, "osm_node": "46451212"}
+{"place": "Grote Bickersstraat × Minnemoersstraat", "lat": 52.384575, "lon": 4.8890848, "osm_node": "46447126"}
+{"place": "Grote Bickersstraat × Tussen de Bogen", "lat": 52.3833496, "lon": 4.8887809, "osm_node": "46441768"}
+{"place": "Haarlemmer Houttuinen × Haarlemmerplein", "lat": 52.3851874, "lon": 4.8838368, "osm_node": "252123613"}
+{"place": "Haarlemmerplein × Kleine Houtstraat", "lat": 52.3843554, "lon": 4.8842054, "osm_node": "1222424063"}
+{"place": "Haarlemmerplein × Korte Marnixkade", "lat": 52.3848227, "lon": 4.8824369, "osm_node": "46448148"}
+{"place": "Haarlemmerplein × Korte Marnixstraat", "lat": 52.3846963, "lon": 4.8834282, "osm_node": "46447506"}
+{"place": "Haarlemmerplein × Nieuwe Wagenstraat", "lat": 52.3840285, "lon": 4.883735, "osm_node": "46444710"}
+{"place": "Haarlemmerplein × Vinkenstraat", "lat": 52.3840285, "lon": 4.883735, "osm_node": "46444710"}
+{"place": "Haarlemmerweg × Nassauplein", "lat": 52.3850676, "lon": 4.8804631, "osm_node": "46449162"}
+{"place": "Haarlemmerweg × Pazzanistraat", "lat": 52.3862566, "lon": 4.8748405, "osm_node": "1901864816"}
+{"place": "Haarlemmerweg × Van Beuningenstraat", "lat": 52.3854052, "lon": 4.8791414, "osm_node": "46450853"}
+{"place": "Haarlemmerweg × Van Limburg Stirumstraat", "lat": 52.3854637, "lon": 4.8749981, "osm_node": "46450950"}
+{"place": "Haarlemmerweg × Van der Duijnstraat", "lat": 52.3854924, "lon": 4.8767113, "osm_node": "46450923"}
+{"place": "Halvemaansbrug × Kloveniersburgwal", "lat": 52.3670487, "lon": 4.8957722, "osm_node": "300171877"}
+{"place": "Harry Banninkstraat × Oosterdokskade", "lat": 52.3759227, "lon": 4.9069746, "osm_node": "1738396247"}
+{"place": "Harry Banninkstraat × Oosterdoksstraat", "lat": 52.3766277, "lon": 4.9066519, "osm_node": "1738396248"}
+{"place": "Hartenstraat × Herengracht", "lat": 52.3722799, "lon": 4.8867853, "osm_node": "46389399"}
+{"place": "Hartenstraat × Kees Fensbrug", "lat": 52.3723467, "lon": 4.8850732, "osm_node": "451946459"}
+{"place": "Hartenstraat × Keizersgracht", "lat": 52.3723419, "lon": 4.8851722, "osm_node": "46389674"}
+{"place": "Hazenstraat × Lauriergracht", "lat": 52.3710087, "lon": 4.8796685, "osm_node": "46383464"}
+{"place": "Heibrug × Singel", "lat": 52.3687739, "lon": 4.8881138, "osm_node": "46372472"}
+{"place": "Heibrug × Wijde Heisteeg", "lat": 52.36875, "lon": 4.8876867, "osm_node": "451946452"}
+{"place": "Heiligewegssluis × Koningsplein", "lat": 52.3672053, "lon": 4.8896849, "osm_node": "1071513318"}
+{"place": "Heiligewegssluis × Singel", "lat": 52.3673163, "lon": 4.889858, "osm_node": "1071513328"}
+{"place": "Hekelveld × Kattengat", "lat": 52.3773724, "lon": 4.8944679, "osm_node": "46413715"}
+{"place": "Hekelveld × Martelaarsgracht", "lat": 52.3778295, "lon": 4.8959432, "osm_node": "3177828067"}
+{"place": "Hekelveld × Nieuwezijds Voorburgwal", "lat": 52.3776902, "lon": 4.8955249, "osm_node": "3183752364"}
+{"place": "Hekelveld × Spuistraat", "lat": 52.3773724, "lon": 4.8944679, "osm_node": "46413715"}
+{"place": "Henri Polaklaan × Plantage Parklaan", "lat": 52.3681005, "lon": 4.9101022, "osm_node": "3781170564"}
+{"place": "Herengracht × Herenmarkt", "lat": 52.3794292, "lon": 4.891776, "osm_node": "46423401"}
+{"place": "Herengracht × Herenstraat", "lat": 52.3769153, "lon": 4.8896042, "osm_node": "46411497"}
+{"place": "Herengracht × Koningsplein", "lat": 52.366816, "lon": 4.8885866, "osm_node": "117953807"}
+{"place": "Herengracht × Nieuwe Spiegelstraat", "lat": 52.3653315, "lon": 4.8903976, "osm_node": "46357693"}
+{"place": "Herengracht × Oude Spiegelstraat", "lat": 52.3702601, "lon": 4.8871154, "osm_node": "46380013"}
+{"place": "Herengracht × Van Mierlobrug", "lat": 52.3767517, "lon": 4.8900446, "osm_node": "46410773"}
+{"place": "Herengracht × Wijde Heisteeg", "lat": 52.3687705, "lon": 4.8870151, "osm_node": "46372557"}
+{"place": "Herengracht × Wolvenstraat", "lat": 52.3702829, "lon": 4.8866335, "osm_node": "46380094"}
+{"place": "Herenstraat × Keizersgracht", "lat": 52.3774204, "lon": 4.8881634, "osm_node": "46414072"}
+{"place": "Herenstraat × Noordsche Compagniebrug", "lat": 52.3774204, "lon": 4.8881634, "osm_node": "46414072"}
+{"place": "Herenstraat × Van Mierlobrug", "lat": 52.3768834, "lon": 4.889691, "osm_node": "452003317"}
+{"place": "Hirschpassage × Leidsekade", "lat": 52.3628801, "lon": 4.881923, "osm_node": "1297232281"}
+{"place": "Hobbemastraat × Jan Luijkenstraat", "lat": 52.3602965, "lon": 4.8832356, "osm_node": "1713450952"}
+{"place": "Hobbemastraat × Pieter Cornelisz. Hooftstraat", "lat": 52.3608203, "lon": 4.8828332, "osm_node": "46338919"}
+{"place": "Hobbemastraat × Stadhouderskade", "lat": 52.361662, "lon": 4.882149, "osm_node": "46342707"}
+{"place": "Hobbemastraat × Vossiusstraat", "lat": 52.3614511, "lon": 4.8823722, "osm_node": "46342032"}
+{"place": "Honthorststraat × Jan Luijkenstraat", "lat": 52.359806, "lon": 4.8814879, "osm_node": "46334380"}
+{"place": "Honthorststraat × Pieter Cornelisz. Hooftstraat", "lat": 52.3603563, "lon": 4.8810936, "osm_node": "1719909440"}
+{"place": "Hoogte Kadijk × Kadijksplein", "lat": 52.3702953, "lon": 4.9126592, "osm_node": "46380053"}
+{"place": "Hortusplantsoen × Nieuwe Keizersgracht", "lat": 52.3658386, "lon": 4.907997, "osm_node": "46359792"}
+{"place": "Houtkopersburgwal × Nieuwe Uilenburgerstraat", "lat": 52.3696753, "lon": 4.9030652, "osm_node": "46376975"}
+{"place": "Houtkopersburgwal × Oudeschans", "lat": 52.3700943, "lon": 4.9024545, "osm_node": "46379163"}
+{"place": "Houtkopersburgwal × Uilenburgersteeg", "lat": 52.3696753, "lon": 4.9030652, "osm_node": "46376975"}
+{"place": "Houtkopersdwarsstraat × Jodenbreestraat", "lat": 52.369077, "lon": 4.9024378, "osm_node": "46373857"}
+{"place": "Houtkopersdwarsstraat × Uilenburgersteeg", "lat": 52.369077, "lon": 4.9024378, "osm_node": "46373857"}
+{"place": "Houtkopersdwarsstraat × Waterlooplein", "lat": 52.3685824, "lon": 4.9018766, "osm_node": "46371578"}
+{"place": "Houtmankade × Nassauplein", "lat": 52.3856968, "lon": 4.8816418, "osm_node": "965821035"}
+{"place": "Houtmankade × Schiemanstraat", "lat": 52.3861215, "lon": 4.8836411, "osm_node": "46454347"}
+{"place": "Houtmankade × Spaarndammerstraat", "lat": 52.3863638, "lon": 4.8829815, "osm_node": "46454838"}
+{"place": "Houtmankade × Westerpark", "lat": 52.3859161, "lon": 4.8816244, "osm_node": "46453330"}
+{"place": "Huddekade × Huddestraat", "lat": 52.3603099, "lon": 4.9069049, "osm_node": "46336659"}
+{"place": "Huddekade × Prof. Tulpplein", "lat": 52.3596736, "lon": 4.9057684, "osm_node": "46333542"}
+{"place": "Huddekade × Prof. Tulpstraat", "lat": 52.3603099, "lon": 4.9069049, "osm_node": "46336659"}
+{"place": "Huddestraat × Prof. Tulpstraat", "lat": 52.3603099, "lon": 4.9069049, "osm_node": "46336659"}
+{"place": "Huddestraat × Sarphatistraat", "lat": 52.3608229, "lon": 4.9065996, "osm_node": "46339231"}
+{"place": "Hugo de Grootkade × Nassaukade", "lat": 52.373488, "lon": 4.8750184, "osm_node": "46395625"}
+{"place": "Hugo de Grootkade × Van Houweningenstraat", "lat": 52.3726066, "lon": 4.8705631, "osm_node": "46391119"}
+{"place": "Huidenstraat × Runstraat", "lat": 52.3688629, "lon": 4.8842672, "osm_node": "46372928"}
+{"place": "Huidenstraat × Wijde Heisteeg", "lat": 52.3687705, "lon": 4.8870151, "osm_node": "46372557"}
+{"place": "IJ-tunnel × Nieuwe Foeliestraat", "lat": 52.3703655, "lon": 4.9092274, "osm_node": "46381815"}
+{"place": "IJdok × Westerdoksdijk", "lat": 52.3854241, "lon": 4.8934282, "osm_node": "2310452558"}
+{"place": "IJplein × Sixhavenweg", "lat": 52.3831855, "lon": 4.9104116, "osm_node": "850539320"}
+{"place": "IJplein × Valkenweg", "lat": 52.38308, "lon": 4.9128866, "osm_node": "46440585"}
+{"place": "IJplein（轮渡码头）〔同名点1〕", "lat": 52.3816386, "lon": 4.9085707, "osm_node": "46434756"}
+{"place": "IJplein（轮渡码头）〔同名点2〕", "lat": 52.3816808, "lon": 4.908295, "osm_node": "9822656223"}
+{"place": "Ingang Nieuwe Herengracht（地铁出入口）", "lat": 52.3662234, "lon": 4.9049175, "osm_node": "60893869"}
+{"place": "Ingang Oosterdokskade（地铁出入口）", "lat": 52.3769403, "lon": 4.9023349, "osm_node": "593739535"}
+{"place": "Ingang Open Havenfront（地铁出入口）", "lat": 52.3770787, "lon": 4.901646, "osm_node": "593739526"}
+{"place": "Jacob Catskade × Korte De Wittenstraat", "lat": 52.3813551, "lon": 4.8761351, "osm_node": "46432910"}
+{"place": "Jacob Catskade × Lodewijk Tripstraat", "lat": 52.3808863, "lon": 4.8762922, "osm_node": "46430698"}
+{"place": "Jacob Catskade × Tweede Nassaustraat", "lat": 52.38204, "lon": 4.8789596, "osm_node": "3306416836"}
+{"place": "Jacob van Lennepkade × Tollensstraat", "lat": 52.3649166, "lon": 4.8705795, "osm_node": "46356295"}
+{"place": "Jacob van Lennepstraat × Nassaukade", "lat": 52.3672622, "lon": 4.8768696, "osm_node": "46365718"}
+{"place": "Jeroenensteeg × Kattengat", "lat": 52.3781969, "lon": 4.8942202, "osm_node": "46417604"}
+{"place": "Jeroenensteeg × Singel", "lat": 52.3780867, "lon": 4.8935848, "osm_node": "46417048"}
+{"place": "Jeroenensteeg × Stromarkt", "lat": 52.3781969, "lon": 4.8942202, "osm_node": "46417604"}
+{"place": "Joan Melchior Kemperstraat × Van Limburg Stirumstraat", "lat": 52.3849409, "lon": 4.8750156, "osm_node": "46448723"}
+{"place": "Jodenbreestraat × Sint Antoniesluis", "lat": 52.369573, "lon": 4.9011388, "osm_node": "452388597"}
+{"place": "Jodenbreestraat × Uilenburgersteeg", "lat": 52.369077, "lon": 4.9024378, "osm_node": "46373857"}
+{"place": "Joes Kloppenburgbrug × Oude Spiegelstraat", "lat": 52.370203, "lon": 4.8879185, "osm_node": "451946445"}
+{"place": "Jonas Daniël Meijerplein × Nieuwe Herengracht", "lat": 52.3666421, "lon": 4.9046212, "osm_node": "252098585"}
+{"place": "Kaassluis × Reguliersgracht", "lat": 52.3646317, "lon": 4.896074, "osm_node": "46355230"}
+{"place": "Kadijksplein × Laagte Kadijk", "lat": 52.370177, "lon": 4.9119054, "osm_node": "46378536"}
+{"place": "Kadijksplein × Nieuwevaart", "lat": 52.3707188, "lon": 4.9131103, "osm_node": "46382490"}
+{"place": "Kadijksplein × Schippersgracht", "lat": 52.37046, "lon": 4.91142, "osm_node": "46381132"}
+{"place": "Kalkmarkt × Montelbaansbrug", "lat": 52.3723977, "lon": 4.9062151, "osm_node": "452388619"}
+{"place": "Karthuizersdwarsstraat × Karthuizersstraat", "lat": 52.378841, "lon": 4.8812655, "osm_node": "46420751"}
+{"place": "Karthuizersdwarsstraat × Lindengracht", "lat": 52.3796191, "lon": 4.8810516, "osm_node": "46423977"}
+{"place": "Karthuizersplantsoen × Karthuizersstraat", "lat": 52.3789161, "lon": 4.8819994, "osm_node": "46421292"}
+{"place": "Karthuizersstraat × Tichelstraat", "lat": 52.3788011, "lon": 4.8808864, "osm_node": "46420465"}
+{"place": "Karthuizersstraat × Tweede Boomdwarsstraat", "lat": 52.3790375, "lon": 4.8829072, "osm_node": "46421768"}
+{"place": "Kattengat × Koggestraat", "lat": 52.3776404, "lon": 4.8942143, "osm_node": "46414926"}
+{"place": "Kattengat × Spuistraat", "lat": 52.3773724, "lon": 4.8944679, "osm_node": "46413715"}
+{"place": "Kattengat × Stromarkt", "lat": 52.3781969, "lon": 4.8942202, "osm_node": "46417604"}
+{"place": "Kees Fensbrug × Reestraat", "lat": 52.3723562, "lon": 4.8846607, "osm_node": "451946458"}
+{"place": "Keizersgracht × Molenpad", "lat": 52.3672109, "lon": 4.8842238, "osm_node": "46365598"}
+{"place": "Keizersgracht × Prinsenstraat", "lat": 52.3775941, "lon": 4.8876515, "osm_node": "46415032"}
+{"place": "Keizersgracht × Raadhuisstraat", "lat": 52.3739798, "lon": 4.8853282, "osm_node": "2020569132"}
+{"place": "Keizersgracht × Reestraat", "lat": 52.3723587, "lon": 4.8845741, "osm_node": "46389778"}
+{"place": "Keizersgracht × Runstraat", "lat": 52.3688629, "lon": 4.8842672, "osm_node": "46372928"}
+{"place": "Keizersgracht × Wolvenstraat", "lat": 52.3703477, "lon": 4.8849696, "osm_node": "46380483"}
+{"place": "Kerkstraat × Leidsegracht", "lat": 52.3664112, "lon": 4.8838509, "osm_node": "46361994"}
+{"place": "Kerkstraat × Nieuwe Spiegelstraat", "lat": 52.3634121, "lon": 4.8886627, "osm_node": "46350188"}
+{"place": "Kerkstraat × Utrechtsestraat", "lat": 52.3628891, "lon": 4.8986706, "osm_node": "46347929"}
+{"place": "Kerkstraat × Vijzelstraat", "lat": 52.3629434, "lon": 4.892045, "osm_node": "3416675272"}
+{"place": "Ketelhuisplein × WG-plein", "lat": 52.3640547, "lon": 4.8706793, "osm_node": "493163376"}
+{"place": "Kinkerstraat × Nassaukade", "lat": 52.3683714, "lon": 4.8763045, "osm_node": "5832869154"}
+{"place": "Kleine-Gartmanplantsoen × Leidsekruisstraat", "lat": 52.3628966, "lon": 4.883902, "osm_node": "46348139"}
+{"place": "Kleine-Gartmanplantsoen × Weteringschans", "lat": 52.3626003, "lon": 4.8836171, "osm_node": "5821495301"}
+{"place": "Kleine-Gartmanplantsoen × Zieseniskade", "lat": 52.3628966, "lon": 4.883902, "osm_node": "46348139"}
+{"place": "Kloveniersburgwal × Nieuwe Hoogstraat", "lat": 52.3709333, "lon": 4.8989735, "osm_node": "46383256"}
+{"place": "Kloveniersburgwal × Oude Hoogstraat", "lat": 52.3710517, "lon": 4.8985194, "osm_node": "46383756"}
+{"place": "Kloveniersburgwal × Rusland", "lat": 52.3699251, "lon": 4.8974056, "osm_node": "725239288"}
+{"place": "Kloveniersburgwal × Zandstraat", "lat": 52.3703609, "lon": 4.8984458, "osm_node": "46380412"}
+{"place": "Koggestraat × Singel", "lat": 52.3774146, "lon": 4.8928547, "osm_node": "46413931"}
+{"place": "Konijnenstraat × Lauriergracht", "lat": 52.3714745, "lon": 4.8814488, "osm_node": "46385483"}
+{"place": "Koningsplein × Reguliersdwarsstraat", "lat": 52.3669554, "lon": 4.8890016, "osm_node": "117953804"}
+{"place": "Koningsplein × Singel", "lat": 52.3671345, "lon": 4.8895478, "osm_node": "117953801"}
+{"place": "Koningsstraat × Krom Boomssloot", "lat": 52.3720645, "lon": 4.9024164, "osm_node": "46388186"}
+{"place": "Koningsstraat × New Market", "lat": 52.3728433, "lon": 4.9009333, "osm_node": "90098486"}
+{"place": "Korsjespoortsteeg × Singel", "lat": 52.3771069, "lon": 4.8918134, "osm_node": "46412439"}
+{"place": "Korte Amstelstraat × Nieuwe Achtergracht", "lat": 52.3618082, "lon": 4.9048386, "osm_node": "46343367"}
+{"place": "Korte Keizersstraat × Krom Boomssloot", "lat": 52.3714694, "lon": 4.9023834, "osm_node": "46385484"}
+{"place": "Korte Keizersstraat × Oudeschans", "lat": 52.3710276, "lon": 4.9031545, "osm_node": "46383661"}
+{"place": "Korte Koningsstraat × Krom Boomssloot", "lat": 52.3719553, "lon": 4.9026222, "osm_node": "46387468"}
+{"place": "Korte Korsjespoortsteeg × Singel", "lat": 52.3769755, "lon": 4.8923568, "osm_node": "46411806"}
+{"place": "Korte Leidsedwarsstraat × Lijnbaansgracht", "lat": 52.3621217, "lon": 4.8861674, "osm_node": "46345045"}
+{"place": "Korte Marnixkade × Korte Marnixstraat", "lat": 52.3840414, "lon": 4.882757, "osm_node": "2337046503"}
+{"place": "Korte Niezel × Oudezijds Achterburgwal", "lat": 52.3745328, "lon": 4.9000716, "osm_node": "46400250"}
+{"place": "Korte Niezel × Oudezijds Voorburgwal", "lat": 52.374698, "lon": 4.8995982, "osm_node": "46400970"}
+{"place": "Korte Prinsengracht × Papiermolensluis", "lat": 52.380487, "lon": 4.8887164, "osm_node": "370884334"}
+{"place": "Korte Prinsengracht × Vinkenstraat", "lat": 52.3812017, "lon": 4.8888005, "osm_node": "46432026"}
+{"place": "Korte Prinsengracht × Westerdokskade", "lat": 52.3820327, "lon": 4.8902367, "osm_node": "5518742634"}
+{"place": "Korte Stormsteeg × Oudezijds Achterburgwal", "lat": 52.3744839, "lon": 4.9002447, "osm_node": "46399893"}
+{"place": "Korte Stormsteeg × Stormsteeg", "lat": 52.3744092, "lon": 4.9005257, "osm_node": "46399537"}
+{"place": "Kostverlorenstraat × Rombout Hogerbeetsstraat", "lat": 52.3788357, "lon": 4.8744922, "osm_node": "46420380"}
+{"place": "Kostverlorenstraat × Van Hallstraat", "lat": 52.378933, "lon": 4.8732529, "osm_node": "46421006"}
+{"place": "Kraaienplein × Sperwerlaan", "lat": 52.3859743, "lon": 4.9145197, "osm_node": "11976654537"}
+{"place": "Krom Boomssloot × Snoekjesgracht", "lat": 52.3707266, "lon": 4.9012967, "osm_node": "46382488"}
+{"place": "Kromme Palmstraat × Lijnbaansgracht", "lat": 52.3824671, "lon": 4.882356, "osm_node": "46438029"}
+{"place": "Kromme Palmstraat × Palmgracht", "lat": 52.3820665, "lon": 4.8829551, "osm_node": "46436308"}
+{"place": "Kromme Waal × Oude Waal", "lat": 52.3735352, "lon": 4.9030664, "osm_node": "46395538"}
+{"place": "Laagte Kadijk × Tussen Kadijken", "lat": 52.3691911, "lon": 4.9143047, "osm_node": "46374365"}
+{"place": "Lauriergracht × Lijnbaansgracht", "lat": 52.3705875, "lon": 4.8772886, "osm_node": "46381685"}
+{"place": "Laurierstraat × Lijnbaansgracht", "lat": 52.3711489, "lon": 4.8768959, "osm_node": "46384186"}
+{"place": "Laurierstraat × Prinsengracht", "lat": 52.3726348, "lon": 4.882672, "osm_node": "46391320"}
+{"place": "Laurierstraat × Tweede Laurierdwarsstraat", "lat": 52.3717515, "lon": 4.8791597, "osm_node": "46386984"}
+{"place": "Leidsegracht × Lijnbaansgracht", "lat": 52.3653847, "lon": 4.8809984, "osm_node": "451707335"}
+{"place": "Leidsegracht × Raamdwarsstraat", "lat": 52.3655938, "lon": 4.8808183, "osm_node": "46358581"}
+{"place": "Leidsekade × Nieuwe Passeerdersstraat", "lat": 52.3663713, "lon": 4.8785527, "osm_node": "46361992"}
+{"place": "Leidsekruisstraat × Lijnbaansgracht", "lat": 52.3630723, "lon": 4.8841579, "osm_node": "765740784"}
+{"place": "Leidsekruisstraat × Zieseniskade", "lat": 52.3628966, "lon": 4.883902, "osm_node": "46348139"}
+{"place": "Leliegracht × Leliesluis", "lat": 52.3760135, "lon": 4.8844774, "osm_node": "452003290"}
+{"place": "Leliendaalstraat × Westerdok", "lat": 52.3855023, "lon": 4.8916378, "osm_node": "348133375"}
+{"place": "Leliendaalstraat × Westerdoksdijk", "lat": 52.385444, "lon": 4.893166, "osm_node": "348133408"}
+{"place": "Leliesluis × Prinsengracht", "lat": 52.3761336, "lon": 4.8841143, "osm_node": "46408005"}
+{"place": "Lepelkruisstraat × Nieuwe Achtergracht", "lat": 52.3628516, "lon": 4.9086987, "osm_node": "46347780"}
+{"place": "Lepelkruisstraat × Nieuwe Prinsengracht", "lat": 52.3636537, "lon": 4.9082886, "osm_node": "46351186"}
+{"place": "Lepelstraat × Onbekendegracht", "lat": 52.3625629, "lon": 4.9049978, "osm_node": "46346690"}
+{"place": "Lift（地铁出入口）", "lat": 52.3597631, "lon": 4.8911314, "osm_node": "5792760551"}
+{"place": "Lijnbaansgracht × Marnixplein", "lat": 52.3776732, "lon": 4.879316, "osm_node": "46415149"}
+{"place": "Lijnbaansgracht × Nieuwe Leliestraat", "lat": 52.3745336, "lon": 4.8773275, "osm_node": "46400295"}
+{"place": "Lijnbaansgracht × Nieuwe Weteringstraat", "lat": 52.3609501, "lon": 4.8886018, "osm_node": "46339631"}
+{"place": "Lijnbaansgracht × Nieuwe Willemsstraat", "lat": 52.3807602, "lon": 4.8812838, "osm_node": "46430142"}
+{"place": "Lijnbaansgracht × Palmstraat", "lat": 52.381325, "lon": 4.8816268, "osm_node": "46432911"}
+{"place": "Lijnbaansgracht × Passeerdersstraat", "lat": 52.3672059, "lon": 4.8796558, "osm_node": "46365303"}
+{"place": "Lijnbaansgracht × Raamplein", "lat": 52.3666271, "lon": 4.8800708, "osm_node": "46362856"}
+{"place": "Lijnbaansgracht × Rozenstraat", "lat": 52.3716303, "lon": 4.8765686, "osm_node": "46386453"}
+{"place": "Lijnbaansgracht × Tichelstraat", "lat": 52.3795857, "lon": 4.880523, "osm_node": "46423902"}
+{"place": "Lijnbaansgracht × Tuinstraat", "lat": 52.3762329, "lon": 4.8784032, "osm_node": "26585460"}
+{"place": "Lijnbaansgracht × Tweede Weteringdwarsstraat", "lat": 52.361673, "lon": 4.8871133, "osm_node": "46343001"}
+{"place": "Lijnbaansgracht × Vijzelgracht", "lat": 52.3601447, "lon": 4.8911186, "osm_node": "46336019"}
+{"place": "Lijnbaansgracht × Westerkade", "lat": 52.3739662, "lon": 4.8770553, "osm_node": "46397480"}
+{"place": "Lijnbaansgracht × Westerstraat", "lat": 52.3776732, "lon": 4.879316, "osm_node": "46415149"}
+{"place": "Lijnbaansgracht × Weteringstraat", "lat": 52.3609501, "lon": 4.8886018, "osm_node": "46339631"}
+{"place": "Lijnbaansgracht × Willemsstraat", "lat": 52.3807602, "lon": 4.8812838, "osm_node": "46430142"}
+{"place": "Lijnbaansgracht（地铁出入口）", "lat": 52.3598804, "lon": 4.8907363, "osm_node": "5779325562"}
+{"place": "Lindengracht × Noorderkerkstraat", "lat": 52.3803281, "lon": 4.8858328, "osm_node": "46428124"}
+{"place": "Lindengracht × Tichelstraat", "lat": 52.3795857, "lon": 4.880523, "osm_node": "46423902"}
+{"place": "Lindengracht × Tweede Goudsbloemdwarsstraat", "lat": 52.3802305, "lon": 4.8842479, "osm_node": "46427652"}
+{"place": "Lindengracht × Tweede Lindendwarsstraat", "lat": 52.3798415, "lon": 4.8825697, "osm_node": "46424976"}
+{"place": "Lindenstraat × Noorderkerkstraat", "lat": 52.3798098, "lon": 4.8860528, "osm_node": "46425405"}
+{"place": "Lindenstraat × Noordermarkt", "lat": 52.3798098, "lon": 4.8860528, "osm_node": "46425405"}
+{"place": "Lindenstraat × Tweede Boomdwarsstraat", "lat": 52.3792442, "lon": 4.88282, "osm_node": "46422533"}
+{"place": "Lindenstraat × Tweede Lindendwarsstraat", "lat": 52.3792442, "lon": 4.88282, "osm_node": "46422533"}
+{"place": "Looiersgracht × Tweede Looiersdwarsstraat", "lat": 52.36825, "lon": 4.88029, "osm_node": "46370194"}
+{"place": "Marius van Bouwdijk Bastiaansestraat × WG-plein", "lat": 52.3637443, "lon": 4.8711584, "osm_node": "303293327"}
+{"place": "Marnixkade × Nieuwe Egelantiersstraat", "lat": 52.3754986, "lon": 4.8765951, "osm_node": "46404816"}
+{"place": "Marnixkade × Nieuwe Tuinstraat", "lat": 52.3765148, "lon": 4.8772255, "osm_node": "154531769"}
+{"place": "Marnixkade × Tweede Marnixplantsoen", "lat": 52.374871, "lon": 4.8762115, "osm_node": "46402185"}
+{"place": "Marnixplein × Westerkade", "lat": 52.3775301, "lon": 4.8784986, "osm_node": "2339344895"}
+{"place": "Marnixplein × Westerstraat", "lat": 52.3776732, "lon": 4.879316, "osm_node": "46415149"}
+{"place": "Marnixstraat × Nieuwe Egelantiersstraat", "lat": 52.3753631, "lon": 4.87713, "osm_node": "5828012939"}
+{"place": "Marnixstraat × Nieuwe Tuinstraat", "lat": 52.3763828, "lon": 4.8777729, "osm_node": "5828012924"}
+{"place": "Marnixstraat × Nieuwe Willemsstraat", "lat": 52.3809044, "lon": 4.8806798, "osm_node": "2931120203"}
+{"place": "Marnixstraat × Passeerdersstraat", "lat": 52.3670753, "lon": 4.8792034, "osm_node": "3301116965"}
+{"place": "Marnixstraat × Tweede Marnixplantsoen", "lat": 52.3747465, "lon": 4.87673, "osm_node": "5828012921"}
+{"place": "Martelaarsgracht × Prins Hendrikkade", "lat": 52.3782317, "lon": 4.8970733, "osm_node": "5791719653"}
+{"place": "Marten Toonderbrug × Wolvenstraat", "lat": 52.3703509, "lon": 4.8848815, "osm_node": "451946441"}
+{"place": "Mauritskade × Van Musschenbroekstraat", "lat": 52.3599868, "lon": 4.9109888, "osm_node": "46335169"}
+{"place": "Mauritskade（地铁出入口）", "lat": 52.3609246, "lon": 4.9085412, "osm_node": "240489059"}
+{"place": "Meeuwenlaan × Nachtegaalstraat", "lat": 52.383195, "lon": 4.9116252, "osm_node": "46441227"}
+{"place": "Meeuwenlaan × Sixhavenweg", "lat": 52.3831855, "lon": 4.9104116, "osm_node": "850539320"}
+{"place": "Meeuwenlaan × Valkenweg", "lat": 52.38308, "lon": 4.9128866, "osm_node": "46440585"}
+{"place": "Michiel de Ruijtertunnel × Oostertoegang", "lat": 52.378212, "lon": 4.9049604, "osm_node": "3190234876"}
+{"place": "Moddermolenbrug × Raamgracht", "lat": 52.3694777, "lon": 4.9001479, "osm_node": "452388594"}
+{"place": "Moddermolenbrug × Zwanenburgwal", "lat": 52.3694115, "lon": 4.9000729, "osm_node": "452388593"}
+{"place": "Molenpad × Prinsengracht", "lat": 52.3667025, "lon": 4.8826927, "osm_node": "46363077"}
+{"place": "Monnikenstraat × New Market", "lat": 52.3729979, "lon": 4.9001643, "osm_node": "90098482"}
+{"place": "Monnikenstraat × Nieuwmarkt", "lat": 52.3729979, "lon": 4.9001643, "osm_node": "90098482"}
+{"place": "Monnikenstraat × Oudezijds Achterburgwal", "lat": 52.3733003, "lon": 4.8989574, "osm_node": "46394372"}
+{"place": "Montefiorepark × Plantage Muidergracht", "lat": 52.3658568, "lon": 4.909933, "osm_node": "3017912362"}
+{"place": "Montelbaansbrug × Oudeschans", "lat": 52.3721631, "lon": 4.9056895, "osm_node": "452388617"}
+{"place": "Montelbaanstraat × Nieuwe Ridderstraat", "lat": 52.3724329, "lon": 4.9035956, "osm_node": "46390252"}
+{"place": "Montelbaanstraat × Oude Waal", "lat": 52.3728508, "lon": 4.9041934, "osm_node": "46392276"}
+{"place": "Montelbaanstraat × Recht Boomssloot", "lat": 52.3723134, "lon": 4.9034182, "osm_node": "46389402"}
+{"place": "Muiderstraat × Nieuwe Herengracht", "lat": 52.3675368, "lon": 4.9068939, "osm_node": "4489285115"}
+{"place": "Muiderstraat × Rapenburgerstraat", "lat": 52.3681179, "lon": 4.9053827, "osm_node": "46369506"}
+{"place": "Muntplein × Nieuwe Doelenstraat", "lat": 52.3674653, "lon": 4.8936026, "osm_node": "3177151769"}
+{"place": "Muntplein × Rokin", "lat": 52.3674653, "lon": 4.8936026, "osm_node": "3177151769"}
+{"place": "Muntplein × Singel", "lat": 52.3670728, "lon": 4.8926203, "osm_node": "3177151767"}
+{"place": "Muntplein × Vijzelstraat", "lat": 52.3666819, "lon": 4.8932584, "osm_node": "8036446607"}
+{"place": "Museumbrug × Museumstraat", "lat": 52.3606813, "lon": 4.8861492, "osm_node": "5433827317"}
+{"place": "Museumbrug × Weteringschans", "lat": 52.3608913, "lon": 4.886428, "osm_node": "5433827315"}
+{"place": "Nachtegaalstraat × Ooievaarsweg", "lat": 52.3837721, "lon": 4.9120094, "osm_node": "46443431"}
+{"place": "Nachtegaalstraat × Reigerweg", "lat": 52.3845213, "lon": 4.9130746, "osm_node": "46447128"}
+{"place": "Nachtegaalstraat × Sperwerlaan", "lat": 52.3850612, "lon": 4.9143256, "osm_node": "46449210"}
+{"place": "Nassaukade × Potgieterstraat", "lat": 52.3699159, "lon": 4.874889, "osm_node": "46378182"}
+{"place": "Nassaukade × Rozengracht", "lat": 52.3717973, "lon": 4.8741032, "osm_node": "297095280"}
+{"place": "Nassaukade × Tweede Helmersstraat", "lat": 52.3650532, "lon": 4.8786955, "osm_node": "46356679"}
+{"place": "Nassaukade × Van Oldenbarneveldtplein", "lat": 52.3771253, "lon": 4.876794, "osm_node": "2400161648"}
+{"place": "Nassauplein × Westerpark", "lat": 52.3857217, "lon": 4.8814648, "osm_node": "455893993"}
+{"place": "Nes × Wijde Lombardsteeg", "lat": 52.3708083, "lon": 4.8935894, "osm_node": "46382854"}
+{"place": "New Market × Sint Antoniesbreestraat", "lat": 52.372085, "lon": 4.9004825, "osm_node": "46388344"}
+{"place": "Nieuwe Achtergracht × Onbekendegracht", "lat": 52.3621861, "lon": 4.9051898, "osm_node": "46345046"}
+{"place": "Nieuwe Amstelstraat × Turfsteeg", "lat": 52.3672091, "lon": 4.90326, "osm_node": "46365238"}
+{"place": "Nieuwe Amstelstraat × Waterlooplein", "lat": 52.3667738, "lon": 4.9022698, "osm_node": "46363039"}
+{"place": "Nieuwe Doelenstraat × Rokin", "lat": 52.3674653, "lon": 4.8936026, "osm_node": "3177151769"}
+{"place": "Nieuwe Egelantiersstraat × Westerkade", "lat": 52.3752746, "lon": 4.877488, "osm_node": "154528006"}
+{"place": "Nieuwe Foeliestraat × Prins Hendrikkade", "lat": 52.3715412, "lon": 4.9111941, "osm_node": "943792454"}
+{"place": "Nieuwe Foeliestraat × Rapenburg", "lat": 52.3706005, "lon": 4.9098653, "osm_node": "46382064"}
+{"place": "Nieuwe Herengracht × Rapenburg", "lat": 52.3700934, "lon": 4.910849, "osm_node": "46379359"}
+{"place": "Nieuwe Herengracht × Rapenburgerplein", "lat": 52.3700934, "lon": 4.910849, "osm_node": "46379359"}
+{"place": "Nieuwe Keizersgracht × Nieuwe Kerkstraat", "lat": 52.3650625, "lon": 4.9104136, "osm_node": "46356729"}
+{"place": "Nieuwe Kerkstraat × Roetersstraat", "lat": 52.3650704, "lon": 4.9105801, "osm_node": "46356705"}
+{"place": "Nieuwe Kerkstraat × Weesperstraat", "lat": 52.364273, "lon": 4.9060761, "osm_node": "46353631"}
+{"place": "Nieuwe Leliestraat × Prinsengracht", "lat": 52.375941, "lon": 4.8839149, "osm_node": "46406997"}
+{"place": "Nieuwe Leliestraat × Tweede Leliedwarsstraat", "lat": 52.3753017, "lon": 4.8808602, "osm_node": "46403983"}
+{"place": "Nieuwe Looiersdwarsstraat × Nieuwe Looiersstraat", "lat": 52.3606209, "lon": 4.8936014, "osm_node": "46338081"}
+{"place": "Nieuwe Looiersdwarsstraat × Noorderdwarsstraat", "lat": 52.3612104, "lon": 4.8938351, "osm_node": "46340883"}
+{"place": "Nieuwe Looiersdwarsstraat × Noorderstraat", "lat": 52.3612104, "lon": 4.8938351, "osm_node": "46340883"}
+{"place": "Nieuwe Looiersstraat × Reguliersgracht", "lat": 52.3603497, "lon": 4.8959873, "osm_node": "46336969"}
+{"place": "Nieuwe Looiersstraat × Vijzelgracht", "lat": 52.3608838, "lon": 4.8912968, "osm_node": "6949114037"}
+{"place": "Nieuwe Prinsengracht × Onbekendegracht", "lat": 52.3630014, "lon": 4.9047721, "osm_node": "46348431"}
+{"place": "Nieuwe Prinsengracht × Roetersstraat", "lat": 52.3641392, "lon": 4.9109297, "osm_node": "46353153"}
+{"place": "Nieuwe Spiegelstraat × Prinsengracht", "lat": 52.3628351, "lon": 4.8881687, "osm_node": "46347682"}
+{"place": "Nieuwe Teertuinen × Sloterdijkstraat", "lat": 52.3856939, "lon": 4.8854403, "osm_node": "46451996"}
+{"place": "Nieuwe Teertuinen × Tussen de Bogen", "lat": 52.3851621, "lon": 4.8854431, "osm_node": "375959565"}
+{"place": "Nieuwe Tuinstraat × Westerkade", "lat": 52.3762979, "lon": 4.8781251, "osm_node": "26586128"}
+{"place": "Nieuwe Uilenburgerstraat × Oostersekade", "lat": 52.3713688, "lon": 4.9070667, "osm_node": "46385113"}
+{"place": "Nieuwe Uilenburgerstraat × Peperstraat", "lat": 52.3713688, "lon": 4.9070667, "osm_node": "46385113"}
+{"place": "Nieuwe Uilenburgerstraat × Uilenburgersteeg", "lat": 52.3696753, "lon": 4.9030652, "osm_node": "46376975"}
+{"place": "Nieuwe Wagenstraat × Vinkenstraat", "lat": 52.3840285, "lon": 4.883735, "osm_node": "46444710"}
+{"place": "Nieuwe Westerdokstraat × Singel", "lat": 52.3796396, "lon": 4.8947104, "osm_node": "46424346"}
+{"place": "Nieuwe Weteringstraat × Vijzelgracht", "lat": 52.3605749, "lon": 4.890885, "osm_node": "46337841"}
+{"place": "Nieuwe Weteringstraat × Weteringstraat", "lat": 52.3609501, "lon": 4.8886018, "osm_node": "46339631"}
+{"place": "Nieuwe Willemsstraat × Willemsstraat", "lat": 52.3807602, "lon": 4.8812838, "osm_node": "46430142"}
+{"place": "Nieuwebrugsteeg × Oudezijds Voorburgwal", "lat": 52.3758312, "lon": 4.9001356, "osm_node": "46406347"}
+{"place": "Nieuwebrugsteeg × Prins Hendrikkade", "lat": 52.3767045, "lon": 4.8990994, "osm_node": "46410498"}
+{"place": "Nieuwebrugsteeg × Warmoesstraat", "lat": 52.3762267, "lon": 4.8996236, "osm_node": "46408191"}
+{"place": "Nieuwegrachtje × Valkenburgerstraat", "lat": 52.3705044, "lon": 4.9089441, "osm_node": "46381235"}
+{"place": "Nieuwezijds Voorburgwal × Paleisstraat", "lat": 52.3726046, "lon": 4.8907166, "osm_node": "271391422"}
+{"place": "Nieuwezijds Voorburgwal × Raadhuisstraat", "lat": 52.3732332, "lon": 4.8903167, "osm_node": "3176714997"}
+{"place": "Nieuwezijds Voorburgwal × Spui", "lat": 52.3688806, "lon": 4.8892611, "osm_node": "8036313540"}
+{"place": "Nieuwezijds Voorburgwal × Wijdesteeg", "lat": 52.3715851, "lon": 4.8903554, "osm_node": "3177724788"}
+{"place": "Nieuwmarkt × Sint Antoniesbreestraat", "lat": 52.372085, "lon": 4.9004825, "osm_node": "46388344"}
+{"place": "Nieuwmarkt（地铁出入口）〔同名点1〕", "lat": 52.3721187, "lon": 4.9008212, "osm_node": "4073697565"}
+{"place": "Nieuwmarkt（地铁出入口）〔同名点2〕", "lat": 52.3703521, "lon": 4.9002362, "osm_node": "6302255558"}
+{"place": "Noorderdwarsstraat × Noorderstraat", "lat": 52.3612104, "lon": 4.8938351, "osm_node": "46340883"}
+{"place": "Noorderdwarsstraat × Prinsengracht", "lat": 52.3616683, "lon": 4.8939916, "osm_node": "46343002"}
+{"place": "Noorderkerkstraat × Noordermarkt", "lat": 52.3798098, "lon": 4.8860528, "osm_node": "46425405"}
+{"place": "Noordermarkt × Prinsengracht", "lat": 52.3800686, "lon": 4.8876912, "osm_node": "46426761"}
+{"place": "Noordermarkt × Westerstraat", "lat": 52.378946, "lon": 4.8864385, "osm_node": "46421259"}
+{"place": "Noorderstraat × Reguliersgracht", "lat": 52.3609206, "lon": 4.8959362, "osm_node": "46339350"}
+{"place": "Noorderstraat × Vijzelgracht", "lat": 52.361525, "lon": 4.8915222, "osm_node": "6949114048"}
+{"place": "Noordsche Compagniebrug × Prinsenstraat", "lat": 52.3775941, "lon": 4.8876515, "osm_node": "46415032"}
+{"place": "Odebrug × Oostertoegang", "lat": 52.3768966, "lon": 4.9036367, "osm_node": "13822417257"}
+{"place": "Ooievaarsweg × Spreeuwenpark", "lat": 52.3836435, "lon": 4.9130384, "osm_node": "46443046"}
+{"place": "Ooievaarsweg × Valkenweg", "lat": 52.3836435, "lon": 4.9130384, "osm_node": "46443046"}
+{"place": "Oost-Indische Huisbrug × Raamgracht", "lat": 52.3698568, "lon": 4.8979675, "osm_node": "46377925"}
+{"place": "Oost-Indische Huisbrug × Rusland", "lat": 52.3699251, "lon": 4.8974056, "osm_node": "725239288"}
+{"place": "Oosteinde × Sarphatistraat", "lat": 52.3597923, "lon": 4.9011452, "osm_node": "12980663135"}
+{"place": "Oosterdok × Prins Hendrikkade", "lat": 52.3723622, "lon": 4.9091844, "osm_node": "1531069640"}
+{"place": "Oosterdokskade × Oosterdoksstraat", "lat": 52.3765545, "lon": 4.9103111, "osm_node": "46409497"}
+{"place": "Oosterdokskade × Simon Carmiggeltstraat", "lat": 52.3761913, "lon": 4.906052, "osm_node": "1565648139"}
+{"place": "Oosterdokskade × Willem Frederik Hermansstraat", "lat": 52.3756481, "lon": 4.9079082, "osm_node": "292241354"}
+{"place": "Oosterdoksstraat × Simon Carmiggeltstraat", "lat": 52.3767798, "lon": 4.9057724, "osm_node": "1565648166"}
+{"place": "Oosterdoksstraat × Willem Frederik Hermansstraat", "lat": 52.3765157, "lon": 4.907655, "osm_node": "291934616"}
+{"place": "Oostersekade × Oudeschans", "lat": 52.3717429, "lon": 4.9063711, "osm_node": "46386953"}
+{"place": "Oostersekade × Peperstraat", "lat": 52.3713688, "lon": 4.9070667, "osm_node": "46385113"}
+{"place": "Oude Doelenstraat × Oudezijds Achterburgwal", "lat": 52.3715331, "lon": 4.8967827, "osm_node": "46385919"}
+{"place": "Oude Doelenstraat × Oudezijds Voorburgwal", "lat": 52.371798, "lon": 4.896028, "osm_node": "46387096"}
+{"place": "Oude Doelenstraat × Varkenssluis", "lat": 52.3718189, "lon": 4.8959638, "osm_node": "452376063"}
+{"place": "Oude Looiersstraat × Prinsengracht", "lat": 52.3695879, "lon": 4.8824129, "osm_node": "46376376"}
+{"place": "Oude Looiersstraat × Tweede Looiersdwarsstraat", "lat": 52.3687579, "lon": 4.8798785, "osm_node": "46372409"}
+{"place": "Oude Spiegelstraat × Rachel Ruyschbrug", "lat": 52.3702642, "lon": 4.8870284, "osm_node": "46380011"}
+{"place": "Oude Spiegelstraat × Singel", "lat": 52.3702128, "lon": 4.8878074, "osm_node": "46379627"}
+{"place": "Oude Waal × Oudeschans", "lat": 52.3721015, "lon": 4.9055489, "osm_node": "46388158"}
+{"place": "Oudekennissteeg × Oudekerksbrug", "lat": 52.373887, "lon": 4.8985602, "osm_node": "452369782"}
+{"place": "Oudekennissteeg × Oudezijds Voorburgwal", "lat": 52.3738777, "lon": 4.8986361, "osm_node": "46397025"}
+{"place": "Oudekerksbrug × Oudekerksplein", "lat": 52.3739491, "lon": 4.8983434, "osm_node": "452369781"}
+{"place": "Oudekerksplein × Oudezijds Voorburgwal", "lat": 52.3739686, "lon": 4.8982774, "osm_node": "46397580"}
+{"place": "Oudeschans × Snoekjesgracht", "lat": 52.3703659, "lon": 4.9015884, "osm_node": "46380486"}
+{"place": "Oudezijds Achterburgwal × Rusland", "lat": 52.3702291, "lon": 4.8958619, "osm_node": "46379586"}
+{"place": "Oudezijds Achterburgwal × Sint Agnietenstraat", "lat": 52.3703246, "lon": 4.8956347, "osm_node": "46380375"}
+{"place": "Oudezijds Voorburgwal × Sint Agnietenstraat", "lat": 52.3704819, "lon": 4.8948792, "osm_node": "46381175"}
+{"place": "Overhoeksparklaan × Spadinalaan", "lat": 52.3865024, "lon": 4.8999206, "osm_node": "678459366"}
+{"place": "Overtoom × Palamedesstraat", "lat": 52.3629527, "lon": 4.876253, "osm_node": "46348358"}
+{"place": "Paleisstraat × Singel", "lat": 52.3721856, "lon": 4.8888022, "osm_node": "46389218"}
+{"place": "Paleisstraat × Spuistraat", "lat": 52.372275, "lon": 4.8895102, "osm_node": "46389719"}
+{"place": "Palmdwarsstraat × Palmgracht", "lat": 52.3819996, "lon": 4.8835076, "osm_node": "46435845"}
+{"place": "Palmdwarsstraat × Palmstraat", "lat": 52.3816165, "lon": 4.883664, "osm_node": "46434224"}
+{"place": "Palmdwarsstraat × Tweede Goudsbloemdwarsstraat", "lat": 52.3811337, "lon": 4.8838596, "osm_node": "46431799"}
+{"place": "Palmdwarsstraat × Willemsstraat", "lat": 52.3811337, "lon": 4.8838596, "osm_node": "46431799"}
+{"place": "Papenbrugsteeg × Warmoesstraat", "lat": 52.3737196, "lon": 4.8957709, "osm_node": "46396483"}
+{"place": "Papiermolensluis × Prinsengracht", "lat": 52.3803186, "lon": 4.8885553, "osm_node": "370884348"}
+{"place": "Passeerdersgracht × Raamplein", "lat": 52.3666271, "lon": 4.8800708, "osm_node": "46362856"}
+{"place": "Passeerdersstraat × Prinsengracht", "lat": 52.3680185, "lon": 4.8822794, "osm_node": "46369502"}
+{"place": "Pazzanistraat × Polonceau-kade", "lat": 52.3857328, "lon": 4.8707243, "osm_node": "11245453987"}
+{"place": "Peperstraat × Rapenburg", "lat": 52.3717062, "lon": 4.9077813, "osm_node": "46386722"}
+{"place": "Piet Meerburgbrug × Plantage Parklaan", "lat": 52.3659128, "lon": 4.9081753, "osm_node": "296920760"}
+{"place": "Planciusstraat × Schiemanstraat", "lat": 52.3858864, "lon": 4.8842521, "osm_node": "46452951"}
+{"place": "Planciusstraat × Sloterdijkstraat", "lat": 52.3857399, "lon": 4.8842562, "osm_node": "3297465148"}
+{"place": "Plantage Kerklaan × Plantage Muidergracht", "lat": 52.3655296, "lon": 4.9109382, "osm_node": "46358230"}
+{"place": "Plantage Kerklaan × Roetersstraat", "lat": 52.3651523, "lon": 4.9106018, "osm_node": "364687557"}
+{"place": "Plantage Middenlaan × Plantage Westermanlaan", "lat": 52.365937, "lon": 4.9131703, "osm_node": "7223210071"}
+{"place": "Plantage Muidergracht × Plantage Parklaan", "lat": 52.3663277, "lon": 4.9085689, "osm_node": "46361837"}
+{"place": "Plantage Muidergracht × Plantage Westermanlaan", "lat": 52.3650438, "lon": 4.9123554, "osm_node": "46356661"}
+{"place": "Prins Hendrikkade × Singel", "lat": 52.3796396, "lon": 4.8947104, "osm_node": "46424346"}
+{"place": "Prins Hendrikkade × Stationsplein", "lat": 52.3784789, "lon": 4.8971131, "osm_node": "12907577180"}
+{"place": "Prins Hendrikkade × Stromarkt", "lat": 52.3789293, "lon": 4.8946093, "osm_node": "46421194"}
+{"place": "Prinseneiland × Sloterdijkstraat", "lat": 52.3856452, "lon": 4.8865694, "osm_node": "46451712"}
+{"place": "Prinsengracht × Prinsensluis", "lat": 52.3781748, "lon": 4.8859865, "osm_node": "46417602"}
+{"place": "Prinsengracht × Prinsenstraat", "lat": 52.3780133, "lon": 4.8864268, "osm_node": "46416719"}
+{"place": "Prinsengracht × Raamstraat", "lat": 52.3665568, "lon": 4.8821959, "osm_node": "46362707"}
+{"place": "Prinsengracht × Rozengracht", "lat": 52.3739261, "lon": 4.8827968, "osm_node": "2020569119"}
+{"place": "Prinsengracht × Rozenstraat", "lat": 52.373195, "lon": 4.8827292, "osm_node": "46393888"}
+{"place": "Prinsengracht × Runstraat", "lat": 52.3689136, "lon": 4.8828869, "osm_node": "46375173"}
+{"place": "Prinsengracht × Spiegelbrug", "lat": 52.3625506, "lon": 4.8879007, "osm_node": "46346609"}
+{"place": "Prinsengracht × Tuinstraat", "lat": 52.3777434, "lon": 4.8856272, "osm_node": "46415641"}
+{"place": "Prinsengracht × Weteringstraat", "lat": 52.3623602, "lon": 4.8891408, "osm_node": "46345887"}
+{"place": "Prinsengracht（地铁出入口）", "lat": 52.3618257, "lon": 4.8914355, "osm_node": "5779325563"}
+{"place": "Prinsensluis × Prinsenstraat", "lat": 52.3780481, "lon": 4.8863264, "osm_node": "452003296"}
+{"place": "Prof. Tulpplein × Prof. Tulpstraat", "lat": 52.3600709, "lon": 4.9056003, "osm_node": "46335562"}
+{"place": "Raamdwarsstraat × Raamplein", "lat": 52.365993, "lon": 4.8805265, "osm_node": "46360268"}
+{"place": "Raamdwarsstraat × Raamstraat", "lat": 52.365993, "lon": 4.8805265, "osm_node": "46360268"}
+{"place": "Raamgracht × Zanddwarsstraat", "lat": 52.3698456, "lon": 4.8990399, "osm_node": "46377762"}
+{"place": "Raamgracht × Zwanenburgwal", "lat": 52.3693641, "lon": 4.900021, "osm_node": "46375178"}
+{"place": "Raamplein × Raamstraat", "lat": 52.365993, "lon": 4.8805265, "osm_node": "46360268"}
+{"place": "Rachel Ruyschbrug × Wolvenstraat", "lat": 52.3702773, "lon": 4.8867515, "osm_node": "451946443"}
+{"place": "Rapenburg × Rapenburgerplein", "lat": 52.3700934, "lon": 4.910849, "osm_node": "46379359"}
+{"place": "Rapenburgerplein × Schippersgracht", "lat": 52.3703996, "lon": 4.9113324, "osm_node": "46380741"}
+{"place": "Reguliersdwarsstraat × Rembrandtplein", "lat": 52.3657188, "lon": 4.8959033, "osm_node": "46359257"}
+{"place": "Reguliersdwarsstraat × Vijzelstraat", "lat": 52.3660867, "lon": 4.8931114, "osm_node": "8036446617"}
+{"place": "Reguliersgracht × Utrechtsedwarsstraat", "lat": 52.360937, "lon": 4.8963234, "osm_node": "46339633"}
+{"place": "Reigerweg × Spreeuwenpark", "lat": 52.3842292, "lon": 4.9136379, "osm_node": "46445567"}
+{"place": "Rembrandtplein × Utrechtsestraat", "lat": 52.3659239, "lon": 4.8975377, "osm_node": "7223585662"}
+{"place": "Rhijnspoorplein × Sarphatistraat", "lat": 52.3610984, "lon": 4.907928, "osm_node": "1437762785"}
+{"place": "Roemer Visscherstraat × Tesselschadestraat", "lat": 52.3621157, "lon": 4.8786325, "osm_node": "46344932"}
+{"place": "Roetersstraat × Valckenierstraat", "lat": 52.362289, "lon": 4.9110469, "osm_node": "4525002389"}
+{"place": "Rokin（地铁出入口）〔同名点1〕", "lat": 52.3695771, "lon": 4.8924716, "osm_node": "5779398053"}
+{"place": "Rokin（地铁出入口）〔同名点2〕", "lat": 52.3718358, "lon": 4.8930559, "osm_node": "5779398054"}
+{"place": "Rombout Hogerbeetsstraat × Tweede Hugo de Grootstraat", "lat": 52.3749049, "lon": 4.8717673, "osm_node": "46401975"}
+{"place": "Rombout Hogerbeetsstraat × Zaagmolenstraat", "lat": 52.3779704, "lon": 4.8739264, "osm_node": "46416652"}
+{"place": "Rosa Overbeekbrug × Tweede Leliedwarsstraat", "lat": 52.3748475, "lon": 4.8811269, "osm_node": "4492770452"}
+{"place": "Rozengracht × Tweede Bloemdwarsstraat", "lat": 52.3732217, "lon": 4.8799673, "osm_node": "3185222148"}
+{"place": "Rozengracht × Tweede Rozendwarsstraat", "lat": 52.3728356, "lon": 4.8784239, "osm_node": "2020569012"}
+{"place": "Rozenstraat × Tweede Laurierdwarsstraat", "lat": 52.3722083, "lon": 4.8788456, "osm_node": "46388896"}
+{"place": "Rozenstraat × Tweede Rozendwarsstraat", "lat": 52.3722083, "lon": 4.8788456, "osm_node": "46388896"}
+{"place": "Rusland × Sint Agnietenstraat", "lat": 52.3703031, "lon": 4.8956886, "osm_node": "7412383609"}
+{"place": "Sarphatikade × Sarphatistraat", "lat": 52.3600523, "lon": 4.9033721, "osm_node": "3054154672"}
+{"place": "Sarphatistraat Amstel（地铁出入口）", "lat": 52.3611272, "lon": 4.9075056, "osm_node": "3186691217"}
+{"place": "Sarphatistraat Oost（地铁出入口）", "lat": 52.3612334, "lon": 4.9085513, "osm_node": "3186691218"}
+{"place": "Sarphatistraat × Weesperplein", "lat": 52.3612408, "lon": 4.9080194, "osm_node": "1437762783"}
+{"place": "Singel × Stromarkt", "lat": 52.3786626, "lon": 4.8942327, "osm_node": "46419807"}
+{"place": "Singel × Wijde Heisteeg", "lat": 52.3687476, "lon": 4.8875395, "osm_node": "46372441"}
+{"place": "Sint Antoniesbreestraat × Sint Antoniesluis", "lat": 52.3696433, "lon": 4.9010149, "osm_node": "452388595"}
+{"place": "Sint Antoniesbreestraat × Snoekjessteeg", "lat": 52.3705141, "lon": 4.9006355, "osm_node": "46381518"}
+{"place": "Snoekjesbrug × Snoekjesgracht", "lat": 52.3705532, "lon": 4.9014151, "osm_node": "46381537"}
+{"place": "Snoekjesbrug × Snoekjessteeg", "lat": 52.3705073, "lon": 4.901261, "osm_node": "4416293395"}
+{"place": "Snoekjesgracht × Snoekjessteeg", "lat": 52.370495, "lon": 4.9011785, "osm_node": "46381306"}
+{"place": "Sperwerlaan × Spreeuwenpark", "lat": 52.3846631, "lon": 4.9142226, "osm_node": "46447664"}
+{"place": "Spiegelbrug × Spiegelgracht", "lat": 52.3625506, "lon": 4.8879007, "osm_node": "46346609"}
+{"place": "Spiegelgracht × Tweede Weteringdwarsstraat", "lat": 52.361673, "lon": 4.8871133, "osm_node": "46343001"}
+{"place": "Spiegelgracht × Weteringschans", "lat": 52.3614438, "lon": 4.8868975, "osm_node": "46341917"}
+{"place": "Spiegelgracht × Zieseniskade", "lat": 52.3614438, "lon": 4.8868975, "osm_node": "46341917"}
+{"place": "Spinozahof × Spinozastraat", "lat": 52.3616039, "lon": 4.9122467, "osm_node": "46342658"}
+{"place": "Spreeuwenpark × Valkenweg", "lat": 52.3836435, "lon": 4.9130384, "osm_node": "46443046"}
+{"place": "Spui × Spuistraat", "lat": 52.3688753, "lon": 4.8887851, "osm_node": "46372881"}
+{"place": "Spuistraat × Wijdesteeg", "lat": 52.3715577, "lon": 4.8893657, "osm_node": "46385942"}
+{"place": "Staalkade × Zwanenburgwal", "lat": 52.3676615, "lon": 4.8981672, "osm_node": "46367525"}
+{"place": "Stadhouderskade × Zandpad", "lat": 52.3619002, "lon": 4.881349, "osm_node": "3404936820"}
+{"place": "Stadstimmertuin（地铁出入口）", "lat": 52.3616449, "lon": 4.9073078, "osm_node": "1721769549"}
+{"place": "Stationsplein × Westertoegang", "lat": 52.3798232, "lon": 4.8961993, "osm_node": "452869517"}
+{"place": "Tesselschadestraat × Vondelstraat", "lat": 52.3624984, "lon": 4.8780912, "osm_node": "46346389"}
+{"place": "Tichelstraat × Westerstraat", "lat": 52.3780897, "lon": 4.8813054, "osm_node": "46417322"}
+{"place": "Tuinstraat × Tweede Egelantiersdwarsstraat", "lat": 52.37698, "lon": 4.8819627, "osm_node": "46411736"}
+{"place": "Tuinstraat × Tweede Tuindwarsstraat", "lat": 52.37698, "lon": 4.8819627, "osm_node": "46411736"}
+{"place": "Turfsteeg × Waterlooplein", "lat": 52.3675, "lon": 4.9026949, "osm_node": "46366625"}
+{"place": "Tweede Anjeliersdwarsstraat × Tweede Tuindwarsstraat", "lat": 52.3774201, "lon": 4.8816913, "osm_node": "46413961"}
+{"place": "Tweede Anjeliersdwarsstraat × Westerstraat", "lat": 52.3779774, "lon": 4.8813708, "osm_node": "46416520"}
+{"place": "Tweede Boomdwarsstraat × Tweede Lindendwarsstraat", "lat": 52.3792442, "lon": 4.88282, "osm_node": "46422533"}
+{"place": "Tweede Boomdwarsstraat × Westerstraat", "lat": 52.3784431, "lon": 4.8832474, "osm_node": "46418935"}
+{"place": "Tweede Constantijn Huygensstraat × Tweede Helmersstraat", "lat": 52.3634245, "lon": 4.872947, "osm_node": "26206556"}
+{"place": "Tweede Constantijn Huygensstraat × Vondelstraat", "lat": 52.3614313, "lon": 4.8741082, "osm_node": "46341565"}
+{"place": "Tweede Constantijn Huygensstraat × WG-plein", "lat": 52.3644752, "lon": 4.872243, "osm_node": "46354459"}
+{"place": "Tweede Egelantiersdwarsstraat × Tweede Tuindwarsstraat", "lat": 52.37698, "lon": 4.8819627, "osm_node": "46411736"}
+{"place": "Tweede Goudsbloemdwarsstraat × Willemsstraat", "lat": 52.3811337, "lon": 4.8838596, "osm_node": "46431799"}
+{"place": "Tweede Hugo de Grootstraat × Van Houweningenstraat", "lat": 52.374846, "lon": 4.8720211, "osm_node": "46401453"}
+{"place": "Tweede Hugo de Grootstraat × Van Oldenbarneveldtstraat", "lat": 52.3743758, "lon": 4.8739936, "osm_node": "46399501"}
+{"place": "Tweede Hugo de Grootstraat × Van Reigersbergenstraat", "lat": 52.3749881, "lon": 4.8713758, "osm_node": "46402405"}
+{"place": "Tweede Laurierdwarsstraat × Tweede Rozendwarsstraat", "lat": 52.3722083, "lon": 4.8788456, "osm_node": "46388896"}
+{"place": "Tweede Weteringdwarsstraat × Vijzelgracht", "lat": 52.3612148, "lon": 4.8911258, "osm_node": "46340772"}
+{"place": "Tweede Weteringdwarsstraat × Weteringstraat", "lat": 52.3614864, "lon": 4.8888318, "osm_node": "46342110"}
+{"place": "Utrechtsedwarsstraat × Utrechtsestraat", "lat": 52.3614906, "lon": 4.8992143, "osm_node": "46342136"}
+{"place": "Valckenierstraat × Weesperplein", "lat": 52.3617085, "lon": 4.9081596, "osm_node": "46342900"}
+{"place": "Valkenierstraat（地铁出入口）", "lat": 52.3615812, "lon": 4.9081226, "osm_node": "1721769546"}
+{"place": "Van Baerlestraat × Vossiusstraat", "lat": 52.3601146, "lon": 4.8771487, "osm_node": "722976467"}
+{"place": "Van Beuningenplein × Van Beuningenstraat", "lat": 52.3815473, "lon": 4.8710707, "osm_node": "46433518"}
+{"place": "Van Beuningenstraat × Van Boetzelaerstraat", "lat": 52.3824942, "lon": 4.8744772, "osm_node": "46438740"}
+{"place": "Van Beuningenstraat × Van Hallstraat", "lat": 52.3815473, "lon": 4.8710707, "osm_node": "46433518"}
+{"place": "Van Beuningenstraat × Van Limburg Stirumstraat", "lat": 52.3836325, "lon": 4.8762865, "osm_node": "7027339022"}
+{"place": "Van Beuningenstraat × Van der Duijnstraat", "lat": 52.384363, "lon": 4.877464, "osm_node": "46446305"}
+{"place": "Van Boetzelaerstraat × Van Hallstraat", "lat": 52.3820623, "lon": 4.8708912, "osm_node": "46436030"}
+{"place": "Van Hogendorpplein × Van der Hoopstraat", "lat": 52.3847369, "lon": 4.8765262, "osm_node": "46448092"}
+{"place": "Van Hogendorpstraat × Van Limburg Stirumstraat", "lat": 52.3839714, "lon": 4.8757122, "osm_node": "3463080744"}
+{"place": "Van Oldenbarneveldtplein × Van Oldenbarneveldtstraat", "lat": 52.3773652, "lon": 4.8757831, "osm_node": "46413714"}
+{"place": "Vijzelgracht × Vijzelstraat", "lat": 52.362015, "lon": 4.891698, "osm_node": "6949114049"}
+{"place": "Weesperplein（地铁出入口）", "lat": 52.3613395, "lon": 4.9072273, "osm_node": "3186691219"}
+{"place": "Westerdok × Winthontstraat", "lat": 52.3844035, "lon": 4.8914861, "osm_node": "46457642"}
+{"place": "Weteringcircuit（地铁出入口）", "lat": 52.3595834, "lon": 4.8916883, "osm_node": "5792762161"}
+{"place": "Weteringschans × Weteringstraat", "lat": 52.360549, "lon": 4.8880941, "osm_node": "46337695"}
+{"place": "Weteringschans × Zieseniskade", "lat": 52.3614438, "lon": 4.8868975, "osm_node": "46341917"}
+{"place": "Wibautstraat（地铁出入口）〔同名点1〕", "lat": 52.3554753, "lon": 4.9117667, "osm_node": "240489054"}
+{"place": "Wibautstraat（地铁出入口）〔同名点2〕", "lat": 52.3552759, "lon": 4.9112569, "osm_node": "289473109"}
+{"place": "Zanddwarsstraat × Zandstraat", "lat": 52.370159, "lon": 4.8993342, "osm_node": "46379162"}

@@ -1,0 +1,119 @@
+{
+  "id": "city-17-site-01",
+  "query": "Taipei Main Station, Taipei, Taiwan",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "retrieved_utc": "2026-11-15T11:28:12.285011+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Taipei+Main+Station%2C+Taipei%2C+Taiwan&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 230468861,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 23641610,
+      "lat": "25.0477214",
+      "lon": "121.5171151",
+      "category": "building",
+      "type": "train_station",
+      "place_rank": 30,
+      "importance": 0.4734860033637308,
+      "addresstype": "building",
+      "name": "Taipei main station",
+      "display_name": "Taipei main station, 3, Beiping West Road, Liming Village, Zhongzheng District, Station Front, Taipei, 10041, Taiwan",
+      "boundingbox": [
+        "25.0470237",
+        "25.0484111",
+        "121.5162300",
+        "121.5179985"
+      ]
+    },
+    {
+      "place_id": 230583222,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3495094870,
+      "lat": "25.0462432",
+      "lon": "121.5174745",
+      "category": "railway",
+      "type": "station",
+      "place_rank": 30,
+      "importance": 0.4734860033637308,
+      "addresstype": "railway",
+      "name": "Taipei main station",
+      "display_name": "Taipei main station, 49, Section 1, Zhongxiao West Road, Liming Village, Zhongzheng District, Station Front, Taipei, 10041, Taiwan",
+      "boundingbox": [
+        "25.0412432",
+        "25.0512432",
+        "121.5124745",
+        "121.5224745"
+      ]
+    },
+    {
+      "place_id": 230593924,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7684913,
+      "lat": "25.0486855",
+      "lon": "121.5142873",
+      "category": "building",
+      "type": "transportation",
+      "place_rank": 30,
+      "importance": 0.3656661556590361,
+      "addresstype": "building",
+      "name": "Taipei Main Station (Taoyuan Airport MRT)",
+      "display_name": "Taipei Main Station (Taoyuan Airport MRT), 8, Zhengzhou Road, Guangfu Village, Zhongzheng District, Station Rear, Taipei, 10041, Taiwan",
+      "boundingbox": [
+        "25.0484118",
+        "25.0494455",
+        "121.5118388",
+        "121.5150640"
+      ]
+    },
+    {
+      "place_id": 230608423,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 646262272,
+      "lat": "25.0486855",
+      "lon": "121.5142873",
+      "category": "building",
+      "type": "transportation",
+      "place_rank": 30,
+      "importance": 0.3656661556590361,
+      "addresstype": "building",
+      "name": "Taipei main station (Taoyuan Metro)",
+      "display_name": "Taipei main station (Taoyuan Metro), Civic Boulevard Expressway, Liming Village, Zhongzheng District, Station Rear, Taipei, 103015, Taiwan",
+      "boundingbox": [
+        "25.0484118",
+        "25.0490827",
+        "121.5135247",
+        "121.5150640"
+      ]
+    },
+    {
+      "place_id": 230571261,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4653351590,
+      "lat": "25.0487352",
+      "lon": "121.5143546",
+      "category": "railway",
+      "type": "stop",
+      "place_rank": 30,
+      "importance": 0.3656661556590361,
+      "addresstype": "railway",
+      "name": "Taipei Main Station",
+      "display_name": "Taipei Main Station, 8, Zhengzhou Road, Liming Village, Zhongzheng District, Station Rear, Taipei, 10041, Taiwan",
+      "boundingbox": [
+        "25.0486852",
+        "25.0487852",
+        "121.5143046",
+        "121.5144046"
+      ]
+    }
+  ],
+  "response_sha256": "6eaf70d5903099766931f682af07ee32a617020b0cc4eb86340ea9a711c5b867",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

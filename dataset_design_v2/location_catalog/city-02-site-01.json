@@ -1,0 +1,98 @@
+{
+  "id": "city-02-site-01",
+  "query": "Trafalgar Square, London, United Kingdom",
+  "city": "London",
+  "country": "United Kingdom",
+  "retrieved_utc": "2026-11-15T11:26:34.388322+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Trafalgar+Square%2C+London%2C+United+Kingdom&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 281433733,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 3962877,
+      "lat": "51.5084502",
+      "lon": "-0.1284499",
+      "category": "place",
+      "type": "square",
+      "place_rank": 25,
+      "importance": 0.5531132201815435,
+      "addresstype": "square",
+      "name": "Trafalgar Square",
+      "display_name": "Trafalgar Square, Westminster, Covent Garden, City of Westminster, Greater London, England, WC2, United Kingdom",
+      "boundingbox": [
+        "51.5076037",
+        "51.5087336",
+        "-0.1293128",
+        "-0.1272327"
+      ]
+    },
+    {
+      "place_id": 280797609,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 4369049,
+      "lat": "51.5074204",
+      "lon": "-0.1283555",
+      "category": "highway",
+      "type": "primary",
+      "place_rank": 26,
+      "importance": 0.5531132201815435,
+      "addresstype": "primary",
+      "name": "Trafalgar Square",
+      "display_name": "Trafalgar Square, Westminster, Covent Garden, City of Westminster, Greater London, England, WC2N 5DX, United Kingdom",
+      "boundingbox": [
+        "51.5072890",
+        "51.5074491",
+        "-0.1287235",
+        "-0.1280149"
+      ]
+    },
+    {
+      "place_id": 281655781,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 498958797,
+      "lat": "51.5074634",
+      "lon": "-0.1288657",
+      "category": "highway",
+      "type": "primary",
+      "place_rank": 26,
+      "importance": 0.5531132201815435,
+      "addresstype": "primary",
+      "name": "Trafalgar Square",
+      "display_name": "Trafalgar Square, Westminster, Covent Garden, City of Westminster, Greater London, England, SW1A 2BB, United Kingdom",
+      "boundingbox": [
+        "51.5074491",
+        "51.5075106",
+        "-0.1289998",
+        "-0.1287235"
+      ]
+    },
+    {
+      "place_id": 281460345,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 581058547,
+      "lat": "51.5072749",
+      "lon": "-0.1288860",
+      "category": "amenity",
+      "type": "pub",
+      "place_rank": 30,
+      "importance": 0.39742443319360427,
+      "addresstype": "amenity",
+      "name": "The Admiralty",
+      "display_name": "The Admiralty, 66, Trafalgar Square, Westminster, Covent Garden, City of Westminster, Greater London, England, WC2N 5DS, United Kingdom",
+      "boundingbox": [
+        "51.5072249",
+        "51.5073249",
+        "-0.1289360",
+        "-0.1288360"
+      ]
+    }
+  ],
+  "response_sha256": "54e734b1f98c4ed757ed8009e9bae1bef8c934b8ec59145adb7a3bea8f58cde4",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

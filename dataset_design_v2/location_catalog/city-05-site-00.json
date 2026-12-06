@@ -1,0 +1,56 @@
+{
+  "id": "city-05-site-00",
+  "query": "Merlion Park, Singapore, Singapore",
+  "city": "Singapore",
+  "country": "Singapore",
+  "retrieved_utc": "2026-11-15T11:26:52.894755+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Merlion+Park%2C+Singapore%2C+Singapore&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 256328837,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 687917300,
+      "lat": "1.2856852",
+      "lon": "103.8541592",
+      "category": "leisure",
+      "type": "park",
+      "place_rank": 24,
+      "importance": 0.08008432822156097,
+      "addresstype": "park",
+      "name": "Merlion Park",
+      "display_name": "Merlion Park, Civic District, Downtown Core, Central Region, Singapore",
+      "boundingbox": [
+        "1.2849229",
+        "1.2870799",
+        "103.8535428",
+        "103.8548277"
+      ]
+    },
+    {
+      "place_id": 256769628,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 164881352,
+      "lat": "1.2869646",
+      "lon": "103.8544639",
+      "category": "highway",
+      "type": "pedestrian",
+      "place_rank": 26,
+      "importance": 0.053417661554894295,
+      "addresstype": "pedestrian",
+      "name": "Merlion Park",
+      "display_name": "Merlion Park, Clifford Pier, Civic District, Downtown Core, Central Region, Singapore, 049215, Singapore",
+      "boundingbox": [
+        "1.2868480",
+        "1.2870411",
+        "103.8541212",
+        "103.8547701"
+      ]
+    }
+  ],
+  "response_sha256": "58fff33061392d4548f450c0da3a6dd711303311a4260ae316d9e1baeef450f4",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

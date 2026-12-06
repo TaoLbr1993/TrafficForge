@@ -1,0 +1,119 @@
+{
+  "id": "city-04-site-00",
+  "query": "Tokyo Station, Tokyo, Japan",
+  "city": "Tokyo",
+  "country": "Japan",
+  "retrieved_utc": "2026-11-15T11:26:45.745235+00:00",
+  "url": "https://nominatim.openstreetmap.org/search?q=Tokyo+Station%2C+Tokyo%2C+Japan&format=jsonv2&limit=5&accept-language=en",
+  "status": "candidates_returned",
+  "candidates": [
+    {
+      "place_id": 264862892,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1364245752,
+      "lat": "35.6818017",
+      "lon": "139.7649810",
+      "category": "highway",
+      "type": "footway",
+      "place_rank": 27,
+      "importance": 0.04008593499656671,
+      "addresstype": "road",
+      "name": "Tokyo Station",
+      "display_name": "Tokyo Station, Marunouchi 1, Marunouchi, Chiyoda, Tokyo, 100-0005, Japan",
+      "boundingbox": [
+        "35.6811701",
+        "35.6818991",
+        "139.7649204",
+        "139.7655223"
+      ]
+    },
+    {
+      "place_id": 264980726,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 661610686,
+      "lat": "35.6817085",
+      "lon": "139.7644651",
+      "category": "highway",
+      "type": "footway",
+      "place_rank": 27,
+      "importance": 0.04008593499656671,
+      "addresstype": "road",
+      "name": "Tokyo Station",
+      "display_name": "Tokyo Station, Marunouchi 2, Marunouchi, Chiyoda, Tokyo, 100-0005, Japan",
+      "boundingbox": [
+        "35.6816788",
+        "35.6817384",
+        "139.7643339",
+        "139.7645963"
+      ]
+    },
+    {
+      "place_id": 264745019,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1359348126,
+      "lat": "35.6825267",
+      "lon": "139.7660391",
+      "category": "highway",
+      "type": "steps",
+      "place_rank": 27,
+      "importance": 0.04008593499656671,
+      "addresstype": "road",
+      "name": "Tokyo Station;Exit M12",
+      "display_name": "Tokyo Station;Exit M12, Marunouchi 1, Marunouchi, Chiyoda, Tokyo, 100-0005, Japan",
+      "boundingbox": [
+        "35.6824968",
+        "35.6825565",
+        "139.7660020",
+        "139.7660762"
+      ]
+    },
+    {
+      "place_id": 264680123,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1358968602,
+      "lat": "35.6825588",
+      "lon": "139.7652600",
+      "category": "highway",
+      "type": "steps",
+      "place_rank": 27,
+      "importance": 0.04008593499656671,
+      "addresstype": "road",
+      "name": "Tokyo Station;[Marunouchi Line] M17;Exit M8",
+      "display_name": "Tokyo Station;[Marunouchi Line] M17;Exit M8, Marunouchi 1, Marunouchi, Chiyoda, Tokyo, 100-0005, Japan",
+      "boundingbox": [
+        "35.6824820",
+        "35.6826356",
+        "139.7652495",
+        "139.7652705"
+      ]
+    },
+    {
+      "place_id": 264882543,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1358968606,
+      "lat": "35.6824355",
+      "lon": "139.7660828",
+      "category": "highway",
+      "type": "footway",
+      "place_rank": 27,
+      "importance": 0.04008593499656671,
+      "addresstype": "road",
+      "name": "Tokyo Station;Exit M12",
+      "display_name": "Tokyo Station;Exit M12, Marunouchi 1, Marunouchi, Chiyoda, Tokyo, 100-0005, Japan",
+      "boundingbox": [
+        "35.6824224",
+        "35.6824486",
+        "139.7660656",
+        "139.7660999"
+      ]
+    }
+  ],
+  "response_sha256": "933409adec46953ccf347dac3b5043984422d85e42a453d1550b87464cc3a535",
+  "attempts": 1,
+  "review": "pending_human_or_automated_identity_check"
+}

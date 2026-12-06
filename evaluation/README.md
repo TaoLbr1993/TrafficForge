@@ -1,6 +1,26 @@
 # TrafficForge 路网评测工具
 
-当前 300 道候选题使用 `v2.py`，数据包、输入格式和评分命令见 [v2 数据集说明](../dataset_design_v2/README.md)。运行 `python evaluation/check_v2_references.py` 可离线验证 300 组参考工件及限速、流量两项错误对照。
+## v3 整题二元评测（300 题）
+
+三类题共用一个云端 LLM 裁判。每条正式结果含 `score`、`verdict` 和中文理由。所有明确要求完成记为 1（对），有实质要求未完成记为 0（错）。合成题提交路网结构和渲染图，真实地图题提供冻结参考路网、地理和取图证据，修改题提供输入图、输出图和 XML 差异。有流量要求时还提供实际需求文件中的路径、方向、流量、时段及适配器记录的加载结果。等价布局由裁判结合题面判断。
+
+取图范围用执行值判断。请求圆形时比较半径，请求正方形时比较边长。请求尺寸为 x 时，闭区间 [(1−a)x, (1+a)x] 内通过，默认 a=0.10。圆与方形比较尺度时对齐中心到边界的距离，形状是否正确由裁判另行判断。执行器提供 `execution.json` 中的 `details.shape` 和 `details.size_m`。ChatSUMO-Agent 也可通过预测清单和与输出匹配的成功 BUILD_NET 记录提供 `distance_miles`（中心到边的距离）。计算时使用 1 英里 = 1609.344 米。范围越界或缺少可信尺寸证据时，该项为 false，整题判错。程序检查裁判返回的结论，遇到与范围冲突的答复会重新请求裁决。
+
+在仓库根目录运行以下命令，将 `YOUR_VISION_MODEL` 替换为已配置服务的模型 ID，并在环境中设置 `TRAFFICFORGE_JUDGE_API_KEY`。默认使用支持图像的 Chat Completions 接口，其他兼容服务通过 `--base-url` 指定，纯文本裁判可加 `--text-only`。
+
+```sh
+python evaluation/v3.py prepare --run experiments/qwen_v2/runs/qwen3_8_27b_dashscope_nothink_v1 --out evaluation/runs/qwen-v3 --range-tolerance 0.10
+python evaluation/v3.py judge --out evaluation/runs/qwen-v3 --model YOUR_VISION_MODEL
+python evaluation/v3.py report --out evaluation/runs/qwen-v3
+```
+
+`prepare` 离线准备全部 300 题。重复使用 `--id` 可选一个明确的子集。对于提交清单，用 `--predictions predictions.jsonl` 代替 `--run`，题号须来自这 300 题，每行使用 `id`、`net`、可选 `routes`、`flow_execution` 及执行回执字段。地图旁的 `trace.json` 会自动读取，也可用 `trace` 指定路径。清单和执行回执中的相对路径分别以各自文件所在目录为基准。执行回执存在网络哈希时会校验。原始 v2 编辑实验沿用其最终适配器输出。
+
+v3 按交付结果评分。未交图（包括生成超时、截断或生成服务故障）时，裁判看到执行状态并给 0，原始状态保留在逐题结果中。若成功回执指向的文件丢失，须先恢复工件。评分服务自身的故障会中断评分，已取得的有效评分可续跑。可用 `judge --limit 1` 先评分一条，再以同一配置续跑。全部选定题均取得合法二元答复后才发布 `results.jsonl` 和 `summary.json`，准确率分母为全部选定题数。
+
+历史 v2 程序化评测使用 `v2.py`。数据包和输入格式见 [300 题数据集说明](../dataset_design_v2/README.md)。
+
+## 早期试制集的 0–2 分评测
 
 用于本仓库的 `data/{train,dev,test}.jsonl`。每个被测系统提交一份预测清单，本工具读取最终 SUMO 地图，调用一个云端视觉语言模型统一评分，并可导出双人人工盲评材料。试制集 0.1.1 的 dev/test 各有 10 题；同一底图的不同题共享 group_id。
 

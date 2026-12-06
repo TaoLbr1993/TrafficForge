@@ -22,7 +22,11 @@ python -m zipfile -e dataset_design_v2/assets/real_references.zip .
 python -m zipfile -e dataset_design_v2/assets/synthetic_edit_references.zip .
 ```
 
-## 评分
+## v3 整题评分
+
+300 题可使用 v3，由同一 LLM 对整题判对或错。真实地图的取图范围按执行记录和相对容差判定。运行命令与输出字段见 [v3 评测说明](../evaluation/README.md)。
+
+## 历史 v2 程序化评分
 
 v2 评价器读取执行后的 SUMO 工件。每题目录为 `<run>/cases/<id>/`，包含 `execution.json`。地图交付成功时，记录使用 `status="map_delivered"` 和 `net`。指定了流量的题目同时提供 `routes` 和经 SUMO 加载验证的 `flow_execution="loaded"`。文件路径可取绝对路径或相对于该执行记录的路径。人工地图还需在题目目录保存 `model.nod.xml`、`model.edg.xml`。真实地图的执行记录需要 `details.center`（纬度、经度）、`details.shape`（circle 或 rectangle）和 `details.size_m`（圆形半径或矩形边长，米）。
 
